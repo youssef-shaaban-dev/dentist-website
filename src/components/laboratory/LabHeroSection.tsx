@@ -58,8 +58,11 @@ export function LabHeroSection() {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/85 via-transparent to-transparent pointer-events-none" />
           <div className="absolute bottom-3 left-3 right-3 p-3 rounded-2xl bg-[#011438]/90 backdrop-blur-md border border-[#DFBF57]/45 text-center shadow-lg">
-            <span className="text-[11px] sm:text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
-              5-Axis High Precision Robotic CAD/CAM Technology
+            <span
+              className="text-[11px] sm:text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block"
+              dir={isRtl ? "rtl" : "ltr"}
+            >
+              {t("techBadge")}
             </span>
           </div>
         </div>
