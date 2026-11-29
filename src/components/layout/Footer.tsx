@@ -147,6 +147,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href={`/${locale}/our-heritage`} className="hover:text-[#DFBF57] transition-colors">
+                  {tNav("ourHeritage")}
+                </Link>
+              </li>
+              <li>
                 <Link href={`/${locale}/laboratory`} className="hover:text-[#DFBF57] transition-colors">
                   {tNav("ourLab")}
                 </Link>

@@ -110,12 +110,13 @@ export function Navbar() {
     { code: "ru", label: "Русский" },
   ];
 
-  // Approved 6 Pages Navigation Map with Locale Prefixes
+  // Approved Pages Navigation Map with Locale Prefixes
   const navLinks = [
     { href: `/${locale}`, label: tNav("home"), isCurrent: isHome },
     { href: `/${locale}/treatments`, label: tNav("treatments"), isCurrent: pathname === `/${locale}/treatments` },
     { href: `/${locale}/clinics`, label: tNav("clinics"), isCurrent: pathname === `/${locale}/clinics` },
     { href: `/${locale}/aligners`, label: tNav("aligners"), isCurrent: pathname === `/${locale}/aligners` },
+    { href: `/${locale}/our-heritage`, label: tNav("ourHeritage"), isCurrent: pathname === `/${locale}/our-heritage` },
   ];
 
   const labLinks = [

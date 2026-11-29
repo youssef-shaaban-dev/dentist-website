@@ -20,7 +20,8 @@
     "difference": "L'Excellence",
     "reviews": "Témoignages",
     "labPartners": "Partenaires",
-    "bookAppointment": "Prendre RDV"
+    "bookAppointment": "Prendre RDV",
+    "ourHeritage": "Notre Héritage"
   },
   "hero": {
     "badge": "L’HÉRITAGE D’HÉSY-RÊ — MAÎTRE DES DENTISTES (2600 AV. J.-C.)",
@@ -767,5 +768,80 @@
       "Clear Aligners",
       "Other"
     ]
+  },
+  "heritagePage": {
+    "hero": {
+      "badge": "2600 AV. J.-C. • LE PREMIER DENTISTE DE L'HISTOIRE",
+      "heading": "The Legacy of Hesy-Ra • L'Héritage d'Hésy-Rê",
+      "subheading": "4 600 ans d'excellence dentaire : Perpétuer la vision du premier chirurgien-dentiste au monde",
+      "desc": "Inspiré des panneaux muraux commémoratifs de notre clinique Magnificent Smile. Scannez le code QR sur les murs de la clinique pour explorer les inscriptions hiéroglyphiques et la philosophie royale qui façonne chaque sourire.",
+      "quickJumpLabel": "Panneaux muraux de la clinique (cliquez pour explorer) :",
+      "plaque1Btn": "Panneau I : L'Héritage d'Hésy-Rê",
+      "plaque2Btn": "Panneau II : Le Chef-d'Œuvre Royal"
+    },
+    "plaque1": {
+      "id": "hesy-ra",
+      "plaqueNumber": "Panneau I",
+      "badge": "PANNEAU MURAL I • SAQQARAH - IIIe DYNASTIE",
+      "title": "Nous Sommes les Descendants d'Hésy-Rê",
+      "subtitle": "Chef des Dentistes et Médecins sous le règne du Roi Djéser (vers 2600 av. J.-C.)",
+      "hieroglyphsTitle": "Inscription Hiéroglyphique Gravée sur le Mur de la Clinique",
+      "hieroglyphsText": "𓃀𓄿𓎛𓂧𓍿 𓄿𓃀𓏏𓎡𓄿𓂋𓄿𓏏 𓄿𓃭𓏏𓎡𓈖𓅱𓃭𓅱𓎼𓇌𓄿 𓄿𓃭𓏏𓃀𓇌𓏏\n𓄿𓅓𓏏𓂧𓄿𓂧 𓄿𓃭𓇋𓂋𓍿 𓇌𓃀𓂧𓄿 𓉔𓈖𓄿\n𓈖𓎛𓈖 𓄿𓎛𓆑𓄿𓂧 𓎛𓋴𓇌 𓂋𓂝\n𓈖𓅱𓄿𓋴𓃭 𓅓𓋴𓇌𓂋𓏏 𓄿𓈎𓂧𓅓 𓏏𓃀𓇌𓃀 𓄿𓋴𓈖𓄿𓈖 𓆑𓇌 𓏏𓄿𓂋𓇌𓐍 𓄿𓃭𓃀𓈙𓂋𓇌𓏏\n𓅱𓄿𓃭𓂧𓇌 𓏏𓈙𓉔𓂧 𓂝𓃭𓇌 𓅓𓎡𓄿𓈖𓏏𓉔\n𓄿𓃭𓄿𓃭𓅱𓄿𓎛 𓄿𓃭𓐍𓈙𓃀𓇌𓏏 𓄿𓃭𓈖𓄿𓂧𓂋𓏏\n𓄿𓃭𓏏𓇌 𓂝ُ𓍿𓂋 𓂝𓃭𓇌𓉔𓄿 𓆑𓇌 𓅓𓈎𓃀𓂋𓏏𓉔 𓃀𓋴𓈎𓄿𓂋𓏏",
+      "translationTitle": "Traduction Littéraire Gravée en Clinique",
+      "translation": "À la pointe des innovations technologiques et médicales,\nLa continuité de l'héritage commence ici.\nNous sommes les descendants d'Hésy-Rê.\nNous perpétuons la lignée du plus ancien dentiste de l'histoire de l'humanité, dont le prestige exceptionnel est attesté par les rares panneaux de bois sculptés découverts dans son tombeau à Saqqarah.",
+      "historicalContext": "Hésy-Rê était un haut dignitaire égyptien sous le règne du pharaon Djéser (IIIe dynastie, vers 2600 av. J.-C.). Il portait le titre illustre de « Wer-ibeh-senjw » (Chef des dentistes et des médecins), faisant de lui le premier praticien dentaire nommément attesté dans l'histoire de l'humanité.",
+      "points": [
+        {
+          "title": "Le Premier dans l'Histoire",
+          "desc": "Dès 2600 avant notre ère, la tombe d'Hésy-Rê à Saqqarah a témoigné de l'essor de la science et de la chirurgie dentaire."
+        },
+        {
+          "title": "Les Panneaux en Cèdre Rares",
+          "desc": "Les six panneaux en bois de cèdre sculptés avec une finesse prodigieuse, conservés au Musée Égyptien du Caire, immortalisent sa stature."
+        },
+        {
+          "title": "Continuité & Robotique 5-Axes",
+          "desc": "Chez Magnificent Smile, nous allions 4 600 ans d'histoire à l'usinage robotique 5-axes et à l'excellence suisse."
+        }
+      ]
+    },
+    "plaque2": {
+      "id": "royal-masterpiece",
+      "plaqueNumber": "Panneau II",
+      "badge": "PANNEAU MURAL II • PHILOSOPHIE CLINIQUE",
+      "title": "Façonner des Chefs-d'Œuvre Royaux",
+      "subtitle": "La Philosophie Artistique qui Sublime Chaque Sourire chez Magnificent Smile",
+      "hieroglyphsTitle": "Inscription Hiéroglyphique Gravée sur le Mur de la Clinique",
+      "hieroglyphsText": "𓈖𓎛𓈖 𓆑𓇌 𓂝𓇌𓄿𓂧𓏏 𓄿𓃭𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓄿𓃭𓂋𓄿𓇌𓄿𓂝𓏏\n𓃭𓄿 𓈖𓋴𓈖𓂝 𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓆑𓎛𓋴𓃀\n𓃀𓃭 𓈖𓈙𓎡𓃭 𓏏𓎛𓆑𓏏 𓆑𓈖𓇌𓏏\n𓏏𓋴𓏏𓎛𓈎 𓄿𓈖 𓏏𓈖𓈎𓈙 𓆑𓇌 𓂧𓄿𓎡𓂋𓏏 𓅓𓈖 𓇌𓂋𓄿𓉔𓄿\n𓈖𓂝𓄿𓅓𓃭 𓎡𓃭 𓏏𓆑𓋴𓇌𓃭𓏏\n𓎡𓅓𓄿 𓃭𓅱 𓎡𓄿𓈖𓏏 𓏏𓄿𓎼 𓇌𓊃𓇌𓈖 𓅓𓃭𓄿𓅓𓎛𓎡𓅓\n𓃭𓏏𓄡𓄿𓂧𓂋𓅱𓄿 𓃀𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓅓𓏏𓅱𓎼𓏏\n𓃀𓆑𓐍𓄿𓅓𓏏 𓄿𓃭𓅓𓃭𓅱𓎡 𓅱𓍿𓈎𓏏 𓃭𓄿 𓏏𓈎𓉔𓂋",
+      "translationTitle": "Traduction Littéraire Gravée en Clinique",
+      "translation": "Chez Magnificent Smile, nous ne créons pas simplement un sourire — nous façonnons un chef-d'œuvre artistique digne d'être gravé dans la mémoire de tous ceux qui le contemplent.\nNous sculptons chaque détail comme un diadème qui magnifie vos traits, pour que vous repartiez couronné de majesté royale et d'une assurance inébranlable.",
+      "historicalContext": "Dans l'Égypte antique, l'harmonie et l'esthétique étaient des symboles sacrés d'immortalité. Nous transposons cette exigence absolue dans chaque restauration et alignement du sourire.",
+      "points": [
+        {
+          "title": "Artisanat Sur-Mesure",
+          "desc": "Chaque sourire est une création exclusive pensée pour sublimer la morphologie et la beauté naturelle de votre visage."
+        },
+        {
+          "title": "Couronne de Raffinement",
+          "desc": "Chaque micron est façonné comme un joyau royal pour couronner vos traits d'une élégance souveraine."
+        },
+        {
+          "title": "Confiance Royale",
+          "desc": "Vous repartez paré d'un sourire radieux qui dégage une aura de puissance et d'élégance inoubliable."
+        }
+      ]
+    },
+    "qrBanner": {
+      "scannedBadge": "AFFICHAGE DU PANNEAU MURAL EN CLINIQUE",
+      "scannedHint": "Bienvenue ! Vous consultez cette page suite au scan du QR code sur notre panneau mural en clinique.",
+      "sharePlaque": "Partager le Panneau",
+      "copied": "Lien copié dans le presse-papiers !"
+    },
+    "cta": {
+      "title": "Vivez l'Expérience Dentaire Royale",
+      "desc": "Prenez rendez-vous pour votre consultation privée chez Magnificent Smile et sublimez votre sourire.",
+      "btn": "Réserver une Consultation",
+      "labBtn": "Découvrir Notre Laboratoire"
+    }
   }
 }

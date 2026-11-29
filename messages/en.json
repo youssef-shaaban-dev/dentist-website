@@ -20,7 +20,8 @@
     "difference": "Why Us",
     "reviews": "Testimonials",
     "labPartners": "Lab Partners",
-    "bookAppointment": "Book a Consultation"
+    "bookAppointment": "Book a Consultation",
+    "ourHeritage": "Our Heritage"
   },
   "hero": {
     "badge": "MAGNIFICENT SMILE",
@@ -767,5 +768,80 @@
       "Clear Aligners",
       "Other"
     ]
+  },
+  "heritagePage": {
+    "hero": {
+      "badge": "2600 BCE • THE FIRST DENTIST IN RECORDED HISTORY",
+      "heading": "The Legacy of Hesy-Ra",
+      "subheading": "4,600 Years of Dental Mastery: Continuing the Journey of the World's First Recorded Dentist",
+      "desc": "Inspired by the museum-grade memorial wall plaques at Magnificent Smile clinics. Scan the QR code on our clinic walls to discover the ancient hieroglyphic inscriptions and royal philosophy shaping every smile we craft.",
+      "quickJumpLabel": "Clinic Wall Plaques (Click to Jump):",
+      "plaque1Btn": "Plaque I: The Legacy of Hesy-Ra",
+      "plaque2Btn": "Plaque II: The Royal Masterpiece"
+    },
+    "plaque1": {
+      "id": "hesy-ra",
+      "plaqueNumber": "Plaque I",
+      "badge": "WALL PLAQUE I • SAQQARA - 3RD DYNASTY",
+      "title": "We Are the Descendants of Hesy-Ra",
+      "subtitle": "Chief of Dentists & Physicians to King Djoser (circa 2600 BCE)",
+      "hieroglyphsTitle": "Original Hieroglyphic Inscription on Clinic Wall",
+      "hieroglyphsText": "𓃀𓄿𓎛𓂧𓍿 𓄿𓃀𓏏𓎡𓄿𓂋𓄿𓏏 𓄿𓃭𓏏𓎡𓈖𓅱𓃭𓅱𓎼𓇌𓄿 𓄿𓃭𓏏𓃀𓇌𓏏\n𓄿𓅓𓏏𓂧𓄿𓂧 𓄿𓃭𓇋𓂋𓍿 𓇌𓃀𓂧𓄿 𓉔𓈖𓄿\n𓈖𓎛𓈖 𓄿𓎛𓆑𓄿𓂧 𓎛𓋴𓇌 𓂋𓂝\n𓈖𓅱𓄿𓋴𓃭 𓅓𓋴𓇌𓂋𓏏 𓄿𓈎𓂧𓅓 𓏏𓃀𓇌𓃀 𓄿𓋴𓈖𓄿𓈖 𓆑𓇌 𓏏𓄿𓂋𓇌𓐍 𓄿𓃭𓃀𓈙𓂋𓇌𓏏\n𓅱𓄿𓃭𓂧𓇌 𓏏𓈙𓉔𓂧 𓂝𓃭𓇌 𓅓𓎡𓄿𓈖𓏏𓉔\n𓄿𓃭𓄿𓃭𓅱𓄿𓎛 𓄿𓃭𓐍𓈙𓃀𓇌𓏏 𓄿𓃭𓈖𓄿𓂧𓂋𓏏\n𓄿𓃭𓏏𓇌 𓂝ُ𓍿𓂋 𓂝𓃭𓇌𓉔𓄿 𓆑𓇌 𓅓𓈎𓃀𓂋𓏏𓉔 𓃀𓋴𓈎𓄿𓂋𓏏",
+      "translationTitle": "Literary Inscription Engraved at Clinic",
+      "translation": "With the latest medical technology innovations,\nThe extension of heritage begins here.\nWe are the descendants of Hesy-Ra.\nWe carry forward the legacy of the earliest recorded dentist in human history, whose esteemed status is immortalized by the rare carved wooden panels discovered in his tomb at Saqqara.",
+      "historicalContext": "Hesy-Ra was an esteemed ancient Egyptian high official during the Third Dynasty under Pharaoh Djoser. He bore the illustrious title 'Wer-ibeh-senjw' (Chief of Dentists and Physicians), making him the first dental professional recognized by name in recorded human history.",
+      "points": [
+        {
+          "title": "First in Human History",
+          "desc": "Dating back to 2600 BCE, Hesy-Ra's tomb in Saqqara documented the dawn of scientific dental medicine in ancient Egypt."
+        },
+        {
+          "title": "Rare Cedar Wood Panels",
+          "desc": "Masterfully carved cedar wood relief panels preserved in the Egyptian Museum in Cairo immortalize his tools and aristocratic stature."
+        },
+        {
+          "title": "Digital High-Tech Continuity",
+          "desc": "At Magnificent Smile, we merge 4,600 years of civilization with modern 5-Axis robotic precision and Swiss aesthetics."
+        }
+      ]
+    },
+    "plaque2": {
+      "id": "royal-masterpiece",
+      "plaqueNumber": "Plaque II",
+      "badge": "WALL PLAQUE II • CLINICAL PHILOSOPHY",
+      "title": "Crafting Royal Masterpieces",
+      "subtitle": "The Artistic Philosophy That Shapes Every Smile at Magnificent Smile",
+      "hieroglyphsTitle": "Original Hieroglyphic Inscription on Clinic Wall",
+      "hieroglyphsText": "𓈖𓎛𓈖 𓆑𓇌 𓂝𓇌𓄿𓂧𓏏 𓄿𓃭𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓄿𓃭𓂋𓄿𓇌𓄿𓂝𓏏\n𓃭𓄿 𓈖𓋴𓈖𓂝 𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓆑𓎛𓋴𓃀\n𓃀𓃭 𓈖𓈙𓎡𓃭 𓏏𓎛𓆑𓏏 𓆑𓈖𓇌𓏏\n𓏏𓋴𓏏𓎛𓈎 𓄿𓈖 𓏏𓈖𓈎𓈙 𓆑𓇌 𓂧𓄿𓎡𓂋𓏏 𓅓𓈖 𓇌𓂋𓄿𓉔𓄿\n𓈖𓂝𓄿𓅓𓃭 𓎡𓃭 𓏏𓆑𓋴𓇌𓃭𓏏\n𓎡𓅓𓄿 𓃭𓅱 𓎡𓄿𓈖𓏏 𓏏𓄿𓎼 𓇌𓊃𓇌𓈖 𓅓𓃭𓄿𓅓𓎛𓎡𓅓\n𓃭𓏏𓄡𓄿𓂧𓂋𓅱𓄿 𓃀𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓅓𓏏𓅱𓎼𓏏\n𓃀𓆑𓐍𓄿𓅓𓏏 𓄿𓃭𓅓𓃭𓅱𓎡 𓅱𓍿𓈎𓏏 𓃭𓄿 𓏏𓈎𓉔𓂋",
+      "translationTitle": "Literary Inscription Engraved at Clinic",
+      "translation": "At Magnificent Smile Clinic, we don't merely craft a smile — we sculpt an artistic masterpiece worthy of being engraved into the memory of all who behold it.\nWe treat every detail as if it were a crown adorning your features, so you depart crowned with royal grandeur and unconquerable confidence.",
+      "historicalContext": "In ancient Egyptian civilization, harmony and beauty were sacred symbols of eternal perfection. We approach every tooth, crown, and veneer with that same sacred reverence for aesthetic flawlessness.",
+      "points": [
+        {
+          "title": "Bespoke Facial Artistry",
+          "desc": "Every smile we create is a unique work of art, engineered to harmonize with each patient's facial architecture and personality."
+        },
+        {
+          "title": "Crown of Elegance",
+          "desc": "Every microscopic curve is polished to royal perfection, crowning your facial features with timeless aristocratic charm."
+        },
+        {
+          "title": "Unconquerable Confidence",
+          "desc": "Your smile with us is not merely dental care; it is an aura of regal strength and magnetic presence that commands respect."
+        }
+      ]
+    },
+    "qrBanner": {
+      "scannedBadge": "LIVE CLINIC WALL PLAQUE DISPLAY",
+      "scannedHint": "Welcome! You accessed this page by scanning the QR code on the wall plaque at Magnificent Smile clinic.",
+      "sharePlaque": "Share Plaque Link",
+      "copied": "Link copied to clipboard!"
+    },
+    "cta": {
+      "title": "Experience Royal Dental Artistry Firsthand",
+      "desc": "Reserve your personalized consultation at Magnificent Smile and discover the pinnacle of Egyptian dental excellence.",
+      "btn": "Reserve Your Consultation",
+      "labBtn": "Explore Our Digital Lab"
+    }
   }
 }
