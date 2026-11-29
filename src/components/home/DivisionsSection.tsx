@@ -50,7 +50,7 @@ export function DivisionsSection() {
       cta: t("aligners.cta"),
       href: `/${locale}/aligners`,
       image:
-        "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=85",
+        "/clear-aligner.png",
       perks: (t.raw("aligners.perks") as string[]) || [],
     },
     {
