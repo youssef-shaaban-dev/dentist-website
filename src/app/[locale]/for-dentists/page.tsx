@@ -4,7 +4,6 @@ import React from "react";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import {
   DentistsHeroSection,
-  DentistsCollaborationSection,
   DentistsFaqSection,
   DentistsEnquirySection,
 } from "@/components/for-dentists";
@@ -17,13 +16,10 @@ export default function ForDentistsPage() {
       {/* SECTION 1: HERO */}
       <DentistsHeroSection />
 
-      {/* SECTION 2: 4 STEPS COLLABORATION */}
-      <DentistsCollaborationSection />
-
-      {/* SECTION 3: DENTIST FAQS */}
+      {/* SECTION 2: DENTIST FAQS */}
       <DentistsFaqSection />
 
-      {/* SECTION 4: B2B ENQUIRY FORM */}
+      {/* SECTION 3: B2B ENQUIRY FORM */}
       <DentistsEnquirySection />
     </main>
   );

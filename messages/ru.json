@@ -723,29 +723,6 @@
   "forDentistsPage": {
     "headline": "Your Cases. Our Craftsmanship.",
     "websiteCopy": "Connect with Magnificent Smile Dental Lab to discuss restorative work, digital design, and clear aligner services for your practice.",
-    "collaborationHeading": "Collaboration Process",
-    "steps": [
-      {
-        "num": "1",
-        "title": "Submit Your Case",
-        "desc": "Contact our team with your case requirements and available records."
-      },
-      {
-        "num": "2",
-        "title": "Review & Approve the Design",
-        "desc": "Discuss the proposed design and required adjustments before production."
-      },
-      {
-        "num": "3",
-        "title": "Production",
-        "desc": "Manufacturing proceeds according to the agreed prescription."
-      },
-      {
-        "num": "4",
-        "title": "Delivery",
-        "desc": "Coordinate delivery and follow-up requirements with our team."
-      }
-    ],
     "caseRequirementsHeading": "Case Requirements",
     "caseRequirementsQ": "What do I need to submit?",
     "caseRequirementsA": "Requirements depend on the service requested. Contact our team to confirm the scans or impressions, clinical photographs, shade information, and prescription needed for your case.",
