@@ -592,32 +592,28 @@
     "benefitsHeading": "Benefits of The Magnificent Aligners",
     "benefits": [
       {
-        "title": "Discreet Appearance",
-        "caption": "Clear aligners without visible wires."
+        "title": "Идеально для путешествий",
+        "caption": "Получите полный набор элайнеров и путешествуйте без привязки к частым визитам в клинику."
       },
       {
-        "title": "Removable",
-        "caption": "Remove for meals and daily oral hygiene."
+        "title": "Незаметный вид",
+        "caption": "Абсолютно прозрачные элайнеры для уверенной улыбки без металлических брекетов и дуг."
       },
       {
-        "title": "Easy to Clean",
-        "caption": "A straightforward cleaning routine."
+        "title": "Контроль без врача",
+        "caption": "Отслеживайте выравнивание зубов удаленно без необходимости постоянных визитов к врачу."
       },
       {
-        "title": "Everyday Comfort",
-        "caption": "Designed with comfort in mind."
+        "title": "Легко снимать и надевать",
+        "caption": "Свободно снимайте во время еды, важных мероприятий и ежедневной чистки зубов."
       },
       {
-        "title": "Easy to Use",
-        "caption": "Wear according to your prescribed instructions."
+        "title": "Максимальный комфорт",
+        "caption": "Гладкие края идеальной формы мягко прилегают к деснам без боли и натирания."
       },
       {
-        "title": "Travel-Friendly",
-        "caption": "Plan your aligner routine around travel with your clinician."
-      },
-      {
-        "title": "Guided Progress Checks",
-        "caption": "Monitor progress alongside professional follow-up."
+        "title": "Простой уход и чистота",
+        "caption": "Быстрый ежедневный уход сохраняет элайнеры безупречно прозрачными и свежими."
       }
     ],
     "journeyHeading": "Treatment Journey",

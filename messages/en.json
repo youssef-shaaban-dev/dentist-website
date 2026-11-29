@@ -592,32 +592,28 @@
     "benefitsHeading": "Benefits of The Magnificent Aligners",
     "benefits": [
       {
+        "title": "Travel-Friendly",
+        "caption": "Receive your full aligner series and travel freely worldwide without rigid clinic schedules."
+      },
+      {
         "title": "Discreet Appearance",
-        "caption": "Clear aligners without visible wires."
+        "caption": "Completely clear and virtually invisible for a confident smile without wires or brackets."
       },
       {
-        "title": "Removable",
-        "caption": "Remove for meals and daily oral hygiene."
+        "title": "Doctor-Free Remote Follow-up",
+        "caption": "Track tooth alignment progress from home or travel without repetitive clinic visits."
       },
       {
-        "title": "Easy to Clean",
-        "caption": "A straightforward cleaning routine."
+        "title": "Removable & Flexible",
+        "caption": "Easily removed for meals, special occasions, and effortless daily brushing and flossing."
       },
       {
         "title": "Everyday Comfort",
-        "caption": "Designed with comfort in mind."
+        "caption": "Laser-trimmed smooth edges precisely fitted to your gums with zero irritation or pain."
       },
       {
-        "title": "Easy to Use",
-        "caption": "Wear according to your prescribed instructions."
-      },
-      {
-        "title": "Travel-Friendly",
-        "caption": "Plan your aligner routine around travel with your clinician."
-      },
-      {
-        "title": "Guided Progress Checks",
-        "caption": "Monitor progress alongside professional follow-up."
+        "title": "Easy Hygiene & Care",
+        "caption": "A quick, simple cleaning routine keeping your aligners crystal clear, fresh, and hygienic."
       }
     ],
     "journeyHeading": "Treatment Journey",

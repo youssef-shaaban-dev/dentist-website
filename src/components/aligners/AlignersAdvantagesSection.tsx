@@ -6,12 +6,11 @@ import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionLayout } from "@/components/ui/SplitSectionLayout";
 import {
+  Plane,
   EyeOff,
+  Smartphone,
   Unlock,
   Smile,
-  CheckCircle,
-  Plane,
-  LineChart,
   ShieldCheck,
   CheckCircle2,
 } from "lucide-react";
@@ -21,13 +20,12 @@ export function AlignersAdvantagesSection() {
   const { isRtl } = useLanguage();
 
   const benefitIcons = [
-    EyeOff,
-    Unlock,
-    ShieldCheck,
-    Smile,
-    CheckCircle,
     Plane,
-    LineChart,
+    EyeOff,
+    Smartphone,
+    Unlock,
+    Smile,
+    ShieldCheck,
   ];
 
   return (
