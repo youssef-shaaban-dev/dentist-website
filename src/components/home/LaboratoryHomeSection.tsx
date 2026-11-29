@@ -117,10 +117,14 @@ export function LaboratoryHomeSection() {
 
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Section Header */}
-        <div ref={headerRef} className="text-center mb-8 sm:mb-10">
+        {/* Section Header — Royal Glass Capsule */}
+        <div
+          ref={headerRef}
+          className="max-w-4xl mx-auto mb-8 sm:mb-10 p-6 sm:p-8 rounded-3xl bg-[#011638]/80 backdrop-blur-md border border-[#DFBF57]/35 shadow-[0_15px_40px_rgba(0,0,0,0.4)] text-center"
+        >
           <div className="flex items-center justify-center gap-2.5 mb-4">
             <span className="h-[1px] w-8 sm:w-12 bg-[#DFBF57]/60" />
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#DFBF57]/50 bg-[#011438]/85 backdrop-blur-md shadow-md">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#DFBF57]/50 bg-[#012052]/90 backdrop-blur-md shadow-md">
               <Cpu className="w-3.5 h-3.5 text-[#DFBF57]" />
               <span className="text-xs font-bold text-[#DFBF57] uppercase tracking-wider font-mono">
                 {t("brandName")}
@@ -129,11 +133,11 @@ export function LaboratoryHomeSection() {
             <span className="h-[1px] w-8 sm:w-12 bg-[#DFBF57]/60" />
           </div>
 
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold font-display leading-[1.28] mb-3 text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.85)]">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-bold font-display leading-[1.28] mb-3 text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
             {t("headline")}
           </h2>
 
-          <p className="text-sm sm:text-base md:text-[16px] text-white/95 leading-relaxed max-w-4xl mx-auto font-body drop-shadow-[0_1px_8px_rgba(0,0,0,0.9)] font-medium whitespace-pre-line">
+          <p className="text-sm sm:text-base md:text-[16px] text-[#FAF1DD]/95 leading-relaxed font-body whitespace-pre-line">
             {t("websiteCopy")}
           </p>
         </div>
