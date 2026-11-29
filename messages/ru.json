@@ -387,23 +387,41 @@
     }
   },
   "divisions": {
-    "badge": "OUR DIVISIONS",
-    "headline": "Our Divisions",
-    "subheadline": "Bringing dental care, clear aligners, and digital craftsmanship together.",
+    "badge": "НАШИ НАПРАВЛЕНИЯ",
+    "headline": "Наши Направления",
+    "subheadline": "Где соединяются стоматологическая помощь, прозрачные элайнеры и цифровое мастерство.",
     "clinics": {
-      "title": "Dental Clinics",
-      "copy": "Personalised dental care across our Hurghada, Sheikh Zayed, and Giza branches.",
-      "cta": "Explore Treatments"
+      "badge": "СТОМАТОЛОГИЧЕСКИЕ КЛИНИКИ",
+      "title": "Стоматологические Клиники",
+      "copy": "Персонализированная забота о зубах в наших филиалах в Хургаде, Шейх-Зайде и Гизе.",
+      "cta": "Узнать о Лечении",
+      "perks": [
+        "3 ведущие клиники в Хургаде, Шейх-Зайде и Гизе",
+        "8 специализированных направлений под руководством ведущих экспертов",
+        "Передовая 3D-диагностика КЛКТ и цифровое трехмерное сканирование"
+      ]
     },
     "aligners": {
+      "badge": "THE MAGNIFICENT ALIGNERS",
       "title": "The Magnificent Aligners",
-      "copy": "Discover a clear, removable approach to straightening your smile.",
-      "cta": "Discover Aligners"
+      "copy": "Идеальная улыбка с полной свободой: невидимые элайнеры, которые всегда с вами в поездках, с удобным дистанционным наблюдением у врача.",
+      "cta": "Узнать об Элайнерах",
+      "perks": [
+        "100% прозрачные и невидимые элайнеры для уверенной улыбки без металлических дуг",
+        "Легко снимаются и надеваются во время еды, встреч и ежедневной гигиены",
+        "Идеальны для путешествий с удобным онлайн-наблюдением у врача без частых визитов"
+      ]
     },
     "lab": {
+      "badge": "MAGNIFICENT SMILE LAB",
       "title": "Magnificent Smile Dental Lab",
-      "copy": "Digital design and dental craftsmanship for restorations created in collaboration with clinicians.",
-      "cta": "Explore Our Lab"
+      "copy": "Цифровое проектирование и зуботехническое мастерство в тесном взаимодействии с врачами.",
+      "cta": "Посетить Лабораторию",
+      "perks": [
+        "Быстрое цифровое моделирование и реставрации в тесном сотрудничестве с врачами",
+        "Немецкие и швейцарские 5-осевые прецизионные фрезерные станки (5-Axis)",
+        "Сверхпрочные циркониевые материалы и оригинальные многослойные виниры E.max"
+      ]
     }
   },
   "locationsBooking": {

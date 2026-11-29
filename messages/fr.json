@@ -387,23 +387,41 @@
     }
   },
   "divisions": {
-    "badge": "OUR DIVISIONS",
-    "headline": "Our Divisions",
-    "subheadline": "Bringing dental care, clear aligners, and digital craftsmanship together.",
+    "badge": "NOS PÔLES",
+    "headline": "Nos Pôles d'Excellence",
+    "subheadline": "Quand les soins dentaires, les aligneurs invisibles et l'artisanat numérique s'unissent.",
     "clinics": {
-      "title": "Dental Clinics",
-      "copy": "Personalised dental care across our Hurghada, Sheikh Zayed, and Giza branches.",
-      "cta": "Explore Treatments"
+      "badge": "CLINIQUES DENTAIRES",
+      "title": "Cliniques Dentaires",
+      "copy": "Soins dentaires personnalisés dans nos cliniques d'Hurghada, Sheikh Zayed et Gizeh.",
+      "cta": "Découvrir les Traitements",
+      "perks": [
+        "3 cliniques d'exception à Hurghada, Sheikh Zayed et Gizeh",
+        "8 spécialités dentaires de pointe encadrées par des consultants experts",
+        "Imagerie diagnostique CBCT 3D et scanners numériques de dernière génération"
+      ]
     },
     "aligners": {
+      "badge": "THE MAGNIFICENT ALIGNERS",
       "title": "The Magnificent Aligners",
-      "copy": "Discover a clear, removable approach to straightening your smile.",
-      "cta": "Discover Aligners"
+      "copy": "Votre sourire idéal en toute liberté : des gouttières invisibles qui vous accompagnent partout avec suivi intelligent à distance.",
+      "cta": "Découvrir les Aligneurs",
+      "perks": [
+        "100 % transparent et invisible pour un sourire confiant sans fils métalliques",
+        "Facile à retirer et remettre pour les repas, les événements et l'hygiène quotidienne",
+        "Idéal pour voyager avec suivi facile à distance et en ligne avec votre praticien"
+      ]
     },
     "lab": {
+      "badge": "MAGNIFICENT SMILE LAB",
       "title": "Magnificent Smile Dental Lab",
-      "copy": "Digital design and dental craftsmanship for restorations created in collaboration with clinicians.",
-      "cta": "Explore Our Lab"
+      "copy": "Conception numérique et savoir-faire artisanal pour des prothèses de haute précision.",
+      "cta": "Découvrir le Laboratoire",
+      "perks": [
+        "Conception et restaurations numériques rapides en synergie avec les praticiens",
+        "Fraiseuses et tours de précision suisses et allemands 5 axes (5-Axis)",
+        "Matériaux en zircone ultra-résistants et facettes E.max multicouches authentiques"
+      ]
     }
   },
   "locationsBooking": {

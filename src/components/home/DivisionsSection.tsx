@@ -31,70 +31,40 @@ export function DivisionsSection() {
       id: "clinics",
       num: "01",
       icon: Building2,
-      badge: isRtl ? "عيادات الأسنان التخصصية" : "DENTAL CLINICS",
+      badge: t("clinics.badge"),
       title: t("clinics.title"),
       copy: t("clinics.copy"),
       cta: t("clinics.cta"),
       href: `/${locale}/treatments`,
       image:
         "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85",
-      perks: isRtl
-        ? [
-            "٣ فروع في الغردقة، الشيخ زايد، وشارع الأهرام بالجيزة",
-            "٨ تخصصات طبية دقيقة بإشراف نخبة من الاستشاريين",
-            "أحدث أجهزة التشخيص والمسح الرقمي ثلاثي الأبعاد",
-          ]
-        : [
-            "3 Premier clinics in Hurghada, Sheikh Zayed & Giza",
-            "8 Dedicated dental specialties guided by top consultants",
-            "State-of-the-art 3D CBCT diagnostic imaging",
-          ],
+      perks: (t.raw("clinics.perks") as string[]) || [],
     },
     {
       id: "aligners",
       num: "02",
       icon: Layers,
-      badge: isRtl ? "منظومة التقويم الشفاف" : "THE MAGNIFICENT ALIGNERS",
+      badge: t("aligners.badge"),
       title: t("aligners.title"),
       copy: t("aligners.copy"),
       cta: t("aligners.cta"),
       href: `/${locale}/aligners`,
       image:
         "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=85",
-      perks: isRtl
-        ? [
-            "تقويم شفاف بالكامل بدون أي أسلاك معدنية ظاهرة",
-            "قابل للإزالة بسهولة عند تناول الطعام والعناية اليومية",
-            "تصميم رقمي ثلاثي الأبعاد مخصص لكل مريض",
-          ]
-        : [
-            "100% Crystal clear aligners without visible wires",
-            "Fully removable for meals and daily oral hygiene",
-            "Custom digital 3D planning tailored to your bite",
-          ],
+      perks: (t.raw("aligners.perks") as string[]) || [],
     },
     {
       id: "lab",
       num: "03",
       icon: Cpu,
-      badge: isRtl ? "معمل الأسنان الرقمي" : "MAGNIFICENT SMILE LAB",
+      badge: t("lab.badge"),
       title: t("lab.title"),
       copy: t("lab.copy"),
       cta: t("lab.cta"),
       href: `/${locale}/laboratory`,
       image:
         "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=85",
-      perks: isRtl
-        ? [
-            "روبوتات تفريز ألمانية وسويسرية خماسية المحاور 5-Axis",
-            "خامات زركونيا فائقة الصلابة وعدسات فينير E.max الأصلية",
-            "تصميم وتعويضات رقمية سريعة بالتعاون مع الأطباء",
-          ]
-        : [
-            "5-Axis Swiss & German robotic CAD/CAM milling units",
-            "Ultra-thin Swiss veneers & authentic multilayer E.max",
-            "Direct digital synergy and fast turnaround for clinicians",
-          ],
+      perks: (t.raw("lab.perks") as string[]) || [],
     },
   ];
 

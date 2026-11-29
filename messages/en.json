@@ -391,19 +391,37 @@
     "headline": "Our Divisions",
     "subheadline": "Bringing dental care, clear aligners, and digital craftsmanship together.",
     "clinics": {
+      "badge": "DENTAL CLINICS",
       "title": "Dental Clinics",
       "copy": "Personalised dental care across our Hurghada, Sheikh Zayed, and Giza branches.",
-      "cta": "Explore Treatments"
+      "cta": "Explore Treatments",
+      "perks": [
+        "3 Premier clinics in Hurghada, Sheikh Zayed & Giza",
+        "8 Dedicated dental specialties guided by top consultants",
+        "State-of-the-art 3D CBCT diagnostic imaging & digital scanning"
+      ]
     },
     "aligners": {
+      "badge": "THE MAGNIFICENT ALIGNERS",
       "title": "The Magnificent Aligners",
-      "copy": "Discover a clear, removable approach to straightening your smile.",
-      "cta": "Discover Aligners"
+      "copy": "Your dream smile with absolute freedom; invisible aligners that travel with you, paired with seamless remote doctor monitoring.",
+      "cta": "Discover Aligners",
+      "perks": [
+        "100% Crystal-clear and invisible for a confident, wire-free smile",
+        "Effortlessly removable for dining, special occasions & daily oral hygiene",
+        "Travel-ready with seamless remote and online doctor follow-up"
+      ]
     },
     "lab": {
+      "badge": "MAGNIFICENT SMILE LAB",
       "title": "Magnificent Smile Dental Lab",
       "copy": "Digital design and dental craftsmanship for restorations created in collaboration with clinicians.",
-      "cta": "Explore Our Lab"
+      "cta": "Explore Our Lab",
+      "perks": [
+        "Rapid digital design and restorations in direct synergy with doctors",
+        "5-Axis German & Swiss precision milling machines and lathes",
+        "Ultra-durable zirconia materials and authentic multilayer E.max veneers"
+      ]
     }
   },
   "locationsBooking": {
