@@ -46,19 +46,19 @@ export function LabHeroSection() {
         </div>
       }
       royalBlueContent={
-        <div className="relative w-full max-w-lg aspect-[4/3] rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/70 shadow-[0_16px_45px_rgba(1,32,82,0.65)] mx-auto">
+        <div className="relative w-full max-w-md aspect-[4/5] rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_20px_50px_rgba(1,32,82,0.7)] mx-auto group">
           <Image
-            src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=85"
+            src="/images/dental-lab-full.webp"
             alt="Magnificent Smile Dental Lab"
             fill
             sizes="(max-width: 1024px) 100vw, 40vw"
-            className="object-cover"
+            className="object-cover object-top group-hover:scale-102 transition-transform duration-700"
             priority
             loading="eager"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/90 via-transparent to-transparent" />
-          <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-[#020B1D]/85 backdrop-blur-md border border-[#C8A232]/40 text-center shadow-lg">
-            <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase">
+          <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/85 via-transparent to-transparent pointer-events-none" />
+          <div className="absolute bottom-3 left-3 right-3 p-3 rounded-2xl bg-[#011438]/90 backdrop-blur-md border border-[#DFBF57]/45 text-center shadow-lg">
+            <span className="text-[11px] sm:text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
               5-Axis High Precision Robotic CAD/CAM Technology
             </span>
           </div>

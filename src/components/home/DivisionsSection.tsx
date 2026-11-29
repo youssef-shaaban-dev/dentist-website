@@ -63,7 +63,7 @@ export function DivisionsSection() {
       cta: t("lab.cta"),
       href: `/${locale}/laboratory`,
       image:
-        "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=85",
+        "/dental-lab-landscape.webp",
       perks: (t.raw("lab.perks") as string[]) || [],
     },
   ];
@@ -176,13 +176,13 @@ export function DivisionsSection() {
                 <div className="h-1 w-full bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13]" />
 
                 {/* Image Frame */}
-                <div className="relative h-48 sm:h-56 w-full overflow-hidden select-none border-b border-[#DFBF57]/40 bg-[#020B1D]">
+                <div className="relative h-56 sm:h-64 w-full overflow-hidden select-none border-b border-[#DFBF57]/40 bg-[#020B1D]">
                   <Image
                     src={div.image}
                     alt={div.title}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-cover object-center"
+                    className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
 
