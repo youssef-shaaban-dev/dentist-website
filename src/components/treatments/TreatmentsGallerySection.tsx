@@ -62,7 +62,7 @@ export function TreatmentsGallerySection() {
       label: isRtl ? "إعادة تأهيل وتجميل الأسنان المتهالكة" : "Enamel Restoration & Whitening",
       beforeImg: "/cases/case-4-before.jpg",
       afterImg: "/cases/case-4-after.jpg",
-      clinicalTag: isRtl ? "قشور خزفية" : "Ceramic Veneers",
+      clinicalTag: isRtl ? "عدسات لاصقة خزفية" : "Ceramic Veneers / Contact Lenses",
     },
     {
       id: "case-friend-1",
