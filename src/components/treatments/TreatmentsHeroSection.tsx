@@ -16,24 +16,25 @@ export function TreatmentsHeroSection() {
   return (
     <SplitSectionLayout
       waveVariant="A"
+      mobileOrder="royalblue-first"
       parchmentContent={
-        <div className="w-full max-w-xl mx-auto flex flex-col justify-center items-center text-center p-6 sm:p-8 lg:p-0 rounded-3xl lg:rounded-none bg-[#FCFAF5]/95 lg:bg-transparent border border-[#C8A232]/35 lg:border-0 shadow-xl lg:shadow-none backdrop-blur-md lg:backdrop-blur-none">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#C8A232]/60 bg-white/90 shadow-xs mb-4 w-fit mx-auto">
-            <ShieldCheck className="w-3.5 h-3.5 text-[#955904]" />
-            <span className="text-[11px] font-bold tracking-widest uppercase text-[#955904] font-mono">
+        <div className="w-full max-w-xl mx-auto flex flex-col justify-center items-center text-center p-6 sm:p-8 rounded-3xl bg-[#011638]/85 backdrop-blur-md border border-[#DFBF57]/35 shadow-[0_15px_40px_rgba(0,0,0,0.4)]">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#DFBF57]/50 bg-[#012052]/90 shadow-xs mb-4 w-fit mx-auto">
+            <ShieldCheck className="w-3.5 h-3.5 text-[#DFBF57]" />
+            <span className="text-[11px] font-bold tracking-widest uppercase text-[#DFBF57] font-mono">
               {isRtl ? "العلاجات المتخصصة" : "SPECIALIZED TREATMENTS"}
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-[44px] xl:text-[48px] font-bold font-display text-[#0F266A] leading-[1.2] mb-4 text-center">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-bold font-display text-white leading-[1.25] mb-4 text-center drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
             {t("headline")}
           </h1>
 
-          <p className="text-sm sm:text-base md:text-lg text-[#2A3B56] font-body leading-relaxed mb-8 max-w-xl mx-auto text-center">
+          <p className="text-sm sm:text-base md:text-[17px] text-[#FAF1DD]/90 font-body leading-relaxed mb-8 max-w-xl mx-auto text-center">
             {t("websiteCopy")}
           </p>
 
-          <div className="flex flex-wrap items-center justify-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-3">
             <Link
               href={`/${locale}/clinics#booking`}
               className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-gradient-to-r from-[#955904] via-[#C8A232] to-[#955904] text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_20px_rgba(200,162,50,0.35)] hover:shadow-[0_8px_30px_rgba(200,162,50,0.55)] transition-all duration-300 transform hover:-translate-y-0.5 cursor-pointer"
@@ -44,15 +45,15 @@ export function TreatmentsHeroSection() {
             </Link>
             <a
               href="#smile-gallery"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white border border-[#C8A232]/60 text-[#0F266A] font-bold text-xs sm:text-sm tracking-wider uppercase hover:bg-[#FAF1DC]/50 transition-all cursor-pointer shadow-xs"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-[#DFBF57]/50 text-white font-bold text-xs sm:text-sm tracking-wider uppercase transition-all cursor-pointer shadow-xs backdrop-blur-sm"
             >
               <span>{isRtl ? "معرض الحالات الحقيقية" : "Smile Gallery"}</span>
             </a>
             <a
               href="#video-testimonials"
-              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-[#FAF1DC] border border-[#C8A232]/60 text-[#9A5F13] font-bold text-xs sm:text-sm tracking-wider uppercase hover:bg-white transition-all cursor-pointer shadow-xs"
+              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-[#DFBF57]/15 hover:bg-[#DFBF57]/25 border border-[#DFBF57]/50 text-[#DFBF57] hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase transition-all cursor-pointer shadow-xs"
             >
-              <Video className="w-4 h-4 text-[#9A5F13]" />
+              <Video className="w-4 h-4 text-[#DFBF57]" />
               <span>{isRtl ? "تجارب بالفيديو" : "Video Stories"}</span>
             </a>
           </div>

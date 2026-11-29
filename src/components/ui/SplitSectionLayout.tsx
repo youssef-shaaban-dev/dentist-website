@@ -94,7 +94,7 @@ export function SplitSectionLayout({
       {/* Main Full-Width Content Grid: Left 50% / Right 50% */}
       <div className="w-full relative z-10">
         <div
-          className={`w-full grid grid-cols-1 lg:grid-cols-2 ${
+          className={`w-full grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-0 ${
             isStretch ? "items-stretch" : "items-center"
           } min-h-0`}
         >

@@ -243,7 +243,7 @@ export function SmileTransformations() {
               isRtl ? "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20" : "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
             }`}
           >
-            <div className="w-full max-w-xl mx-auto flex flex-col rounded-3xl lg:rounded-none bg-[#FCFAF5]/95 lg:bg-transparent border border-[#C8A232]/35 lg:border-0 shadow-xl lg:shadow-none backdrop-blur-md lg:backdrop-blur-none p-4 sm:p-6 lg:p-0">
+            <div className="w-full max-w-xl mx-auto flex flex-col p-2 sm:p-4 lg:p-0">
               {/* Case Selection Tabs */}
               <div className="flex flex-wrap items-center gap-2 mb-5">
                 {cases.map((item, idx) => {
