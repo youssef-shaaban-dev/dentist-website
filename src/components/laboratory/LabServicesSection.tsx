@@ -137,7 +137,7 @@ export function LabServicesSection() {
               {/* Card 1: Veneer Craftsmanship */}
               <div
                 onClick={() => setActiveTab("craft")}
-                className="relative aspect-[3/4] rounded-2xl sm:rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300"
+                className="relative aspect-[4/3] rounded-2xl sm:rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300"
               >
                 <Image
                   src="/images/veneers/veneers-craft.webp"
@@ -160,7 +160,7 @@ export function LabServicesSection() {
               {/* Card 2: Clinical Smile Result */}
               <div
                 onClick={() => setActiveTab("result")}
-                className="relative aspect-[3/4] rounded-2xl sm:rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300"
+                className="relative aspect-[4/3] rounded-2xl sm:rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300"
               >
                 <Image
                   src="/images/veneers/after.webp"
