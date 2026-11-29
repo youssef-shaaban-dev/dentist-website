@@ -678,8 +678,8 @@
     "servicesHeading": "Laboratory Services",
     "services": [
       {
-        "title": "Digital Restoration Preview",
-        "desc": "Preview the planned restoration to support discussion and design review."
+        "title": "Цифровое моделирование конструкции",
+        "desc": "Предварительный просмотр конструкции для детального обсуждения и утверждения дизайна."
       },
       {
         "title": "Ultra-Thin Highly Aesthetic Swiss Veneers",
@@ -702,8 +702,8 @@
         "desc": "Flexible removable prosthetic options for appropriate cases."
       },
       {
-        "title": "Clear Aligners",
-        "desc": "Digital planning and manufacturing services for clear aligner cases."
+        "title": "Прямая 3D-печать элайнеров (Graphy)",
+        "desc": "Сотрудничаем для создания новейших прямых элайнеров с использованием оборудования Graphy мирового уровня."
       }
     ],
     "galleryHeading": "Crafted in Detail",

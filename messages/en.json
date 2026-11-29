@@ -678,8 +678,8 @@
     "servicesHeading": "Laboratory Services",
     "services": [
       {
-        "title": "Digital Restoration Preview",
-        "desc": "Preview the planned restoration to support discussion and design review."
+        "title": "Digital Prosthetic Preview",
+        "desc": "Preview the planned prosthetic restoration to support discussion and design review."
       },
       {
         "title": "Ultra-Thin Highly Aesthetic Swiss Veneers",
@@ -702,8 +702,8 @@
         "desc": "Flexible removable prosthetic options for appropriate cases."
       },
       {
-        "title": "Clear Aligners",
-        "desc": "Digital planning and manufacturing services for clear aligner cases."
+        "title": "Direct 3D-Printed Clear Aligners",
+        "desc": "Collaborating with clinicians to deliver the latest direct clear aligners via world-leading Graphy 3D technology."
       }
     ],
     "galleryHeading": "Crafted in Detail",

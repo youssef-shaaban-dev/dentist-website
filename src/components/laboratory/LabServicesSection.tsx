@@ -56,17 +56,25 @@ export function LabServicesSection() {
                   {/* Photo Header */}
                   <div
                     className={`relative ${
-                      isLast ? "h-36 sm:h-auto sm:w-48 md:w-52" : "h-32 sm:h-36 w-full"
-                    } shrink-0 overflow-hidden bg-[#0A1128]`}
+                      isLast
+                        ? "h-44 sm:h-48 w-full sm:w-[46%] bg-[#020B1D]"
+                        : "h-32 sm:h-36 w-full bg-[#0A1128]"
+                    } shrink-0 overflow-hidden`}
                   >
                     <Image
                       src={image}
                       alt={service.title}
                       fill
-                      sizes="(max-width: 640px) 100vw, 300px"
-                      className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                      sizes="(max-width: 640px) 100vw, 360px"
+                      className={`${
+                        isLast
+                          ? "object-contain p-1.5"
+                          : "object-cover object-center"
+                      } group-hover:scale-105 transition-transform duration-500`}
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+                    {!isLast && (
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
+                    )}
                   </div>
 
                   {/* Content Area */}

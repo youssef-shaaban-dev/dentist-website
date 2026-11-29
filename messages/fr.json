@@ -678,8 +678,8 @@
     "servicesHeading": "Laboratory Services",
     "services": [
       {
-        "title": "Digital Restoration Preview",
-        "desc": "Preview the planned restoration to support discussion and design review."
+        "title": "Aperçu Numérique de la Prothèse",
+        "desc": "Visualisation de la prothèse dentaire prévue pour affiner la discussion et valider le design."
       },
       {
         "title": "Ultra-Thin Highly Aesthetic Swiss Veneers",
@@ -702,8 +702,8 @@
         "desc": "Flexible removable prosthetic options for appropriate cases."
       },
       {
-        "title": "Clear Aligners",
-        "desc": "Digital planning and manufacturing services for clear aligner cases."
+        "title": "Aligneurs Transparents Directs (Graphy)",
+        "desc": "Nous collaborons pour concevoir la dernière génération d'aligneurs transparents directs via les imprimantes Graphy."
       }
     ],
     "galleryHeading": "Crafted in Detail",
