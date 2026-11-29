@@ -27,6 +27,16 @@ const SERVICE_ICONS = [
   CheckCircle2,
 ];
 
+const SERVICE_IMAGES = [
+  "/laboratory-services/digital-restoration-preview.webp",
+  "/laboratory-services/swiss-aesthetic-veneers.webp",
+  "/laboratory-services/emax-multilayer-zirconia.webp",
+  "/laboratory-services/high-strength-zirconia.webp",
+  "/laboratory-services/titanium-bar-implants.webp",
+  "/laboratory-services/flexible-removable-dentures.webp",
+  "/laboratory-services/clear-aligners-planning.webp",
+];
+
 export function LabServicesSection() {
   const t = useTranslations("labPage");
   const { isRtl } = useLanguage();
@@ -51,22 +61,49 @@ export function LabServicesSection() {
             {isRtl ? "صنعت بدقة • صممت للتميز" : "Crafted with Precision. Designed for Excellence."}
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full text-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4 w-full text-start">
             {t.raw("services")?.map((service: { title: string; desc: string }, idx: number) => {
               const Icon = SERVICE_ICONS[idx] || CheckCircle2;
+              const image = SERVICE_IMAGES[idx];
+              const isLast = idx === 6;
+
               return (
                 <div
                   key={idx}
-                  className="p-4 rounded-2xl bg-white/90 border border-[#C8A232]/30 shadow-xs flex items-start gap-3.5 hover:border-[#C8A232] transition-colors"
+                  className={`group rounded-2xl bg-white/95 border border-[#C8A232]/35 shadow-xs hover:border-[#DFBF57] hover:shadow-lg transition-all duration-300 overflow-hidden flex ${
+                    isLast ? "sm:col-span-2 flex-col sm:flex-row" : "flex-col"
+                  }`}
                 >
-                  <div className="w-10 h-10 rounded-full bg-[#FAF1DD] border border-[#C8A232]/50 flex items-center justify-center text-[#955904] shrink-0 mt-0.5 shadow-xs">
-                    <Icon className="w-5 h-5" />
+                  {/* Photo Header */}
+                  <div
+                    className={`relative ${
+                      isLast ? "h-36 sm:h-auto sm:w-48 md:w-52" : "h-32 sm:h-36 w-full"
+                    } shrink-0 overflow-hidden bg-[#0A1128]`}
+                  >
+                    <Image
+                      src={image}
+                      alt={service.title}
+                      fill
+                      sizes="(max-width: 640px) 100vw, 300px"
+                      className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                    {/* Small floating icon badge */}
+                    <div
+                      className={`absolute top-2.5 ${
+                        isRtl ? "right-2.5" : "left-2.5"
+                      } w-7 h-7 rounded-lg bg-[#011638]/90 backdrop-blur-md border border-[#DFBF57]/50 flex items-center justify-center text-[#DFBF57] shadow-sm`}
+                    >
+                      <Icon className="w-3.5 h-3.5" />
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="text-xs sm:text-sm font-bold font-display text-[#0F266A] mb-1">
+
+                  {/* Content Area */}
+                  <div className="p-3.5 sm:p-4 flex flex-col justify-center flex-1">
+                    <h3 className="text-xs sm:text-sm font-bold font-display text-[#0F266A] mb-1 group-hover:text-[#955904] transition-colors">
                       {service.title}
                     </h3>
-                    <p className="text-[11px] sm:text-xs text-[#2A3B56]/80 font-body leading-relaxed">
+                    <p className="text-[11px] sm:text-xs text-[#2A3B56]/85 font-body leading-relaxed">
                       {service.desc}
                     </p>
                   </div>
