@@ -199,7 +199,7 @@ export function AlignersHomeSection() {
           <div className="lg:col-span-5">
             <div className="relative rounded-2xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/70 shadow-lg aspect-[4/3] group">
               <Image
-                src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1000&q=85"
+                src="/clear-aligner.png"
                 alt="The Magnificent Aligners Treatment"
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
