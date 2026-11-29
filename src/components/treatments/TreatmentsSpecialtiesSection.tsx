@@ -250,10 +250,7 @@ export function TreatmentsSpecialtiesSection() {
                   className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#25D366] via-[#2ce46f] to-[#1ebe5b] text-[#020B1D] hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_25px_rgba(37,211,102,0.45)] hover:shadow-[0_6px_35px_rgba(37,211,102,0.65)] hover:scale-[1.02] transition-all duration-300 cursor-pointer"
                 >
                   <WhatsAppIcon className="w-4 h-4 fill-current shrink-0" />
-                  <span>{isRtl ? "واتساب VIP مباشر:" : "Direct VIP WhatsApp:"}</span>
-                  <span className="font-mono text-xs font-black px-2 py-0.5 rounded-md bg-black/20 text-white" dir="ltr">
-                    01033615059
-                  </span>
+                  <span>{isRtl ? "واتساب VIP" : "VIP WhatsApp"}</span>
                 </a>
 
                 {/* Direct Phone Call Button */}
