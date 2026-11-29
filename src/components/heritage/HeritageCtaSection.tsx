@@ -1,9 +1,11 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
+import { SplitSectionLayout } from "@/components/ui/SplitSectionLayout";
 import { Crown, Sparkles, CalendarCheck, Microscope, ArrowRight, ArrowLeft } from "lucide-react";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
@@ -20,61 +22,87 @@ export function HeritageCtaSection() {
   const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
 
   return (
-    <section className="relative w-full py-16 lg:py-24 overflow-hidden bg-gradient-to-b from-[#020B1D] via-[#051538] to-[#020B1D] text-white border-t border-[#DFBF57]/30">
-      {/* Background Gold Ambient Halo */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-[#DFBF57]/15 rounded-full blur-[140px] pointer-events-none" />
+    <SplitSectionLayout
+      waveVariant="B"
+      mobileOrder="parchment-first"
+      parchmentContent={
+        <div className="w-full max-w-xl mx-auto flex flex-col justify-center items-center text-center p-6 sm:p-8 rounded-3xl bg-[#FCFAF5]/95 border border-[#C8A232]/35 shadow-xl backdrop-blur-md">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#C8A232]/60 bg-white/90 shadow-xs mb-4 w-fit mx-auto">
+            <Crown className="w-3.5 h-3.5 text-[#955904] fill-[#955904]" />
+            <span className="text-[11px] font-bold tracking-widest uppercase text-[#955904] font-mono">
+              MAGNIFICENT SMILE HERITAGE
+            </span>
+          </div>
 
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#012052]/90 border border-[#DFBF57]/60 text-[#DFBF57] font-mono text-xs font-bold tracking-widest uppercase mb-5 shadow-md">
-          <Crown className="w-3.5 h-3.5 fill-[#DFBF57]" />
-          <span>MAGNIFICENT SMILE HERITAGE</span>
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-[#0F266A] tracking-tight mb-3 text-center">
+            {t("title")}
+          </h2>
+
+          <p className="text-xs sm:text-sm text-[#2A3B56]/85 font-body leading-relaxed max-w-xl mb-6 text-center">
+            {t("desc")}
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            {/* Consultation Booking Button */}
+            <Link
+              href={`/${locale}/clinics#booking`}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#955904] via-[#C8A232] to-[#955904] text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_20px_rgba(200,162,50,0.35)] hover:shadow-[0_8px_30px_rgba(200,162,50,0.55)] transition-all duration-300 transform hover:-translate-y-0.5 cursor-pointer"
+            >
+              <CalendarCheck className="w-4 h-4 text-white" />
+              <span>{t("btn")}</span>
+              <ArrowIcon className="w-4 h-4 text-white" />
+            </Link>
+
+            {/* Direct VIP WhatsApp Button */}
+            <a
+              href={`https://wa.me/201033615059?text=${encodeURIComponent(
+                isRtl
+                  ? "مرحباً، أود الاستفسار وحجز استشارة بخصوص إرث حسي رع في عيادات Magnificent Smile."
+                  : "Hello, I would like to book a consultation at Magnificent Smile Clinic."
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-4 py-3 rounded-xl bg-[#25D366] text-[#020B1D] hover:bg-[#20ba5a] hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-sm transition-all"
+            >
+              <WhatsAppIcon className="w-4 h-4 fill-current" />
+              <span>{isRtl ? "واتساب VIP" : "VIP WhatsApp"}</span>
+            </a>
+          </div>
         </div>
+      }
+      royalBlueContent={
+        <div className="w-full max-w-lg mx-auto flex flex-col items-center">
+          {/* Digital Lab & Technology Card */}
+          <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-gradient-to-br from-[#0c1a38] via-[#030E26] to-[#081b40] border-2 border-[#C8A232]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] p-6 flex flex-col items-center justify-center text-center group">
+            <div className="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#DFBF57] pointer-events-none" />
+            <div className="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-[#DFBF57] pointer-events-none" />
+            <div className="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2 border-[#DFBF57] pointer-events-none" />
+            <div className="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-[#DFBF57] pointer-events-none" />
 
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-white mb-4 tracking-tight leading-tight">
-          {t("title")}
-        </h2>
+            <div className="w-14 h-14 rounded-2xl bg-[#DFBF57]/15 border border-[#DFBF57]/50 text-[#DFBF57] flex items-center justify-center mb-4 shadow-lg group-hover:scale-110 transition-transform">
+              <Microscope className="w-7 h-7 text-[#DFBF57]" />
+            </div>
 
-        <p className="text-xs sm:text-sm text-[#FAF1DD]/80 font-body max-w-2xl mx-auto leading-relaxed mb-8">
-          {t("desc")}
-        </p>
+            <h3 className="text-lg sm:text-xl font-bold font-display text-white mb-2">
+              {isRtl ? "المعمل الرقمي السويسري" : "Swiss Digital Dental Lab"}
+            </h3>
 
-        {/* Action Buttons Row */}
-        <div className="flex flex-wrap items-center justify-center gap-3.5 sm:gap-4">
-          {/* Booking CTA */}
-          <Link
-            href={`/${locale}/clinics#booking`}
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#DFBF57] via-[#F6E29F] to-[#DFBF57] text-[#020B1D] font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_25px_rgba(223,191,87,0.4)] hover:shadow-[0_6px_35px_rgba(223,191,87,0.6)] hover:scale-[1.02] transition-all duration-300 cursor-pointer"
-          >
-            <CalendarCheck className="w-4 h-4 text-[#020B1D]" />
-            <span>{t("btn")}</span>
-            <ArrowIcon className="w-4 h-4" />
-          </Link>
+            <p className="text-xs text-[#FAF1DD]/80 font-body max-w-xs mb-5 leading-relaxed">
+              {isRtl
+                ? "امتداد لإرث حسي رع بتقنيات الروبوتات خماسية المحاور 5-Axis الأحدث عالمياً."
+                : "The modern continuation of Hesy-Ra with world-leading 5-Axis robotic precision."}
+            </p>
 
-          {/* Dental Lab CTA */}
-          <Link
-            href={`/${locale}/laboratory`}
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-[#DFBF57]/50 text-white font-bold text-xs sm:text-sm tracking-wider uppercase transition-all duration-300 cursor-pointer shadow-xs"
-          >
-            <Microscope className="w-4 h-4 text-[#DFBF57]" />
-            <span>{t("labBtn")}</span>
-          </Link>
-
-          {/* VIP WhatsApp Direct */}
-          <a
-            href={`https://wa.me/201033615059?text=${encodeURIComponent(
-              isRtl
-                ? "مرحباً، أود الاستفسار وحجز استشارة بخصوص إرث حسي رع في عيادات Magnificent Smile."
-                : "Hello, I would like to inquire about the Heritage of Hesy-Ra and book a consultation at Magnificent Smile."
-            )}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-[#25D366] text-[#020B1D] hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_20px_rgba(37,211,102,0.35)] hover:bg-[#20ba5a] hover:scale-[1.02] transition-all duration-300 cursor-pointer"
-          >
-            <WhatsAppIcon className="w-4 h-4 fill-current shrink-0" />
-            <span>{isRtl ? "واتساب VIP: 01033615059" : "VIP WhatsApp: 01033615059"}</span>
-          </a>
+            <Link
+              href={`/${locale}/laboratory`}
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-[#DFBF57]/50 text-white font-bold text-xs uppercase tracking-wider transition-all"
+            >
+              <span>{t("labBtn")}</span>
+              <ArrowIcon className="w-3.5 h-3.5 text-[#DFBF57]" />
+            </Link>
+          </div>
         </div>
-      </div>
-    </section>
+      }
+    />
   );
 }
