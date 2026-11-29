@@ -5,27 +5,7 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionLayout } from "@/components/ui/SplitSectionLayout";
-import {
-  Scan,
-  ShieldCheck,
-  Layers,
-  Wrench,
-  Smile,
-  Crown,
-  CheckCircle2,
-  Sparkles,
-  Maximize2,
-} from "lucide-react";
-
-const SERVICE_ICONS = [
-  Scan,
-  Crown,
-  Layers,
-  ShieldCheck,
-  Wrench,
-  Smile,
-  CheckCircle2,
-];
+import { ShieldCheck } from "lucide-react";
 
 const SERVICE_IMAGES = [
   "/laboratory-services/digital-restoration-preview.webp",
@@ -63,7 +43,6 @@ export function LabServicesSection() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4 w-full text-start">
             {t.raw("services")?.map((service: { title: string; desc: string }, idx: number) => {
-              const Icon = SERVICE_ICONS[idx] || CheckCircle2;
               const image = SERVICE_IMAGES[idx];
               const isLast = idx === 6;
 
@@ -87,15 +66,7 @@ export function LabServicesSection() {
                       sizes="(max-width: 640px) 100vw, 300px"
                       className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-                    {/* Small floating icon badge */}
-                    <div
-                      className={`absolute top-2.5 ${
-                        isRtl ? "right-2.5" : "left-2.5"
-                      } w-7 h-7 rounded-lg bg-[#011638]/90 backdrop-blur-md border border-[#DFBF57]/50 flex items-center justify-center text-[#DFBF57] shadow-sm`}
-                    >
-                      <Icon className="w-3.5 h-3.5" />
-                    </div>
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
                   </div>
 
                   {/* Content Area */}
