@@ -9,7 +9,7 @@ import { ShieldCheck } from "lucide-react";
 
 const SERVICE_IMAGES = [
   "/laboratory-services/digital-restoration-preview.webp",
-  "/laboratory-services/swiss-aesthetic-veneers.webp",
+  "/laboratory-services/swiss-aesthetic-veneers-v2.webp",
   "/laboratory-services/emax-multilayer-zirconia.webp",
   "/laboratory-services/high-strength-zirconia.webp",
   "/laboratory-services/titanium-bar-implants.webp",
@@ -137,10 +137,10 @@ export function LabServicesSection() {
               {/* Card 1: Veneer Craftsmanship */}
               <div
                 onClick={() => setActiveTab("craft")}
-                className="relative aspect-[4/3] rounded-2xl sm:rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300"
+                className="relative aspect-[16/10] rounded-2xl sm:rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300"
               >
                 <Image
-                  src="/images/veneers/veneers-craft.webp"
+                  src="/images/veneers/veneers-craft-v2.webp"
                   alt="Swiss Ultra-Thin Veneers Craftsmanship"
                   fill
                   sizes="(max-width: 1024px) 50vw, 25vw"
@@ -160,7 +160,7 @@ export function LabServicesSection() {
               {/* Card 2: Clinical Smile Result */}
               <div
                 onClick={() => setActiveTab("result")}
-                className="relative aspect-[4/3] rounded-2xl sm:rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300"
+                className="relative aspect-[16/10] rounded-2xl sm:rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300"
               >
                 <Image
                   src="/images/veneers/after.webp"
@@ -184,9 +184,9 @@ export function LabServicesSection() {
 
           {/* SINGLE LARGE CARD: VENEER CRAFT */}
           {activeTab === "craft" && (
-            <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] group animate-fadeIn">
+            <div className="relative w-full aspect-[16/10] rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] group animate-fadeIn">
               <Image
-                src="/images/veneers/veneers-craft.webp"
+                src="/images/veneers/veneers-craft-v2.webp"
                 alt="Swiss Ultra-Thin Veneers Craftsmanship"
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
