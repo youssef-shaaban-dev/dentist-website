@@ -13,9 +13,9 @@ import {
   CalendarCheck,
   ArrowRight,
   ArrowLeft,
-  EyeOff,
-  Unlock,
   Plane,
+  EyeOff,
+  Smartphone,
   Smile,
   ShieldCheck,
   CheckCircle2,
@@ -46,7 +46,7 @@ export function AlignersHomeSection() {
   const journeySteps: JourneyStep[] = (t.raw("journeySteps") as JourneyStep[]) || [];
   const benefits: AlignerBenefit[] = (t.raw("benefits") as AlignerBenefit[]) || [];
 
-  const benefitIcons = [EyeOff, Unlock, Plane];
+  const benefitIcons = [Plane, EyeOff, Smartphone];
 
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
