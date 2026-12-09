@@ -141,9 +141,9 @@ export function TreatmentsSpecialtiesSection() {
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Visual Showcase (5 Cols) */}
             <div className="lg:col-span-5 relative">
-              <div className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden bg-[#0A1128] border-2 border-[#DFBF57]/80 shadow-2xl">
+              <div className="relative aspect-12/7 w-full rounded-2xl overflow-hidden bg-[#0A1128] border-2 border-gold-bright/80 shadow-2xl">
                 <Image
-                  src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=85"
+                  src="/images/vip-service.png"
                   alt={t("vipService.title")}
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
