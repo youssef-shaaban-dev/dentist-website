@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import { createPortal } from "react-dom";
 import Image from "next/image";
 import { gsap } from "gsap";
 import { useTranslations } from "next-intl";
@@ -31,15 +32,24 @@ export function HeroSection() {
 
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
 
-  // Prevent background scrolling when video modal is open
+  // Prevent background scrolling and support Escape key when video modal is open
   useEffect(() => {
-    if (isVideoModalOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
+    if (!isVideoModalOpen) {
       document.body.style.overflow = "";
+      return;
     }
+
+    document.body.style.overflow = "hidden";
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setIsVideoModalOpen(false);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+
     return () => {
       document.body.style.overflow = "";
+      window.removeEventListener("keydown", handleKeyDown);
     };
   }, [isVideoModalOpen]);
 
@@ -243,10 +253,10 @@ export function HeroSection() {
                       loop
                       muted
                       playsInline
-                      poster="/images/hero-real-smile.jpg"
+                      poster="/images/hero-video-poster.jpg"
                       className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover/vid:scale-105"
                     >
-                      <source src="/videos/dentist-clinic-6592.mp4" type="video/mp4" />
+                      <source src="/videos/hero-video.mp4" type="video/mp4" />
                     </video>
 
                     {/* Gradient Vignette Overlay for Contrast */}
@@ -303,72 +313,76 @@ export function HeroSection() {
       {/* =================================================================== */}
       {/* 6. CINEMATIC CLINIC TOUR VIDEO MODAL (Expand / Minimize UX)         */}
       {/* =================================================================== */}
-      {isVideoModalOpen && (
-        <div
-          onClick={() => setIsVideoModalOpen(false)}
-          className="fixed inset-0 z-[9999] flex items-center justify-center p-3 sm:p-6 bg-black/95 backdrop-blur-xl animate-fadeIn"
-          role="dialog"
-          aria-modal="true"
-        >
+      {typeof document !== "undefined" &&
+        isVideoModalOpen &&
+        createPortal(
           <div
-            onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-4xl rounded-3xl overflow-hidden border-2 border-[#C8A232] bg-[#020B1D] shadow-[0_25px_70px_rgba(0,0,0,0.85)] flex flex-col max-h-[92vh]"
+            onClick={() => setIsVideoModalOpen(false)}
+            className="fixed inset-0 z-[9999] flex items-center justify-center p-3 sm:p-6 bg-black/95 backdrop-blur-xl animate-fadeIn"
+            dir={isRtl ? "rtl" : "ltr"}
+            role="dialog"
+            aria-modal="true"
           >
-            {/* Modal Header */}
-            <div className="flex items-center justify-between p-3.5 sm:p-4 bg-[#010E24] border-b border-[#C8A232]/40">
-              <div className="flex items-center gap-2 text-white min-w-0">
-                <Crown className="w-4 h-4 text-[#DFBF57] shrink-0" />
-                <span className="text-xs sm:text-sm font-bold font-display truncate">
-                  {isRtl ? "جولة في مراكز ماغنيفيسنت سمايل الطبية" : "Magnificent Smile Dental Centers Tour"}
+            <div
+              onClick={(e) => e.stopPropagation()}
+              className="relative w-full max-w-4xl rounded-3xl overflow-hidden border-2 border-[#C8A232] bg-[#020B1D] shadow-[0_25px_70px_rgba(0,0,0,0.85)] flex flex-col max-h-[90vh]"
+            >
+              {/* Modal Header */}
+              <div className="flex items-center justify-between p-3.5 sm:p-4 bg-[#010E24] border-b border-[#C8A232]/40 shrink-0">
+                <div className="flex items-center gap-2 text-white min-w-0">
+                  <Crown className="w-4 h-4 text-[#DFBF57] shrink-0" />
+                  <span className="text-xs sm:text-sm font-bold font-display truncate">
+                    {isRtl ? "جولة في مراكز ماغنيفيسنت سمايل الطبية" : "Magnificent Smile Dental Centers Tour"}
+                  </span>
+                </div>
+
+                {/* Action Buttons (Minimize + Close) */}
+                <div className="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => setIsVideoModalOpen(false)}
+                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 active:scale-95 text-white text-xs font-bold border border-[#DFBF57]/40 transition-all cursor-pointer"
+                    title={isRtl ? "تصغير الفيديو" : "Minimize Video"}
+                  >
+                    <Minimize2 className="w-3.5 h-3.5 text-[#DFBF57]" />
+                    <span>{isRtl ? "تصغير" : "Minimize"}</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setIsVideoModalOpen(false)}
+                    className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors cursor-pointer"
+                    aria-label="Close video"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                </div>
+              </div>
+
+              {/* Video Viewport */}
+              <div className="relative aspect-video w-full bg-black flex items-center justify-center min-h-0">
+                <video
+                  autoPlay
+                  controls
+                  playsInline
+                  poster="/images/hero-video-poster.jpg"
+                  className="w-full h-full object-contain"
+                >
+                  <source src="/videos/hero-video.mp4" type="video/mp4" />
+                </video>
+              </div>
+
+              {/* Modal Footer hint for Mobile */}
+              <div className="px-4 py-2 bg-[#010E24] border-t border-[#DFBF57]/20 flex items-center justify-between text-[11px] text-[#CBD5E1] shrink-0">
+                <span className="font-mono text-[#DFBF57]">MAGNIFICENT SMILE CLINIC</span>
+                <span className="text-white/60">
+                  {isRtl ? "اضغط على تصغير أو خارج الفيديو للرجوع" : "Tap minimize or outside to return"}
                 </span>
               </div>
-
-              {/* Action Buttons (Minimize + Close) */}
-              <div className="flex items-center gap-2 shrink-0">
-                <button
-                  type="button"
-                  onClick={() => setIsVideoModalOpen(false)}
-                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 active:scale-95 text-white text-xs font-bold border border-[#DFBF57]/40 transition-all cursor-pointer"
-                  title={isRtl ? "تصغير الفيديو" : "Minimize Video"}
-                >
-                  <Minimize2 className="w-3.5 h-3.5 text-[#DFBF57]" />
-                  <span>{isRtl ? "تصغير" : "Minimize"}</span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => setIsVideoModalOpen(false)}
-                  className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors cursor-pointer"
-                  aria-label="Close video"
-                >
-                  <X className="w-4 h-4" />
-                </button>
-              </div>
             </div>
-
-            {/* Video Viewport */}
-            <div className="relative aspect-video w-full bg-black flex items-center justify-center">
-              <video
-                autoPlay
-                controls
-                playsInline
-                className="w-full h-full object-contain"
-              >
-                <source src="/videos/dentist-clinic-6592.mp4" type="video/mp4" />
-                <source src="/videos/hero-dental.mp4" type="video/mp4" />
-              </video>
-            </div>
-
-            {/* Modal Footer hint for Mobile */}
-            <div className="px-4 py-2 bg-[#010E24] border-t border-[#DFBF57]/20 flex items-center justify-between text-[11px] text-[#CBD5E1]">
-              <span className="font-mono text-[#DFBF57]">MAGNIFICENT SMILE CLINIC</span>
-              <span className="text-white/60">
-                {isRtl ? "اضغط على تصغير أو خارج الفيديو للرجوع" : "Tap minimize or outside to return"}
-              </span>
-            </div>
-          </div>
-        </div>
-      )}
+          </div>,
+          document.body
+        )}
     </section>
   );
 }
