@@ -13,15 +13,15 @@ export function LabMaterialsGallerySection() {
   const galleryImages = [
     {
       title: isRtl ? "عدسات فينير سويسرية فائقة النحافة" : "Ultra-Thin Aesthetic Veneers",
-      image: "/TechnologyandMaterials/aesthetic-veneers.webp",
+      image: "/images/TechnologyandMaterials/aesthetic-veneers.webp",
     },
     {
       title: isRtl ? "تيجان زركونيا وإيماكس متعددة الطبقات" : "Multilayer Zirconia & E.max Crowns",
-      image: "/TechnologyandMaterials/zirconia-crowns.webp",
+      image: "/images/TechnologyandMaterials/zirconia-crowns.webp",
     },
     {
       title: isRtl ? "تعويضات زراعة دقيقة بنظام Titanium Bar" : "Precision Implant Titanium Bar Prosthetics",
-      image: "/TechnologyandMaterials/implant-prosthetics.webp",
+      image: "/images/TechnologyandMaterials/implant-prosthetics.webp",
     },
   ];
 

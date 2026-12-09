@@ -92,8 +92,8 @@ export function SmileTransformations() {
       title: isRtl
         ? "زراعة القوس الكامل All-on-6 وتثبيت جسر زركونيا دائم"
         : "Full Arch All-on-6 Rehabilitation with Prettau Zirconia",
-      beforeImage: "/cases/case-1-before.jpg",
-      afterImage: "/cases/case-1-after.jpg",
+      beforeImage: "/images/cases/case-1-before.jpg",
+      afterImage: "/images/cases/case-1-after.jpg",
       beforeLabel: isRtl ? "قبل العلاج • تسوس حاد وفقدان أسنان" : "Before: Severe Decay & Missing Teeth",
       afterLabel: isRtl ? "بعد العلاج • فك متكامل وأسنان نظيفة" : "After: Fully Restored Arch",
       specs: [
@@ -108,8 +108,8 @@ export function SmileTransformations() {
       title: isRtl
         ? "ترميم كامل الابتسامة بعدسات إيماكس (E.max)"
         : "Smile Restoration with Handcrafted E.max Veneers",
-      beforeImage: "/cases/case-2-before.jpg",
-      afterImage: "/cases/case-2-after.jpg",
+      beforeImage: "/images/cases/case-2-before.jpg",
+      afterImage: "/images/cases/case-2-after.jpg",
       beforeLabel: isRtl ? "قبل العلاج • تآكل وكسور بالقواطع" : "Before: Broken & Worn Incisors",
       afterLabel: isRtl ? "بعد العلاج • ابتسامة ملكية ناصعة" : "After: Pristine Royal Smile",
       specs: [
@@ -124,8 +124,8 @@ export function SmileTransformations() {
       title: isRtl
         ? "تجميل الابتسامة اللثوية وإعادة هندسة حواف الأسنان"
         : "Gingival Smile Recontouring & E.max Veneers",
-      beforeImage: "/cases/case-7-before.jpg",
-      afterImage: "/cases/case-7-after.jpg",
+      beforeImage: "/images/cases/case-7-before.jpg",
+      afterImage: "/images/cases/case-7-after.jpg",
       beforeLabel: isRtl ? "قبل العلاج • عدم تناسق لثوي وتصبغات" : "Before: Gummy & Uneven Alignment",
       afterLabel: isRtl ? "بعد العلاج • تناسق لثوي وبياض كريستالي" : "After: Symmetrical Crystal Smile",
       specs: [
@@ -140,8 +140,8 @@ export function SmileTransformations() {
       title: isRtl
         ? "تصميم ابتسامة هوليوود الرقمية المتكاملة"
         : "Complete 3D Digital Hollywood Smile Makeover",
-      beforeImage: "/cases/case-8-before.jpg",
-      afterImage: "/cases/case-8-after.jpg",
+      beforeImage: "/images/cases/case-8-before.jpg",
+      afterImage: "/images/cases/case-8-after.jpg",
       beforeLabel: isRtl ? "قبل العلاج • تفاوت في الاصطفاف واصفرار" : "Before: Misaligned & Stained",
       afterLabel: isRtl ? "بعد العلاج • ابتسامة بيضاء مشرقة ومتوازنة" : "After: Radiant Symmetrical Smile",
       specs: [
