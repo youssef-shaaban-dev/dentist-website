@@ -37,7 +37,7 @@ export function DivisionsSection() {
       cta: t("clinics.cta"),
       href: `/${locale}/treatments`,
       image:
-        "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85",
+        "/images/home/dental-clinics.png",
       perks: (t.raw("clinics.perks") as string[]) || [],
     },
     {
