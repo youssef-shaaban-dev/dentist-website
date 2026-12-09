@@ -1,10 +1,8 @@
-"use client";
-
 import { HieroglyphicWall } from "@/components/ui/HieroglyphicWall";
 import { HeroSection } from "@/components/hero/HeroSection";
 import { DivisionsSection } from "@/components/home/DivisionsSection";
 import { SmileTransformations } from "@/components/home/SmileTransformations";
-import { SpecialistsSection } from "@/components/home/SpecialistsSection";
+import { OurDoctors } from "@/components/home/OurDoctors";
 import { LocationsBookingSection } from "@/components/home/LocationsBookingSection";
 import { AlignersHomeSection } from "@/components/home/AlignersHomeSection";
 import { LaboratoryHomeSection } from "@/components/home/LaboratoryHomeSection";
@@ -28,7 +26,7 @@ export default function Home() {
       <SmileTransformations />
 
       {/* 4. Section 04: Our Doctors (5 Doctors in exact order) */}
-      <SpecialistsSection />
+      <OurDoctors />
 
       {/* 5. Section 05: Our Locations and Booking (3 Branches -> /clinics) */}
       <LocationsBookingSection />

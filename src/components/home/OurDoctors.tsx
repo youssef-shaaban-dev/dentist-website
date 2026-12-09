@@ -16,7 +16,7 @@ interface DoctorItem {
   image: string;
 }
 
-export function SpecialistsSection() {
+export function OurDoctors() {
   const t = useTranslations("doctors");
   const { isRtl } = useLanguage();
 
@@ -31,35 +31,35 @@ export function SpecialistsSection() {
       name: t("list.0.name"),
       role: t("list.0.role"),
       image:
-        "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=85",
+        "/images/doctors/dr.amr-khaled.png",
     },
     {
       id: "sally-mosallam",
       name: t("list.1.name"),
       role: t("list.1.role"),
       image:
-        "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=85",
+        "/images/doctors/dr.sally-mosallam.png",
     },
     {
       id: "mohamed-hamdy",
       name: t("list.2.name"),
       role: t("list.2.role"),
       image:
-        "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=85",
+        "/images/doctors/dr.mohamed-hamdy.png",
     },
     {
       id: "ahmed-magdy",
       name: t("list.3.name"),
       role: t("list.3.role"),
       image:
-        "https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=800&q=85",
+        "/images/doctors/dr.ahmed-magdy.png",
     },
     {
       id: "ahmed-abdel-halim",
       name: t("list.4.name"),
       role: t("list.4.role"),
       image:
-        "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=85",
+        "/images/doctors/dr.ahmed-abdel-halim.png",
     },
   ];
 

@@ -152,7 +152,7 @@ export function LaboratoryHomeSection() {
           {/* Framed Photo Container (Elegant tall portrait proportion) */}
           <div className="relative w-62 h-78 sm:w-60 sm:h-72 md:w-76 md:h-100 rounded-2xl overflow-hidden bg-[#020B1D] border-2 border-[#DFBF57] shadow-xl shrink-0">
             <Image
-              src="/images/doctors/abdulkader-dorgham.webp"
+              src="/images/doctors/dr.abdulkader-dorgham.webp"
               alt={t("managerName")}
               fill
               sizes="(max-width: 768px) 224px, 260px"
