@@ -28,7 +28,7 @@ export function LocationsBookingSection() {
       address: t("branches.hurghada.address"),
       phone: t("branches.hurghada.phone"),
       phoneRaw: "+201122208262",
-      href: "/clinics#hurghada",
+      href: `/${locale}/clinics#hurghada`,
       image:
         "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=85",
       badge: isRtl ? "فرع الغردقة • البحر الأحمر" : "HURGHADA BRANCH",
@@ -40,7 +40,7 @@ export function LocationsBookingSection() {
       address: t("branches.zayed.address"),
       phone: t("branches.zayed.phone"),
       phoneRaw: "+201114159449",
-      href: "/clinics#sheikh-zayed",
+      href: `/${locale}/clinics#sheikh-zayed`,
       image:
         "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85",
       badge: isRtl ? "المقر الرئيسي • بيفرلي هيلز" : "FLAGSHIP BRANCH",
@@ -53,7 +53,7 @@ export function LocationsBookingSection() {
       address: t("branches.giza.address"),
       phone: t("branches.giza.phone"),
       phoneRaw: "+201124336636",
-      href: "/clinics#giza",
+      href: `/${locale}/clinics#giza`,
       image:
         "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=85",
       badge: isRtl ? "فرع الجيزة • شارع الهرم" : "GIZA BRANCH",
