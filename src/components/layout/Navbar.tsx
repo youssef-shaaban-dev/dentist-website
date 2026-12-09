@@ -174,7 +174,7 @@ export function Navbar() {
             <div className="relative h-16 sm:h-20 md:h-24 w-28 sm:w-36 md:w-44 transition-all duration-300 group-hover:scale-105">
               {/* Variant 1: Golden letters with glowing gold halo for deep navy dark header */}
               <Image
-                src="/logo-clean.png"
+                src="/main-logo.png"
                 alt="Magnificent Smile Dental Clinic"
                 fill
                 sizes="(max-width: 640px) 140px, 200px"
@@ -186,7 +186,7 @@ export function Navbar() {
 
               {/* Variant 2: Crisp Deep Navy lettering for light/scrolled header — 100% readable! */}
               <Image
-                src="/logo-dark.png"
+                src="/main-logo.png"
                 alt="Magnificent Smile Dental Clinic"
                 fill
                 sizes="(max-width: 640px) 140px, 200px"

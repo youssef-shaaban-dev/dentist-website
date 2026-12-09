@@ -70,7 +70,7 @@ export function Footer() {
             <Link href={`/${locale}`} className="flex items-center gap-3.5 mb-4 group">
               <div className="relative h-14 sm:h-16 aspect-[6/5]">
                 <Image
-                  src="/logo.png"
+                  src="/main-logo.png"
                   alt="Magnificent Smile"
                   fill
                   sizes="96px"
