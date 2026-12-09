@@ -91,33 +91,7 @@ export function Footer() {
               {t("manifesto")}
             </p>
 
-            {/* VIP Direct Concierge Capsule */}
-            <div className="p-3 rounded-2xl bg-gradient-to-r from-[#DFBF57]/15 via-white/5 to-transparent border border-[#DFBF57]/40 max-w-md flex items-center justify-between gap-3">
-              <div className="flex items-center gap-2">
-                <Crown className="w-4 h-4 text-[#DFBF57] fill-[#DFBF57] shrink-0" />
-                <div>
-                  <span className="text-[11px] font-bold text-[#DFBF57] block font-mono">
-                    {isRtl ? "خدمة كبار الشخصيات VIP" : "VIP Executive Concierge"}
-                  </span>
-                  <a href="tel:+201033615059" className="text-xs font-mono font-bold text-white hover:text-[#DFBF57]" dir="ltr">
-                    01033615059
-                  </a>
-                </div>
-              </div>
-              <a
-                href={`https://wa.me/201033615059?text=${encodeURIComponent(
-                  isRtl
-                    ? "مرحباً، أود الاستفسار وحجز خدمة كبار الشخصيات VIP في عيادات Magnificent Smile."
-                    : "Hello, I would like to inquire about the VIP Executive Service at Magnificent Smile Clinic."
-                )}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#25D366] text-[#020B1D] hover:bg-[#20ba5a] text-xs font-bold transition-all shadow-xs"
-              >
-                <WhatsAppIcon className="w-3.5 h-3.5 fill-current" />
-                <span>{isRtl ? "واتساب VIP" : "VIP WhatsApp"}</span>
-              </a>
-            </div>
+         
           </div>
 
           {/* Navigation Links (3 cols) */}

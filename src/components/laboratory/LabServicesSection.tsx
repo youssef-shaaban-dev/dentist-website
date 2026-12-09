@@ -8,13 +8,13 @@ import { SplitSectionLayout } from "@/components/ui/SplitSectionLayout";
 import { ShieldCheck } from "lucide-react";
 
 const SERVICE_IMAGES = [
-  "/laboratory-services/digital-restoration-preview.webp",
-  "/laboratory-services/swiss-aesthetic-veneers-v2.webp",
-  "/laboratory-services/emax-multilayer-zirconia.webp",
-  "/laboratory-services/high-strength-zirconia.webp",
-  "/laboratory-services/titanium-bar-implants.webp",
-  "/laboratory-services/flexible-removable-dentures.webp",
-  "/laboratory-services/clear-aligners-planning.webp",
+  "/images/laboratory-services/digital-restoration-preview.webp",
+  "/images/laboratory-services/swiss-aesthetic-veneers-v2.webp",
+  "/images/laboratory-services/emax-multilayer-zirconia.webp",
+  "/images/laboratory-services/high-strength-zirconia.webp",
+  "/images/laboratory-services/titanium-bar-implants.webp",
+  "/images/laboratory-services/flexible-removable-dentures.webp",
+  "/images/laboratory-services/clear-aligners-planning.webp",
 ];
 
 export function LabServicesSection() {
