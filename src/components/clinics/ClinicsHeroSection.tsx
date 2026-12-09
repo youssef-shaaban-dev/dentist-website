@@ -53,7 +53,7 @@ export function ClinicsHeroSection() {
       royalBlueContent={
         <div className="relative w-full max-w-lg aspect-[4/3] rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/70 shadow-[0_16px_45px_rgba(1,32,82,0.65)] mx-auto">
           <Image
-            src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=85"
+            src="/images/clinics/clinics-hero.png"
             alt="Magnificent Smile Dental Clinic"
             fill
             sizes="(max-width: 1024px) 100vw, 40vw"

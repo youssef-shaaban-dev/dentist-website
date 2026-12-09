@@ -21,7 +21,7 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
     phoneRaw: "+201122208262",
     mapUrl: "https://maps.google.com/?q=Al+Kawthar+Metro+Street+Hurghada+Egypt",
     image:
-      "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=85",
+      "/images/clinics/hurghada/1.png",
   },
   {
     id: "sheikh-zayed",
@@ -34,7 +34,7 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
     phoneRaw: "+201114159449",
     mapUrl: "https://maps.google.com/?q=Icon+Mall+Gate+9+Beverly+Hills+Sheikh+Zayed+Egypt",
     image:
-      "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85",
+      "/images/clinics/baverly/1.png",
     featured: true,
   },
   {
@@ -48,7 +48,7 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
     phoneRaw: "+201124336636",
     mapUrl: "https://maps.google.com/?q=El+Taawun+Haram+Street+Giza+Egypt",
     image:
-      "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=85",
+      "/images/clinics/haram/1.png",
   },
 ];
 

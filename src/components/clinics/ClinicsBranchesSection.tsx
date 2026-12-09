@@ -76,7 +76,7 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                 }`}
               >
                 {/* Branch Image */}
-                <div className="relative w-full h-56 overflow-hidden bg-[#0A1128]">
+                <div className="relative aspect-4/3 overflow-hidden bg-[#0A1128]">
                   <Image
                     src={branch.image}
                     alt={isRtl ? branch.nameAr : branch.name}
@@ -85,13 +85,6 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                     className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
-
-                  {/* Featured Stamp */}
-                  {branch.featured && (
-                    <div className="absolute top-3.5 right-3.5 px-3 py-1 rounded-full bg-[#012052] border border-[#DFBF57] text-[#DFBF57] text-[10px] font-mono font-bold shadow-md">
-                      {isRtl ? "الفرع الرئيسي" : "FLAGSHIP"}
-                    </div>
-                  )}
 
                   <div className="absolute bottom-3 left-4 right-4">
                     <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block mb-0.5">
