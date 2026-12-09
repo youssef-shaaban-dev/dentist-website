@@ -1,13 +1,13 @@
 "use client";
 
-import React, { useRef, useEffect } from "react";
-import Image from "next/image";
+import { useRef, useEffect } from "react";
 import Link from "next/link";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionBackground } from "@/components/ui/SplitSectionBackground";
+import { BranchImageSlider } from "@/components/ui/BranchImageSlider";
 import { MapPin, Phone, CalendarCheck, ArrowRight, ArrowLeft } from "lucide-react";
 
 export function LocationsBookingSection() {
@@ -29,8 +29,10 @@ export function LocationsBookingSection() {
       phone: t("branches.hurghada.phone"),
       phoneRaw: "+201122208262",
       href: `/${locale}/clinics#hurghada`,
-      image:
+      images: [
         "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=85",
+        
+      ],
       badge: isRtl ? "فرع الغردقة • البحر الأحمر" : "HURGHADA BRANCH",
     },
     {
@@ -41,8 +43,10 @@ export function LocationsBookingSection() {
       phone: t("branches.zayed.phone"),
       phoneRaw: "+201114159449",
       href: `/${locale}/clinics#sheikh-zayed`,
-      image:
+      images: [
         "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85",
+     
+      ],
       badge: isRtl ? "فرع الشيخ زايد • بيفرلي هيلز" : "SHEIKH ZAYED BRANCH",
     },
     {
@@ -53,8 +57,9 @@ export function LocationsBookingSection() {
       phone: t("branches.giza.phone"),
       phoneRaw: "+201124336636",
       href: `/${locale}/clinics#giza`,
-      image:
+      images: [
         "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=85",
+      ],
       badge: isRtl ? "فرع الجيزة • شارع الهرم" : "GIZA BRANCH",
     },
   ];
@@ -63,7 +68,6 @@ export function LocationsBookingSection() {
     gsap.registerPlugin(ScrollTrigger);
 
     const ctx = gsap.context(() => {
-      // Animate section header
       if (headerRef.current) {
         gsap.fromTo(
           headerRef.current.children,
@@ -83,7 +87,6 @@ export function LocationsBookingSection() {
         );
       }
 
-      // Animate branch cards
       if (cardsRef.current) {
         gsap.fromTo(
           cardsRef.current.children,
@@ -104,7 +107,6 @@ export function LocationsBookingSection() {
         );
       }
 
-      // Animate bottom CTA bar
       if (ctaBarRef.current) {
         gsap.fromTo(
           ctaBarRef.current,
@@ -134,16 +136,13 @@ export function LocationsBookingSection() {
       className="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 overflow-hidden z-20 shadow-2xl"
       dir={isRtl ? "rtl" : "ltr"}
     >
-      {/* Signature Split Background */}
       <SplitSectionBackground inverted={!isRtl} />
 
       <div className="max-w-7xl mx-auto relative z-10">
-        {/* ── Section Header — Royal Glass Capsule ── */}
         <div
           ref={headerRef}
           className="max-w-3xl mx-auto mb-12 sm:mb-16 p-6 sm:p-8 rounded-3xl bg-[#011638]/80 backdrop-blur-md border border-gold-bright/35 shadow-[0_15px_40px_rgba(0,0,0,0.4)] text-center"
         >
-          {/* Badge */}
           <div className="flex items-center justify-center gap-2.5 mb-4">
             <span className="h-[1px] w-8 sm:w-12 bg-gold-bright/60" />
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gold-bright/50 bg-[#012052]/90 backdrop-blur-md shadow-md">
@@ -155,18 +154,15 @@ export function LocationsBookingSection() {
             <span className="h-[1px] w-8 sm:w-12 bg-gold-bright/60" />
           </div>
 
-          {/* Headline */}
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-bold font-display leading-[1.28] mb-3 text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
             {t("headline")}
           </h2>
 
-          {/* Subtitle */}
           <p className="text-sm sm:text-base md:text-[17px] text-[#FAF1DD]/95 leading-relaxed font-body">
             {t("websiteCopy")}
           </p>
         </div>
 
-        {/* ── 3-Column Branch Cards Grid ── */}
         <div
           ref={cardsRef}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"
@@ -174,25 +170,22 @@ export function LocationsBookingSection() {
           {branches.map((branch) => (
             <div
               key={branch.id}
-              className={`relative rounded-3xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] flex flex-col `}
+              className="relative rounded-3xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] flex flex-col"
             >
-              {/* Gold Accent Bar */}
               <div className="h-1 w-full bg-gradient-to-r from-[#9A5F13] via-gold-bright to-[#9A5F13]" />
 
-              {/* Branch Photo */}
+              {/* Branch Photo / Slider */}
               <div className="relative h-48 sm:h-56 w-full overflow-hidden select-none bg-[#020B1D]">
-                <Image
-                  src={branch.image}
+                <BranchImageSlider
+                  images={branch.images}
                   alt={branch.name}
-                  fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover object-center"
+                  imageClassName="object-cover object-center"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent z-10" />
 
-                {/* Badge on Photo */}
-                <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10`}>
-                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/95  text-white text-[10px] sm:text-xs font-bold shadow-md backdrop-blur-md">
+                <div className={`pointer-events-none absolute top-3 ${isRtl ? "left-3" : "right-3"} z-20`}>
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/95 text-white text-[10px] sm:text-xs font-bold shadow-md backdrop-blur-md">
                     <MapPin className="w-3.5 h-3.5 text-gold-bright" />
                     <span>{branch.badge}</span>
                   </div>
@@ -201,12 +194,10 @@ export function LocationsBookingSection() {
 
               {/* Card Content */}
               <div className="flex flex-col flex-1 p-5 sm:p-6">
-                {/* Branch Name */}
                 <h3 className="text-lg sm:text-xl font-bold font-display text-white mb-3">
                   {branch.name}
                 </h3>
 
-                {/* Address */}
                 <div className="flex items-start gap-2 mb-2">
                   <MapPin className="w-4 h-4 text-gold-bright mt-0.5 shrink-0" />
                   <span className="text-sm text-[#B8C5D9] font-body leading-snug">
@@ -214,7 +205,6 @@ export function LocationsBookingSection() {
                   </span>
                 </div>
 
-                {/* Phone */}
                 <div className="flex items-center gap-2 mb-5">
                   <Phone className="w-4 h-4 text-gold-bright shrink-0" />
                   <a
@@ -226,10 +216,8 @@ export function LocationsBookingSection() {
                   </a>
                 </div>
 
-                {/* Spacer to push CTA to bottom */}
                 <div className="flex-1" />
 
-                {/* CTA Button */}
                 <Link
                   href={branch.href}
                   className="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-xl bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white font-bold text-xs sm:text-sm uppercase tracking-wider shadow-md hover:shadow-lg hover:brightness-110 transition-all font-body cursor-pointer"
@@ -243,7 +231,6 @@ export function LocationsBookingSection() {
           ))}
         </div>
 
-        {/* ── Full-width CTA Bar ── */}
         <div
           ref={ctaBarRef}
           className="mt-10 sm:mt-14 flex flex-col sm:flex-row items-center justify-center gap-4"

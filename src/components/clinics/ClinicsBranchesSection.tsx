@@ -1,10 +1,9 @@
 "use client";
 
-import React from "react";
-import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionBackground } from "@/components/ui/SplitSectionBackground";
+import { BranchImageSlider } from "@/components/ui/BranchImageSlider";
 import { MapPin, PhoneCall, ExternalLink } from "lucide-react";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
@@ -25,7 +24,8 @@ export interface ClinicBranch {
   phone: string;
   phoneRaw: string;
   mapUrl: string;
-  image: string;
+  images?: string[];
+  image?: string; 
   featured?: boolean;
 }
 
@@ -56,6 +56,13 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {branches.map((branch) => {
+            const branchImages =
+              branch.images && branch.images.length > 0
+                ? branch.images
+                : branch.image
+                ? [branch.image]
+                : [];
+
             const whatsappBranchUrl = `https://wa.me/${branch.phoneRaw.replace(
               /[^0-9]/g,
               ""
@@ -75,18 +82,17 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                     : "border-[#C8A232]/35 hover:border-[#C8A232]"
                 }`}
               >
-                {/* Branch Image */}
+                {/* Branch Image / Slider */}
                 <div className="relative aspect-4/3 overflow-hidden bg-[#0A1128]">
-                  <Image
-                    src={branch.image}
+                  <BranchImageSlider
+                    images={branchImages}
                     alt={isRtl ? branch.nameAr : branch.name}
-                    fill
                     sizes="(max-width: 1024px) 100vw, 33vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                    imageClassName="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent z-10" />
 
-                  <div className="absolute bottom-3 left-4 right-4">
+                  <div className="pointer-events-none absolute bottom-3 left-4 right-4 z-10">
                     <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block mb-0.5">
                       {isRtl ? "عيادة متخصصة" : "CLINICAL BRANCH"}
                     </span>
@@ -99,7 +105,6 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                 {/* Branch Details */}
                 <div className="p-6 flex-1 flex flex-col justify-between">
                   <div className="space-y-4 mb-6">
-                    {/* Address */}
                     <div className="flex items-start gap-3">
                       <MapPin className="w-4 h-4 text-[#955904] shrink-0 mt-0.5" />
                       <p className="text-xs sm:text-sm text-[#2A3B56] font-body leading-relaxed">
@@ -107,7 +112,6 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                       </p>
                     </div>
 
-                    {/* Phone */}
                     <div className="flex items-center gap-3">
                       <PhoneCall className="w-4 h-4 text-[#955904] shrink-0" />
                       <a
@@ -123,7 +127,6 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                   {/* Action Buttons */}
                   <div className="flex flex-col gap-2 pt-4 border-t border-[#C8A232]/25">
                     <div className="grid grid-cols-2 gap-2">
-                      {/* Call Button */}
                       <a
                         href={`tel:${branch.phoneRaw}`}
                         className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#012052] hover:bg-[#022A6D] text-white text-xs font-bold tracking-wider uppercase transition-colors shadow-xs"
@@ -132,7 +135,6 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                         <span>{t("call")}</span>
                       </a>
 
-                      {/* WhatsApp Button */}
                       <a
                         href={whatsappBranchUrl}
                         target="_blank"
@@ -144,7 +146,6 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                       </a>
                     </div>
 
-                    {/* Google Maps link */}
                     <a
                       href={branch.mapUrl}
                       target="_blank"
@@ -155,7 +156,6 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                       <ExternalLink className="w-3 h-3" />
                     </a>
 
-                    {/* Select for Booking */}
                     <button
                       type="button"
                       onClick={() => onSelectBranch(branch.id)}
