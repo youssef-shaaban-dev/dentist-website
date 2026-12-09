@@ -65,7 +65,13 @@ export default function ClinicsPage() {
       {/* SECTION 2: 3 CLINIC BRANCHES */}
       <ClinicsBranchesSection
         branches={CLINIC_BRANCHES}
-        onSelectBranch={(branchId) => setSelectedBranch(branchId)}
+        onSelectBranch={(branchId) => {
+          setSelectedBranch(branchId);
+          const bookingEl = document.getElementById("booking");
+          if (bookingEl) {
+            bookingEl.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        }}
       />
 
       {/* SECTION 3: APPOINTMENT REQUEST FORM */}

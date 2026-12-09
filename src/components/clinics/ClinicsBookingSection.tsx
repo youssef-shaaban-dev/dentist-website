@@ -74,7 +74,7 @@ function BookingForm({
   return (
     <div
       id="booking"
-      className="p-6 sm:p-10 rounded-3xl bg-white border border-[#C8A232]/40 shadow-xl max-w-3xl mx-auto"
+      className="scroll-mt-28 p-6 sm:p-10 rounded-3xl bg-white border border-[#C8A232]/40 shadow-xl max-w-3xl mx-auto"
     >
       <div className="text-center mb-8">
         <h2 className="text-2xl sm:text-3xl font-bold font-display text-[#012968] mb-2">

@@ -8,7 +8,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionBackground } from "@/components/ui/SplitSectionBackground";
-import { MapPin, Phone, CalendarCheck, ArrowRight, ArrowLeft, Star } from "lucide-react";
+import { MapPin, Phone, CalendarCheck, ArrowRight, ArrowLeft } from "lucide-react";
 
 export function LocationsBookingSection() {
   const t = useTranslations("locationsBooking");
@@ -43,8 +43,7 @@ export function LocationsBookingSection() {
       href: `/${locale}/clinics#sheikh-zayed`,
       image:
         "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85",
-      badge: isRtl ? "المقر الرئيسي • بيفرلي هيلز" : "FLAGSHIP BRANCH",
-      featured: true,
+      badge: isRtl ? "فرع الشيخ زايد • بيفرلي هيلز" : "SHEIKH ZAYED BRANCH",
     },
     {
       id: "giza",
@@ -142,18 +141,18 @@ export function LocationsBookingSection() {
         {/* ── Section Header — Royal Glass Capsule ── */}
         <div
           ref={headerRef}
-          className="max-w-3xl mx-auto mb-12 sm:mb-16 p-6 sm:p-8 rounded-3xl bg-[#011638]/80 backdrop-blur-md border border-[#DFBF57]/35 shadow-[0_15px_40px_rgba(0,0,0,0.4)] text-center"
+          className="max-w-3xl mx-auto mb-12 sm:mb-16 p-6 sm:p-8 rounded-3xl bg-[#011638]/80 backdrop-blur-md border border-gold-bright/35 shadow-[0_15px_40px_rgba(0,0,0,0.4)] text-center"
         >
           {/* Badge */}
           <div className="flex items-center justify-center gap-2.5 mb-4">
-            <span className="h-[1px] w-8 sm:w-12 bg-[#DFBF57]/60" />
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#DFBF57]/50 bg-[#012052]/90 backdrop-blur-md shadow-md">
-              <MapPin className="w-3.5 h-3.5 text-[#DFBF57]" />
-              <span className="text-xs font-bold text-[#DFBF57] uppercase tracking-wider font-mono">
+            <span className="h-[1px] w-8 sm:w-12 bg-gold-bright/60" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gold-bright/50 bg-[#012052]/90 backdrop-blur-md shadow-md">
+              <MapPin className="w-3.5 h-3.5 text-gold-bright" />
+              <span className="text-xs font-bold text-gold-bright uppercase tracking-wider font-mono">
                 {t("badge")}
               </span>
             </div>
-            <span className="h-[1px] w-8 sm:w-12 bg-[#DFBF57]/60" />
+            <span className="h-[1px] w-8 sm:w-12 bg-gold-bright/60" />
           </div>
 
           {/* Headline */}
@@ -175,14 +174,10 @@ export function LocationsBookingSection() {
           {branches.map((branch) => (
             <div
               key={branch.id}
-              className={`relative rounded-3xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] flex flex-col ${
-                branch.featured
-                  ? "border-[#C8A232] ring-2 ring-[#C8A232]"
-                  : "border-[#C8A232]/70"
-              }`}
+              className={`relative rounded-3xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] flex flex-col `}
             >
               {/* Gold Accent Bar */}
-              <div className="h-1 w-full bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13]" />
+              <div className="h-1 w-full bg-gradient-to-r from-[#9A5F13] via-gold-bright to-[#9A5F13]" />
 
               {/* Branch Photo */}
               <div className="relative h-48 sm:h-56 w-full overflow-hidden select-none bg-[#020B1D]">
@@ -197,24 +192,11 @@ export function LocationsBookingSection() {
 
                 {/* Badge on Photo */}
                 <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10`}>
-                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/95 border border-[#DFBF57] text-white text-[10px] sm:text-xs font-bold shadow-md backdrop-blur-md">
-                    {branch.featured ? (
-                      <Star className="w-3.5 h-3.5 text-[#DFBF57] fill-[#DFBF57]" />
-                    ) : (
-                      <MapPin className="w-3.5 h-3.5 text-[#DFBF57]" />
-                    )}
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/95  text-white text-[10px] sm:text-xs font-bold shadow-md backdrop-blur-md">
+                    <MapPin className="w-3.5 h-3.5 text-gold-bright" />
                     <span>{branch.badge}</span>
                   </div>
                 </div>
-
-                {/* Flagship indicator */}
-                {branch.featured && (
-                  <div className={`absolute top-3 ${isRtl ? "right-3" : "left-3"} z-10`}>
-                    <div className="px-2.5 py-0.5 rounded-full bg-[#C8A232] text-[#020B1D] text-[9px] sm:text-[10px] font-bold uppercase tracking-widest shadow-md">
-                      {isRtl ? "الرئيسي" : "FLAGSHIP"}
-                    </div>
-                  </div>
-                )}
               </div>
 
               {/* Card Content */}
@@ -226,7 +208,7 @@ export function LocationsBookingSection() {
 
                 {/* Address */}
                 <div className="flex items-start gap-2 mb-2">
-                  <MapPin className="w-4 h-4 text-[#DFBF57] mt-0.5 shrink-0" />
+                  <MapPin className="w-4 h-4 text-gold-bright mt-0.5 shrink-0" />
                   <span className="text-sm text-[#B8C5D9] font-body leading-snug">
                     {branch.address}
                   </span>
@@ -234,10 +216,10 @@ export function LocationsBookingSection() {
 
                 {/* Phone */}
                 <div className="flex items-center gap-2 mb-5">
-                  <Phone className="w-4 h-4 text-[#DFBF57] shrink-0" />
+                  <Phone className="w-4 h-4 text-gold-bright shrink-0" />
                   <a
                     href={`tel:${branch.phoneRaw}`}
-                    className="text-sm font-mono font-bold text-white hover:text-[#DFBF57] transition-colors"
+                    className="text-sm font-mono font-bold text-white hover:text-gold-bright transition-colors"
                     dir="ltr"
                   >
                     {branch.phone}
