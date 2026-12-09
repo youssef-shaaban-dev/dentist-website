@@ -30,8 +30,12 @@ export function LocationsBookingSection() {
       phoneRaw: "+201122208262",
       href: `/${locale}/clinics#hurghada`,
       images: [
-        "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=85",
-        
+        "/images/home/our-locations/hurghada/1.png",
+        "/images/home/our-locations/hurghada/2.png",
+        "/images/home/our-locations/hurghada/3.png",
+        "/images/home/our-locations/hurghada/4.png",
+        "/images/home/our-locations/hurghada/5.png",
+        "/images/home/our-locations/hurghada/6.png",
       ],
       badge: isRtl ? "فرع الغردقة • البحر الأحمر" : "HURGHADA BRANCH",
     },
@@ -44,7 +48,13 @@ export function LocationsBookingSection() {
       phoneRaw: "+201114159449",
       href: `/${locale}/clinics#sheikh-zayed`,
       images: [
-        "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85",
+        "/images/home/our-locations/beverly/1.png",
+        "/images/home/our-locations/beverly/2.png",
+        "/images/home/our-locations/beverly/3.png",
+        "/images/home/our-locations/beverly/4.png",
+        "/images/home/our-locations/beverly/5.png",
+        "/images/home/our-locations/beverly/6.png",
+
      
       ],
       badge: isRtl ? "فرع الشيخ زايد • بيفرلي هيلز" : "SHEIKH ZAYED BRANCH",
@@ -58,7 +68,12 @@ export function LocationsBookingSection() {
       phoneRaw: "+201124336636",
       href: `/${locale}/clinics#giza`,
       images: [
-        "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=85",
+        "/images/home/our-locations/pyramids/1.png",
+        "/images/home/our-locations/pyramids/2.png",
+        "/images/home/our-locations/pyramids/3.png",
+        "/images/home/our-locations/pyramids/4.png",
+        "/images/home/our-locations/pyramids/5.png",
+        "/images/home/our-locations/pyramids/6.png",
       ],
       badge: isRtl ? "فرع الجيزة • شارع الهرم" : "GIZA BRANCH",
     },

@@ -5,13 +5,14 @@ import Image from "next/image";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 export interface BranchImageSliderProps {
-  images: string[];
+  images: string | string[];
   alt: string;
   sizes?: string;
   className?: string;
   imageClassName?: string;
   showDots?: boolean;
   showArrows?: boolean;
+  isRtl?: boolean;
 }
 
 export function BranchImageSlider({
@@ -22,8 +23,11 @@ export function BranchImageSlider({
   imageClassName = "object-cover",
   showDots = true,
   showArrows = true,
+  isRtl = false,
 }: BranchImageSliderProps) {
-  const validImages = images.filter(Boolean);
+  const normalizedImages = Array.isArray(images) ? images : images ? [images] : [];
+  const validImages = normalizedImages.filter(Boolean);
+
   const [activeIndex, setActiveIndex] = useState(0);
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
 
@@ -67,11 +71,8 @@ export function BranchImageSlider({
     const swipeThreshold = 40;
 
     if (Math.abs(deltaX) > swipeThreshold) {
-      if (deltaX > 0) {
-        goTo(activeIndex + 1);
-      } else {
-        goTo(activeIndex - 1);
-      }
+      const movedForward = isRtl ? deltaX < 0 : deltaX > 0;
+      goTo(movedForward ? activeIndex + 1 : activeIndex - 1);
     }
     setTouchStartX(null);
   };
@@ -80,7 +81,6 @@ export function BranchImageSlider({
     return <div className={`relative w-full h-full bg-[#0A1128] ${className}`} />;
   }
 
-  // Single image: no slider controls needed
   if (count === 1) {
     return (
       <div className={`relative w-full h-full overflow-hidden ${className}`}>
@@ -95,9 +95,9 @@ export function BranchImageSlider({
     );
   }
 
-  // Multiple images (> 1): render slider
   return (
     <div
+      dir="ltr"
       className={`relative w-full h-full overflow-hidden select-none ${className}`}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
@@ -127,16 +127,16 @@ export function BranchImageSlider({
         <>
           <button
             type="button"
-            onClick={handlePrev}
-            aria-label="Previous image"
+            onClick={isRtl ? handleNext : handlePrev}
+            aria-label={isRtl ? "Next image" : "Previous image"}
             className="absolute left-2 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-black/55 hover:bg-black/75 text-white flex items-center justify-center backdrop-blur-xs transition-colors cursor-pointer"
           >
             <ChevronLeft className="w-4 h-4" />
           </button>
           <button
             type="button"
-            onClick={handleNext}
-            aria-label="Next image"
+            onClick={isRtl ? handlePrev : handleNext}
+            aria-label={isRtl ? "Previous image" : "Next image"}
             className="absolute right-2 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-black/55 hover:bg-black/75 text-white flex items-center justify-center backdrop-blur-xs transition-colors cursor-pointer"
           >
             <ChevronRight className="w-4 h-4" />
@@ -160,7 +160,7 @@ export function BranchImageSlider({
                 aria-label={`Go to slide ${idx + 1}`}
                 aria-current={isActive ? "true" : "false"}
                 className={`h-1.5 rounded-full transition-all cursor-pointer ${
-                  isActive ? "w-4 bg-gold-bright" : "w-1.5 bg-white/65 hover:bg-white"
+                  isActive ? "w-4 bg-[#DFBF57]" : "w-1.5 bg-white/65 hover:bg-white"
                 }`}
               />
             );
