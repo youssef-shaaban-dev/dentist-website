@@ -33,35 +33,35 @@ export function OurDoctors() {
       name: t("list.0.name"),
       role: t("list.0.role"),
       image:
-        "/images/doctors/dr-amr-khaled-16x9.webp",
+        "/images/doctors/dr.amr-khaled.png",
     },
     {
       id: "sally-mosallam",
       name: t("list.1.name"),
       role: t("list.1.role"),
       image:
-        "/images/doctors/dr-sally-mosallam-16x9.webp",
+        "/images/doctors/dr.sally-mosallam.png",
     },
     {
       id: "mohamed-hamdy",
       name: t("list.2.name"),
       role: t("list.2.role"),
       image:
-        "/images/doctors/dr-mohamed-hamdy-16x9.webp",
+        "/images/doctors/dr.mohamed-hamdy.png",
     },
     {
       id: "ahmed-magdy",
       name: t("list.3.name"),
       role: t("list.3.role"),
       image:
-        "/images/doctors/dr-ahmed-magdy-16x9.webp",
+        "/images/doctors/dr.ahmed-magdy.png",
     },
     {
       id: "ahmed-abdel-halim",
       name: t("list.4.name"),
       role: t("list.4.role"),
       image:
-        "/images/doctors/dr-ahmed-abdel-halim-16x9.webp",
+        "/images/doctors/dr.ahmed-abdel-halim.png",
     },
   ];
 
@@ -158,29 +158,25 @@ export function OurDoctors() {
         {/* Doctor Cards Stack — single column vertical stack */}
         <div
           ref={gridRef}
-          className="grid grid-cols-1 max-w-2xl mx-auto gap-8"
+         className="grid grid-cols-1 max-w-2xl mx-auto gap-8"
         >
           {doctors.map((doc, idx) => (
             <div
               key={doc.id}
-              className="rounded-3xl overflow-hidden bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_14px_35px_rgba(0,0,0,0.45)] group"
+            className="rounded-2xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] group"
             >
               {/* Gold Accent Bar */}
               <div className="h-1.5 w-full bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13]" />
 
               {/* Portrait Photo (16:9 Full-Bleed, Zero Letterboxing) */}
-              <div
-                onClick={() => setLightboxIndex(idx)}
-                className="relative aspect-video w-full overflow-hidden cursor-zoom-in"
-              >
-                <Image
+             <div className="relative aspect-3/4 w-full overflow-hidden bg-[#020B1D]">
+              <Image
                   src={doc.image}
                   alt={doc.name}
                   fill
-                  sizes="(max-width: 768px) 100vw, 672px"
-                  className="object-cover"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw"
+                  className="object-contain object-top transition-transform duration-500 ease-out group-hover:scale-105"
                 />
-
                 {/* Number Badge */}
                 <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10`}>
                   <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[#DFBF57] text-xs font-mono font-bold shadow-md backdrop-blur-sm">
