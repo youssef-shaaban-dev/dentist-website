@@ -163,10 +163,10 @@ export function OurDoctors() {
           {doctors.map((doc, idx) => (
             <div
               key={doc.id}
-              className="rounded-3xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_14px_35px_rgba(0,0,0,0.45)] group"
+              className="rounded-3xl overflow-hidden bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_14px_35px_rgba(0,0,0,0.45)] group"
             >
               {/* Gold Accent Bar */}
-              <div className="h-1.5 w-full rounded-t-3xl bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13]" />
+              <div className="h-1.5 w-full bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13]" />
 
               {/* Portrait Photo (16:9 Full-Bleed, Zero Letterboxing) */}
               <div

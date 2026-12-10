@@ -183,9 +183,9 @@ export function LocationsBookingSection() {
           {branches.map((branch) => (
             <div
               key={branch.id}
-              className="relative rounded-3xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_14px_35px_rgba(0,0,0,0.45)] flex flex-col"
+              className="relative rounded-3xl overflow-hidden bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_14px_35px_rgba(0,0,0,0.45)] flex flex-col"
             >
-              <div className="h-1.5 w-full rounded-t-3xl bg-gradient-to-r from-[#9A5F13] via-gold-bright to-[#9A5F13]" />
+              <div className="h-1.5 w-full bg-gradient-to-r from-[#9A5F13] via-gold-bright to-[#9A5F13]" />
 
               {/* Branch Photo / Slider */}
               <div className="relative h-72 sm:h-96 md:h-[460px] w-full select-none overflow-hidden">
