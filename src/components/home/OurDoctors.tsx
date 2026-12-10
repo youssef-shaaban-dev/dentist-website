@@ -158,7 +158,7 @@ export function OurDoctors() {
         {/* Doctor Cards Stack — single column vertical stack */}
         <div
           ref={gridRef}
-          className="grid grid-cols-1 max-w-2xl mx-auto gap-8"
+          className="grid grid-cols-1 max-w-full sm:max-w-xl md:max-w-sm mx-auto gap-8"
         >
           {doctors.map((doc, idx) => (
             <div
@@ -176,7 +176,7 @@ export function OurDoctors() {
                   width={1200}
                   height={900}
                   sizes="(max-width: 768px) 100vw, 672px"
-                  className="w-full h-auto object-contain transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                  className="w-full h-auto  object-contain transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                 />
                 {/* Number Badge */}
                 <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10`}>
