@@ -2,7 +2,6 @@
 
 import { useState, useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
-import Image from "next/image";
 import { gsap } from "gsap";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
@@ -138,7 +137,7 @@ export function HeroSection() {
       {/* 1. Main Stage Container */}
       <div className="relative w-full flex-1 flex flex-col justify-center overflow-x-clip lg:overflow-hidden pt-20 sm:pt-24 lg:pt-36 xl:pt-40 pb-20 sm:pb-24 lg:pb-14">
         {/* 2. Signature Multi-Line 3D Ribbon Split Background */}
-        <SplitSectionBackground inverted={!isRtl} />
+        <SplitSectionBackground inverted={!isRtl}  />
 
         {/* 3. Hero Main Content Grid - Full Width Spanning so Left=25vw and Right=75vw */}
         <div className="w-full relative z-10 my-auto px-4 sm:px-6 lg:px-0">

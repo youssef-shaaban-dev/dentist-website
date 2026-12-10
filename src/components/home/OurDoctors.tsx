@@ -32,36 +32,31 @@ export function OurDoctors() {
       id: "amr-khaled",
       name: t("list.0.name"),
       role: t("list.0.role"),
-      image:
-        "/images/doctors/dr.amr-khaled.png",
+      image: "/images/doctors/dr.amr-khaled.png",
     },
     {
       id: "sally-mosallam",
       name: t("list.1.name"),
       role: t("list.1.role"),
-      image:
-        "/images/doctors/dr.sally-mosallam.png",
+      image: "/images/doctors/dr.sally-mosallam.png",
     },
     {
       id: "mohamed-hamdy",
       name: t("list.2.name"),
       role: t("list.2.role"),
-      image:
-        "/images/doctors/dr.mohamed-hamdy.png",
+      image: "/images/doctors/dr.mohamed-hamdy.png",
     },
     {
       id: "ahmed-magdy",
       name: t("list.3.name"),
       role: t("list.3.role"),
-      image:
-        "/images/doctors/dr.ahmed-magdy.png",
+      image: "/images/doctors/dr.ahmed-magdy.png",
     },
     {
       id: "ahmed-abdel-halim",
       name: t("list.4.name"),
       role: t("list.4.role"),
-      image:
-        "/images/doctors/dr.ahmed-abdel-halim.png",
+      image: "/images/doctors/dr.ahmed-abdel-halim.png",
     },
   ];
 
@@ -126,7 +121,6 @@ export function OurDoctors() {
 
       {/* 2. Content */}
       <div className="max-w-7xl mx-auto relative z-10">
-
         {/* Section Header — Royal Glass Capsule */}
         <div
           ref={headerRef}
@@ -158,25 +152,66 @@ export function OurDoctors() {
         {/* Doctor Cards Stack — single column vertical stack */}
         <div
           ref={gridRef}
-          className="grid grid-cols-1 max-w-full sm:max-w-xl md:max-w-sm mx-auto gap-8"
+          className="flex flex-col max-w-full sm:max-w-xl md:max-w-3xl lg:max-w-4xl mx-auto gap-8"
         >
           {doctors.map((doc, idx) => (
             <div
               key={doc.id}
-              className="rounded-2xl bg-linear-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] group"
+              className="w-full rounded-2xl bg-linear-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] group flex flex-col md:flex-row items-stretch"
             >
               {/* Gold Accent Bar */}
-              <div className="h-1.5 w-full bg-linear-to-r from-[#9A5F13] via-gold-bright to-[#9A5F13]" />
+              <div className="h-1.5 w-full md:h-auto md:w-1.5 shrink-0 bg-linear-to-r md:bg-linear-to-b from-[#9A5F13] via-gold-bright to-[#9A5F13]" />
 
-              {/* Portrait Photo — Full Uncropped, Zero Bottom Gap */}
-              <div className="relative w-full">
+              {/* Doctor Name & Role — Right on English (LTR), Left on Arabic (RTL) */}
+              <div
+                className={`order-2 ${
+                  !isRtl ? "md:order-2" : "md:order-1"
+                } flex-1 px-6 py-5 md:px-10 md:py-10 flex flex-col justify-center items-center md:items-start text-center md:text-start border-t md:border-t-0 ${
+                  !isRtl ? "md:border-s" : "md:border-e"
+                } border-gold-bright/25`}
+              >
+                {/* Desktop-only Badge */}
+                <div className="hidden md:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#012052]/90 border border-gold-bright/45 text-gold-bright text-sm font-mono font-bold mb-4">
+                  <Award className="w-4 h-4 shrink-0" />
+                  <span>0{idx + 1}</span>
+                </div>
+
+                {/* Mobile: compact size like original | Desktop: large & clear */}
+                <div className="flex items-center justify-center md:justify-start gap-2 mb-1.5 md:mb-3">
+                  <Award className="w-4 h-4 md:hidden text-gold-bright shrink-0" />
+                  <h3 className="text-lg sm:text-xl md:text-3xl lg:text-4xl font-bold font-display text-white leading-snug">
+                    {doc.name}
+                  </h3>
+                </div>
+
+                {/* Desktop-only divider */}
+                <div className="hidden md:block h-[2px] w-14 bg-gold-bright/70 rounded-full mb-4" />
+
+                {/* Mobile: compact role text like original | Desktop: larger & clear */}
+                <p className="text-sm md:text-lg lg:text-xl text-gold-bright font-body leading-relaxed max-w-xl">
+                  {doc.role}
+                </p>
+              </div>
+
+              {/* Doctor Portrait Photo — Left on English (LTR), Right on Arabic (RTL) */}
+              <div
+                onClick={() => setLightboxIndex(idx)}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") setLightboxIndex(idx);
+                }}
+                className={`order-1 ${
+                  !isRtl ? "md:order-1" : "md:order-2"
+                } relative w-full md:w-[340px] lg:w-[380px] shrink-0 cursor-pointer`}
+              >
                 <Image
                   src={doc.image}
                   alt={doc.name}
                   width={1200}
                   height={900}
-                  sizes="(max-width: 768px) 100vw, 672px"
-                  className="w-full h-auto  object-contain transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                  sizes="(max-width: 768px) 100vw, 380px"
+                  className="w-full h-auto object-contain transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                 />
                 {/* Number Badge */}
                 <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10`}>
@@ -185,23 +220,9 @@ export function OurDoctors() {
                   </span>
                 </div>
               </div>
-
-              {/* Info Area */}
-              <div className="px-6 py-5 text-center border-t border-gold-bright/25">
-                <div className="flex items-center justify-center gap-2 mb-1.5">
-                  <Award className="w-4 h-4 text-gold-bright" />
-                  <h3 className="text-lg sm:text-xl font-bold font-display text-white">
-                    {doc.name}
-                  </h3>
-                </div>
-                <p className="text-sm text-gold-bright font-body">
-                  {doc.role}
-                </p>
-              </div>
             </div>
           ))}
         </div>
-
       </div>
 
       <ImageLightbox

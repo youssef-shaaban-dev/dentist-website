@@ -13,7 +13,7 @@ export default function Home() {
       {/* Heritage Entrance Enclosure: Hero & Divisions framed by Architectural Hieroglyphic Stone Pillar */}
       <div className="relative w-full">
         {/* Ancient Egyptian Architectural Stone Column — strictly extends from Hero top to Divisions bottom */}
-        <HieroglyphicWall />
+        {/* <HieroglyphicWall /> */}
 
         {/* 1. Section 01: Hero Section */}
         <HeroSection />
