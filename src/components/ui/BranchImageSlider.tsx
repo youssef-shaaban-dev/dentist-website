@@ -3,6 +3,7 @@
 import React, { useState, useCallback } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ImageLightbox } from "@/components/ui/ImageLightbox";
 
 export interface BranchImageSliderProps {
   images: string | string[];
@@ -20,7 +21,7 @@ export function BranchImageSlider({
   alt,
   sizes = "(max-width: 1024px) 100vw, 33vw",
   className = "",
-  imageClassName = "object-cover",
+  imageClassName = "object-contain",
   showDots = true,
   showArrows = true,
   isRtl = false,
@@ -30,6 +31,7 @@ export function BranchImageSlider({
 
   const [activeIndex, setActiveIndex] = useState(0);
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
 
   const count = validImages.length;
 
@@ -83,45 +85,61 @@ export function BranchImageSlider({
 
   if (count === 1) {
     return (
-      <div className={`relative w-full h-full overflow-hidden ${className}`}>
-        <Image
-          src={validImages[0]}
-          alt={alt}
-          fill
-          sizes={sizes}
-          className={imageClassName}
+      <>
+        <div
+          onClick={() => setLightboxOpen(true)}
+          className={`relative w-full h-full overflow-hidden cursor-zoom-in ${className}`}
+        >
+          <Image
+            src={validImages[0]}
+            alt={alt}
+            fill
+            sizes={sizes}
+            className={imageClassName}
+          />
+        </div>
+        <ImageLightbox
+          images={validImages.map((src) => ({ src, alt }))}
+          initialIndex={0}
+          isOpen={lightboxOpen}
+          onClose={() => setLightboxOpen(false)}
         />
-      </div>
+      </>
     );
   }
 
   return (
-    <div
-      dir="ltr"
-      className={`relative w-full h-full overflow-hidden select-none ${className}`}
-      onTouchStart={handleTouchStart}
-      onTouchEnd={handleTouchEnd}
-      role="region"
-      aria-roledescription="carousel"
-      aria-label={alt}
-    >
+    <>
       <div
-        className="flex h-full w-full transition-transform duration-500 ease-out"
-        style={{ transform: `translateX(-${activeIndex * 100}%)` }}
+        dir="ltr"
+        className={`relative w-full h-full overflow-hidden select-none ${className}`}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+        role="region"
+        aria-roledescription="carousel"
+        aria-label={alt}
       >
-        {validImages.map((src, idx) => (
-          <div key={`${src}-${idx}`} className="relative min-w-full h-full shrink-0">
-            <Image
-              src={src}
-              alt={`${alt} (${idx + 1} / ${count})`}
-              fill
-              sizes={sizes}
-              className={imageClassName}
-              priority={idx === 0}
-            />
-          </div>
-        ))}
-      </div>
+        <div
+          className="flex h-full w-full transition-transform duration-500 ease-out"
+          style={{ transform: `translateX(-${activeIndex * 100}%)` }}
+        >
+          {validImages.map((src, idx) => (
+            <div
+              key={`${src}-${idx}`}
+              onClick={() => setLightboxOpen(true)}
+              className="relative min-w-full h-full shrink-0 cursor-zoom-in"
+            >
+              <Image
+                src={src}
+                alt={`${alt} (${idx + 1} / ${count})`}
+                fill
+                sizes={sizes}
+                className={imageClassName}
+                priority={idx === 0}
+              />
+            </div>
+          ))}
+        </div>
 
       {showArrows && (
         <>
@@ -167,6 +185,17 @@ export function BranchImageSlider({
           })}
         </div>
       )}
-    </div>
+      </div>
+
+      <ImageLightbox
+        images={validImages.map((src, idx) => ({
+          src,
+          alt: `${alt} (${idx + 1} / ${count})`,
+        }))}
+        initialIndex={activeIndex}
+        isOpen={lightboxOpen}
+        onClose={() => setLightboxOpen(false)}
+      />
+    </>
   );
 }

@@ -20,7 +20,6 @@ import {
   Crown,
   Clock,
   Users,
-  Building2,
   Phone,
 } from "lucide-react";
 
@@ -141,26 +140,21 @@ export function TreatmentsSpecialtiesSection() {
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Visual Showcase (5 Cols) */}
             <div className="lg:col-span-5 relative">
-              <div className="relative aspect-12/7 w-full rounded-2xl overflow-hidden bg-[#0A1128] border-2 border-gold-bright/80 shadow-2xl">
-                <Image
-                  src="/images/vip-service.png"
-                  alt={t("vipService.title")}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/90 via-[#020B1D]/20 to-transparent" />
+              <div className="rounded-2xl overflow-hidden bg-[#020B1D] border-2 border-gold-bright/80 shadow-2xl">
+                <div className="relative aspect-video w-full bg-[#0A1128]">
+                  <Image
+                    src="/images/vip-service.png"
+                    alt={t("vipService.title")}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="object-contain"
+                  />
 
-                {/* Top VIP Badge on Image */}
-                <div className={`absolute top-3 ${isRtl ? "right-3" : "left-3"} z-10`}>
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#020B1D]/90 border border-[#DFBF57] text-[#DFBF57] text-xs font-mono font-black shadow-lg backdrop-blur-md">
-                    <Crown className="w-3.5 h-3.5 fill-[#DFBF57]" />
-                    <span>VIP SUITE</span>
-                  </span>
+                
                 </div>
 
-                {/* Bottom Express Pill on Image */}
-                <div className="absolute bottom-3 inset-x-3 p-2.5 rounded-xl bg-[#020B1D]/85 backdrop-blur-md border border-[#DFBF57]/50 text-center shadow-lg">
+                {/* Express Caption Below Image */}
+                <div className="p-2.5 bg-[#020B1D] border-t border-[#DFBF57]/40 text-center">
                   <span className="text-xs font-mono font-bold text-[#DFBF57] flex items-center justify-center gap-1.5">
                     <Clock className="w-3.5 h-3.5 text-[#DFBF57]" />
                     <span>{t("vipService.tag")}</span>
@@ -194,8 +188,8 @@ export function TreatmentsSpecialtiesSection() {
                 {t("vipService.subtitle")}
               </p>
 
-              {/* 3 VIP Pillars Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mb-6">
+              {/* VIP Pillars Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-6">
                 {/* Pillar 1: Multidisciplinary Team */}
                 <div className="p-3.5 rounded-2xl bg-white/[0.05] border border-[#DFBF57]/30 hover:border-[#DFBF57] transition-all backdrop-blur-xs flex flex-col justify-between group/pillar">
                   <div className="w-8 h-8 rounded-xl bg-[#DFBF57]/15 border border-[#DFBF57]/40 flex items-center justify-center mb-2.5 text-[#DFBF57] group-hover/pillar:scale-110 transition-transform">
@@ -209,20 +203,7 @@ export function TreatmentsSpecialtiesSection() {
                   </p>
                 </div>
 
-                {/* Pillar 2: Private Independent Suite */}
-                <div className="p-3.5 rounded-2xl bg-white/[0.05] border border-[#DFBF57]/30 hover:border-[#DFBF57] transition-all backdrop-blur-xs flex flex-col justify-between group/pillar">
-                  <div className="w-8 h-8 rounded-xl bg-[#DFBF57]/15 border border-[#DFBF57]/40 flex items-center justify-center mb-2.5 text-[#DFBF57] group-hover/pillar:scale-110 transition-transform">
-                    <Building2 className="w-4 h-4" />
-                  </div>
-                  <h4 className="text-xs font-bold font-display text-white mb-1 group-hover/pillar:text-[#DFBF57] transition-colors">
-                    {t("vipService.features.room.title")}
-                  </h4>
-                  <p className="text-[11px] text-[#FAF1DD]/70 font-body leading-relaxed">
-                    {t("vipService.features.room.desc")}
-                  </p>
-                </div>
-
-                {/* Pillar 3: Prosthetics in 24 Hours */}
+                {/* Pillar 2: Prosthetics in 24 Hours */}
                 <div className="p-3.5 rounded-2xl bg-white/[0.05] border border-[#DFBF57]/30 hover:border-[#DFBF57] transition-all backdrop-blur-xs flex flex-col justify-between group/pillar">
                   <div className="w-8 h-8 rounded-xl bg-[#DFBF57]/15 border border-[#DFBF57]/40 flex items-center justify-center mb-2.5 text-[#DFBF57] group-hover/pillar:scale-110 transition-transform">
                     <Clock className="w-4 h-4" />
@@ -291,19 +272,18 @@ export function TreatmentsSpecialtiesSection() {
                 className="group relative rounded-3xl overflow-hidden bg-white/95 border border-[#C8A232]/40 hover:border-[#C8A232] shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between backdrop-blur-xs"
               >
                 {/* Image */}
-                <div className="relative w-full h-48 overflow-hidden bg-[#0A1128]">
+                <div className="relative w-full aspect-[4/3] overflow-hidden bg-[#020B1D]">
                   <Image
                     src={treatment.image}
                     alt={title}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                    className="object-contain"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
 
                   {/* Icon */}
-                  <div className="absolute bottom-3.5 left-3.5 w-10 h-10 rounded-xl bg-white/95 backdrop-blur-md flex items-center justify-center shadow-md border border-[#C8A232]/40">
-                    <Icon className="w-5 h-5 text-[#955904]" />
+                  <div className="absolute bottom-3 left-3 w-9 h-9 rounded-xl bg-white/95 backdrop-blur-md flex items-center justify-center shadow-md border border-[#C8A232]/40">
+                    <Icon className="w-4 h-4 text-[#955904]" />
                   </div>
                 </div>
 

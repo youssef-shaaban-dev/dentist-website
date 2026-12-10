@@ -30,12 +30,12 @@ export function LocationsBookingSection() {
       phoneRaw: "+201122208262",
       href: `/${locale}/clinics#hurghada`,
       images: [
-        "/images/home/our-locations/hurghada/1.png",
-        "/images/home/our-locations/hurghada/2.png",
-        "/images/home/our-locations/hurghada/3.png",
-        "/images/home/our-locations/hurghada/4.png",
-        "/images/home/our-locations/hurghada/5.png",
-        "/images/home/our-locations/hurghada/6.png",
+        "/images/home/our-locations/hurghada/hurghada-1-16x9.webp",
+        "/images/home/our-locations/hurghada/hurghada-2-clean.webp",
+        "/images/home/our-locations/hurghada/hurghada-3-16x9.webp",
+        "/images/home/our-locations/hurghada/hurghada-4-16x9.webp",
+        "/images/home/our-locations/hurghada/hurghada-5-16x9.webp",
+        "/images/home/our-locations/hurghada/hurghada-6-clean.webp",
       ],
       badge: isRtl ? "فرع الغردقة • البحر الأحمر" : "HURGHADA BRANCH",
     },
@@ -48,14 +48,12 @@ export function LocationsBookingSection() {
       phoneRaw: "+201114159449",
       href: `/${locale}/clinics#sheikh-zayed`,
       images: [
-        "/images/home/our-locations/beverly/1.png",
-        "/images/home/our-locations/beverly/2.png",
-        "/images/home/our-locations/beverly/3.png",
-        "/images/home/our-locations/beverly/4.png",
-        "/images/home/our-locations/beverly/5.png",
-        "/images/home/our-locations/beverly/6.png",
-
-     
+        "/images/home/our-locations/beverly/beverly-1-16x9.webp",
+        "/images/home/our-locations/beverly/beverly-2-clean.webp",
+        "/images/home/our-locations/beverly/beverly-3-clean.webp",
+        "/images/home/our-locations/beverly/beverly-4-clean.webp",
+        "/images/home/our-locations/beverly/beverly-5-clean.webp",
+        "/images/home/our-locations/beverly/beverly-6-clean.webp",
       ],
       badge: isRtl ? "فرع الشيخ زايد • بيفرلي هيلز" : "SHEIKH ZAYED BRANCH",
     },
@@ -68,12 +66,12 @@ export function LocationsBookingSection() {
       phoneRaw: "+201124336636",
       href: `/${locale}/clinics#giza`,
       images: [
-        "/images/home/our-locations/pyramids/1.png",
-        "/images/home/our-locations/pyramids/2.png",
-        "/images/home/our-locations/pyramids/3.png",
-        "/images/home/our-locations/pyramids/4.png",
-        "/images/home/our-locations/pyramids/5.png",
-        "/images/home/our-locations/pyramids/6.png",
+        "/images/home/our-locations/pyramids/pyramids-1-16x9.webp",
+        "/images/home/our-locations/pyramids/pyramids-2-clean.webp",
+        "/images/home/our-locations/pyramids/pyramids-3-clean.webp",
+        "/images/home/our-locations/pyramids/pyramids-4-clean.webp",
+        "/images/home/our-locations/pyramids/pyramids-5-clean.webp",
+        "/images/home/our-locations/pyramids/pyramids-6-clean.webp",
       ],
       badge: isRtl ? "فرع الجيزة • شارع الهرم" : "GIZA BRANCH",
     },
@@ -180,24 +178,23 @@ export function LocationsBookingSection() {
 
         <div
           ref={cardsRef}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"
+          className="grid grid-cols-1 max-w-3xl mx-auto gap-8"
         >
           {branches.map((branch) => (
             <div
               key={branch.id}
-              className="relative rounded-3xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] flex flex-col"
+              className="relative rounded-3xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_14px_35px_rgba(0,0,0,0.45)] flex flex-col"
             >
-              <div className="h-1 w-full bg-gradient-to-r from-[#9A5F13] via-gold-bright to-[#9A5F13]" />
+              <div className="h-1.5 w-full rounded-t-3xl bg-gradient-to-r from-[#9A5F13] via-gold-bright to-[#9A5F13]" />
 
               {/* Branch Photo / Slider */}
-              <div className="relative h-48 sm:h-56 w-full overflow-hidden select-none bg-[#020B1D]">
+              <div className="relative h-72 sm:h-96 md:h-[460px] w-full select-none overflow-hidden">
                 <BranchImageSlider
                   images={branch.images}
                   alt={branch.name}
-                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  imageClassName="object-cover object-center"
+                  sizes="(max-width: 768px) 100vw, 768px"
+                  imageClassName="object-contain"
                 />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent z-10" />
 
                 <div className={`pointer-events-none absolute top-3 ${isRtl ? "left-3" : "right-3"} z-20`}>
                   <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/95 text-white text-[10px] sm:text-xs font-bold shadow-md backdrop-blur-md">

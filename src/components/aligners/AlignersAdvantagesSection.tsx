@@ -69,16 +69,17 @@ export function AlignersAdvantagesSection() {
         </div>
       }
       royalBlueContent={
-        <div className="relative w-full max-w-lg aspect-[4/3] rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/70 shadow-[0_16px_45px_rgba(1,32,82,0.65)] mx-auto">
-          <Image
-            src="/crystal.png"
-            alt="The Magnificent Aligners Advantages"
-            fill
-            sizes="(max-width: 1024px) 100vw, 40vw"
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/85 via-transparent to-transparent" />
-          <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-[#020B1D]/85 backdrop-blur-md border border-[#C8A232]/40 text-center shadow-lg">
+        <div className="w-full max-w-lg rounded-3xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_16px_45px_rgba(1,32,82,0.65)] mx-auto">
+          <div className="relative w-full aspect-video bg-[#0A1128]">
+            <Image
+              src="/crystal.png"
+              alt="The Magnificent Aligners Advantages"
+              fill
+              sizes="(max-width: 1024px) 100vw, 40vw"
+              className="object-contain"
+            />
+          </div>
+          <div className="p-3.5 bg-[#020B1D] border-t border-[#C8A232]/40 text-center">
             <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase">
               {isRtl ? "تقويم غير مرئي بالكامل • حرية وراحة يومية" : "Virtually Invisible • Effortless Daily Living"}
             </span>

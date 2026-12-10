@@ -46,18 +46,19 @@ export function LabHeroSection() {
         </div>
       }
       royalBlueContent={
-        <div className="relative w-full max-w-md aspect-[4/5] rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_20px_50px_rgba(1,32,82,0.7)] mx-auto group">
-          <Image
-            src="/images/dental-lab-full.webp"
-            alt="Magnificent Smile Dental Lab"
-            fill
-            sizes="(max-width: 1024px) 100vw, 40vw"
-            className="object-cover object-top group-hover:scale-102 transition-transform duration-700"
-            priority
-            loading="eager"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/85 via-transparent to-transparent pointer-events-none" />
-          <div className="absolute bottom-3 left-3 right-3 p-3 rounded-2xl bg-[#011438]/90 backdrop-blur-md border border-[#DFBF57]/45 text-center shadow-lg">
+        <div className="w-full max-w-md rounded-3xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/75 shadow-[0_20px_50px_rgba(1,32,82,0.7)] mx-auto">
+          <div className="relative w-full aspect-[4/5] bg-[#0A1128]">
+            <Image
+              src="/images/dental-lab-full.webp"
+              alt="Magnificent Smile Dental Lab"
+              fill
+              sizes="(max-width: 1024px) 100vw, 40vw"
+              className="object-contain"
+              priority
+              loading="eager"
+            />
+          </div>
+          <div className="p-3 bg-[#011438] border-t border-[#DFBF57]/45 text-center">
             <span
               className="text-[11px] sm:text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block"
               dir={isRtl ? "rtl" : "ltr"}

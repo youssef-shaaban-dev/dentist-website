@@ -58,7 +58,7 @@ export function LabServicesSection() {
                     className={`relative ${
                       isLast
                         ? "h-44 sm:h-48 w-full sm:w-[46%] bg-[#020B1D]"
-                        : "h-32 sm:h-36 w-full bg-[#0A1128]"
+                        : "aspect-[16/10] w-full bg-[#0A1128]"
                     } shrink-0 overflow-hidden`}
                   >
                     <Image
@@ -66,15 +66,8 @@ export function LabServicesSection() {
                       alt={service.title}
                       fill
                       sizes="(max-width: 640px) 100vw, 360px"
-                      className={`${
-                        isLast
-                          ? "object-contain p-1.5"
-                          : "object-cover object-center"
-                      } group-hover:scale-105 transition-transform duration-500`}
+                      className="object-contain p-1.5"
                     />
-                    {!isLast && (
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
-                    )}
                   </div>
 
                   {/* Content Area */}
@@ -137,20 +130,21 @@ export function LabServicesSection() {
               {/* Card 1: Veneer Craftsmanship */}
               <div
                 onClick={() => setActiveTab("craft")}
-                className="relative aspect-[16/10] rounded-2xl sm:rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300"
+                className="rounded-2xl sm:rounded-3xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300 flex flex-col"
               >
-                <Image
-                  src="/images/veneers/veneers-craft-v2.webp"
-                  alt="Swiss Ultra-Thin Veneers Craftsmanship"
-                  fill
-                  sizes="(max-width: 1024px) 50vw, 25vw"
-                  className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/95 via-transparent to-black/20" />
-                <div className="absolute top-2.5 right-2.5 px-2 py-1 rounded-full bg-[#011638]/85 border border-[#DFBF57]/50 text-[10px] font-mono text-[#DFBF57] font-bold shadow-xs">
-                  {isRtl ? "صناعة المعمل" : "Lab Craft"}
+                <div className="relative aspect-[16/10] w-full bg-[#0A1128]">
+                  <Image
+                    src="/images/veneers/veneers-craft-v2.webp"
+                    alt="Swiss Ultra-Thin Veneers Craftsmanship"
+                    fill
+                    sizes="(max-width: 1024px) 50vw, 25vw"
+                    className="object-contain"
+                  />
+                  <div className="absolute top-2.5 right-2.5 px-2 py-1 rounded-full bg-[#011638]/85 border border-[#DFBF57]/50 text-[10px] font-mono text-[#DFBF57] font-bold shadow-xs">
+                    {isRtl ? "صناعة المعمل" : "Lab Craft"}
+                  </div>
                 </div>
-                <div className="absolute bottom-2.5 left-2.5 right-2.5 p-2 rounded-xl bg-[#011638]/90 backdrop-blur-md border border-[#DFBF57]/40 text-center shadow-md">
+                <div className="p-2.5 bg-[#011638] border-t border-[#DFBF57]/40 text-center">
                   <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#DFBF57] leading-tight block">
                     {isRtl ? "عدسات فينير سويسرية" : "Swiss Ultra-Thin Veneers"}
                   </span>
@@ -160,20 +154,21 @@ export function LabServicesSection() {
               {/* Card 2: Clinical Smile Result */}
               <div
                 onClick={() => setActiveTab("result")}
-                className="relative aspect-[16/10] rounded-2xl sm:rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300"
+                className="rounded-2xl sm:rounded-3xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/75 shadow-[0_12px_35px_rgba(1,32,82,0.65)] group cursor-pointer hover:border-[#DFBF57] transition-all duration-300 flex flex-col"
               >
-                <Image
-                  src="/images/veneers/after.webp"
-                  alt="Hollywood Smile Final Result"
-                  fill
-                  sizes="(max-width: 1024px) 50vw, 25vw"
-                  className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/95 via-transparent to-black/20" />
-                <div className="absolute top-2.5 right-2.5 px-2 py-1 rounded-full bg-[#011638]/85 border border-[#DFBF57]/50 text-[10px] font-mono text-[#DFBF57] font-bold shadow-xs">
-                  {isRtl ? "النتيجة السريرية" : "Final Result"}
+                <div className="relative aspect-[3/2] w-full bg-[#0A1128]">
+                  <Image
+                    src="/images/veneers/after.webp"
+                    alt="Hollywood Smile Final Result"
+                    fill
+                    sizes="(max-width: 1024px) 50vw, 25vw"
+                    className="object-contain"
+                  />
+                  <div className="absolute top-2.5 right-2.5 px-2 py-1 rounded-full bg-[#011638]/85 border border-[#DFBF57]/50 text-[10px] font-mono text-[#DFBF57] font-bold shadow-xs">
+                    {isRtl ? "النتيجة السريرية" : "Final Result"}
+                  </div>
                 </div>
-                <div className="absolute bottom-2.5 left-2.5 right-2.5 p-2 rounded-xl bg-[#011638]/90 backdrop-blur-md border border-[#DFBF57]/40 text-center shadow-md">
+                <div className="p-2.5 bg-[#011638] border-t border-[#DFBF57]/40 text-center">
                   <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#DFBF57] leading-tight block">
                     {isRtl ? "ابتسامة هوليوود طبيعية" : "Radiant Hollywood Smile"}
                   </span>
@@ -184,16 +179,17 @@ export function LabServicesSection() {
 
           {/* SINGLE LARGE CARD: VENEER CRAFT */}
           {activeTab === "craft" && (
-            <div className="relative w-full aspect-[16/10] rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] group animate-fadeIn">
-              <Image
-                src="/images/veneers/veneers-craft-v2.webp"
-                alt="Swiss Ultra-Thin Veneers Craftsmanship"
-                fill
-                sizes="(max-width: 1024px) 100vw, 40vw"
-                className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/90 via-transparent to-transparent" />
-              <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-[#011638]/90 backdrop-blur-md border border-[#C8A232]/50 text-center shadow-lg">
+            <div className="w-full rounded-3xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] animate-fadeIn">
+              <div className="relative w-full aspect-[16/10] bg-[#0A1128]">
+                <Image
+                  src="/images/veneers/veneers-craft-v2.webp"
+                  alt="Swiss Ultra-Thin Veneers Craftsmanship"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                  className="object-contain"
+                />
+              </div>
+              <div className="p-3.5 bg-[#011638] border-t border-[#C8A232]/50 text-center">
                 <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
                   {isRtl
                     ? "صناعة عدسات الفينير السويسرية • دقة ميكرونية فائقة بمعملنا"
@@ -205,16 +201,17 @@ export function LabServicesSection() {
 
           {/* SINGLE LARGE CARD: SMILE RESULT */}
           {activeTab === "result" && (
-            <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] group animate-fadeIn">
-              <Image
-                src="/images/veneers/after.webp"
-                alt="Hollywood Smile Final Result"
-                fill
-                sizes="(max-width: 1024px) 100vw, 40vw"
-                className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/90 via-transparent to-transparent" />
-              <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-[#011638]/90 backdrop-blur-md border border-[#C8A232]/50 text-center shadow-lg">
+            <div className="w-full rounded-3xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] animate-fadeIn">
+              <div className="relative w-full aspect-[3/2] bg-[#0A1128]">
+                <Image
+                  src="/images/veneers/after.webp"
+                  alt="Hollywood Smile Final Result"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                  className="object-contain"
+                />
+              </div>
+              <div className="p-3.5 bg-[#011638] border-t border-[#C8A232]/50 text-center">
                 <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
                   {isRtl
                     ? "النتيجة السريرية النهائية • ابتسامة هوليوود ملكية متطابقة"

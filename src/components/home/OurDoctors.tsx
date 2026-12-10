@@ -1,12 +1,13 @@
 "use client";
 
-import React, { useRef, useEffect } from "react";
+import React, { useRef, useEffect, useState } from "react";
 import Image from "next/image";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionBackground } from "@/components/ui/SplitSectionBackground";
+import { ImageLightbox } from "@/components/ui/ImageLightbox";
 import { Award } from "lucide-react";
 
 interface DoctorItem {
@@ -23,6 +24,7 @@ export function OurDoctors() {
   const sectionRef = useRef<HTMLElement>(null);
   const headerRef = useRef<HTMLDivElement>(null);
   const gridRef = useRef<HTMLDivElement>(null);
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   // Exact 5 doctors in the exact approved order
   const doctors: DoctorItem[] = [
@@ -31,35 +33,35 @@ export function OurDoctors() {
       name: t("list.0.name"),
       role: t("list.0.role"),
       image:
-        "/images/doctors/dr.amr-khaled.png",
+        "/images/doctors/dr-amr-khaled-16x9.webp",
     },
     {
       id: "sally-mosallam",
       name: t("list.1.name"),
       role: t("list.1.role"),
       image:
-        "/images/doctors/dr.sally-mosallam.png",
+        "/images/doctors/dr-sally-mosallam-16x9.webp",
     },
     {
       id: "mohamed-hamdy",
       name: t("list.2.name"),
       role: t("list.2.role"),
       image:
-        "/images/doctors/dr.mohamed-hamdy.png",
+        "/images/doctors/dr-mohamed-hamdy-16x9.webp",
     },
     {
       id: "ahmed-magdy",
       name: t("list.3.name"),
       role: t("list.3.role"),
       image:
-        "/images/doctors/dr.ahmed-magdy.png",
+        "/images/doctors/dr-ahmed-magdy-16x9.webp",
     },
     {
       id: "ahmed-abdel-halim",
       name: t("list.4.name"),
       role: t("list.4.role"),
       image:
-        "/images/doctors/dr.ahmed-abdel-halim.png",
+        "/images/doctors/dr-ahmed-abdel-halim-16x9.webp",
     },
   ];
 
@@ -153,48 +155,49 @@ export function OurDoctors() {
           </p>
         </div>
 
-        {/* Doctor Cards Grid — all 5 visible */}
+        {/* Doctor Cards Stack — single column vertical stack */}
         <div
           ref={gridRef}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5 sm:gap-6"
+          className="grid grid-cols-1 max-w-2xl mx-auto gap-8"
         >
           {doctors.map((doc, idx) => (
             <div
               key={doc.id}
-              className="rounded-2xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] group"
+              className="rounded-3xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_14px_35px_rgba(0,0,0,0.45)] group"
             >
               {/* Gold Accent Bar */}
-              <div className="h-1 w-full bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13]" />
+              <div className="h-1.5 w-full rounded-t-3xl bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13]" />
 
-              {/* Portrait Photo */}
-              <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#020B1D]">
+              {/* Portrait Photo (16:9 Full-Bleed, Zero Letterboxing) */}
+              <div
+                onClick={() => setLightboxIndex(idx)}
+                className="relative aspect-video w-full overflow-hidden cursor-zoom-in"
+              >
                 <Image
                   src={doc.image}
                   alt={doc.name}
                   fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw"
-                  className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105"
+                  sizes="(max-width: 768px) 100vw, 672px"
+                  className="object-cover"
                 />
-                {/* Bottom gradient overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
 
                 {/* Number Badge */}
-                <div className={`absolute top-2.5 ${isRtl ? "left-2.5" : "right-2.5"} z-10`}>
-                  <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[#DFBF57] text-xs font-mono font-bold shadow-md backdrop-blur-sm">
+                <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10`}>
+                  <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[#DFBF57] text-xs font-mono font-bold shadow-md backdrop-blur-sm">
                     0{idx + 1}
                   </span>
                 </div>
               </div>
 
               {/* Info Area */}
-              <div className="px-4 py-4 text-center">
-                <div className="flex items-center justify-center gap-1.5 mb-1">
-                  <Award className="w-3.5 h-3.5 text-[#DFBF57]" />
-                  <h3 className="text-sm sm:text-base font-bold font-display text-white truncate">
+              <div className="px-6 py-5 text-center border-t border-[#DFBF57]/25">
+                <div className="flex items-center justify-center gap-2 mb-1.5">
+                  <Award className="w-4 h-4 text-[#DFBF57]" />
+                  <h3 className="text-lg sm:text-xl font-bold font-display text-white">
                     {doc.name}
                   </h3>
                 </div>
-                <p className="text-xs text-[#DFBF57] font-body truncate">
+                <p className="text-sm text-[#DFBF57] font-body">
                   {doc.role}
                 </p>
               </div>
@@ -203,6 +206,13 @@ export function OurDoctors() {
         </div>
 
       </div>
+
+      <ImageLightbox
+        images={doctors.map((d) => ({ src: d.image, alt: d.name }))}
+        initialIndex={lightboxIndex ?? 0}
+        isOpen={lightboxIndex !== null}
+        onClose={() => setLightboxIndex(null)}
+      />
     </section>
   );
 }

@@ -344,7 +344,7 @@ export function SmileTransformations() {
                 <div className="h-1 w-full bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13] rounded-full mb-3" />
 
                 {/* Slider Canvas */}
-                <div className="relative h-72 sm:h-80 md:h-[370px] w-full rounded-2xl overflow-hidden select-none border border-[#DFBF57]/40 bg-[#020B1D] shadow-inner">
+                <div className="relative aspect-[3/2] w-full rounded-2xl overflow-hidden select-none border border-[#DFBF57]/40 bg-[#020B1D] shadow-inner">
                     
                     {/* AFTER LAYER (Clean White Teeth) */}
                     <div className="absolute inset-0">
@@ -353,7 +353,7 @@ export function SmileTransformations() {
                         alt={currentCase.afterLabel}
                         fill
                         sizes="(max-width: 1024px) 100vw, 440px"
-                        className="object-cover object-center"
+                        className="object-contain"
                         priority
                       />
 
@@ -376,7 +376,7 @@ export function SmileTransformations() {
                         alt={currentCase.beforeLabel}
                         fill
                         sizes="(max-width: 1024px) 100vw, 440px"
-                        className="object-cover object-center"
+                        className="object-contain"
                         priority
                       />
 

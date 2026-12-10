@@ -1,14 +1,16 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionBackground } from "@/components/ui/SplitSectionBackground";
+import { ImageLightbox } from "@/components/ui/ImageLightbox";
 
 export function LabMaterialsGallerySection() {
   const t = useTranslations("labPage");
   const { isRtl } = useLanguage();
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   const galleryImages = [
     {
@@ -58,15 +60,17 @@ export function LabMaterialsGallerySection() {
               key={gIdx}
               className="rounded-3xl overflow-hidden bg-white/95 border border-[#C8A232]/40 shadow-md hover:border-[#DFBF57] hover:shadow-xl transition-all duration-300 flex flex-col group"
             >
-              <div className="relative w-full h-60 sm:h-64 bg-[#0A1128] overflow-hidden">
+              <div
+                onClick={() => setLightboxIndex(gIdx)}
+                className="relative w-full aspect-[4/3] bg-[#0A1128] overflow-hidden cursor-zoom-in"
+              >
                 <Image
                   src={item.image}
                   alt={item.title}
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  className="object-contain"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
               </div>
               <div className="p-4 text-center bg-white/95 flex-1 flex items-center justify-center">
                 <span className="text-xs sm:text-sm font-bold font-display text-[#0F266A] group-hover:text-[#955904] transition-colors">
@@ -77,6 +81,13 @@ export function LabMaterialsGallerySection() {
           ))}
         </div>
       </div>
+
+      <ImageLightbox
+        images={galleryImages.map((g) => ({ src: g.image, alt: g.title }))}
+        initialIndex={lightboxIndex ?? 0}
+        isOpen={lightboxIndex !== null}
+        onClose={() => setLightboxIndex(null)}
+      />
     </section>
   );
 }

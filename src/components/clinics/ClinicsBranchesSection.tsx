@@ -54,7 +54,7 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 max-w-3xl mx-auto gap-8">
           {branches.map((branch) => {
             const branchImages =
               branch.images && branch.images.length > 0
@@ -76,30 +76,33 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
               <div
                 key={branch.id}
                 id={branch.anchor}
-                className={`group rounded-3xl overflow-hidden bg-white/95 border transition-all duration-300 flex flex-col justify-between shadow-md hover:shadow-2xl backdrop-blur-xs ${
+                className={`group rounded-3xl bg-white/95 border transition-all duration-300 flex flex-col justify-between shadow-md hover:shadow-2xl backdrop-blur-xs ${
                   branch.featured
                     ? "border-[#C8A232] shadow-[0_8px_30px_rgba(200,162,50,0.25)] ring-2 ring-[#C8A232]/30"
                     : "border-[#C8A232]/35 hover:border-[#C8A232]"
                 }`}
               >
                 {/* Branch Image / Slider */}
-                <div className="relative aspect-4/3 overflow-hidden bg-[#0A1128]">
+                <div className="relative h-72 sm:h-96 md:h-[440px] w-full rounded-t-3xl overflow-hidden bg-[#0A1128]">
                   <BranchImageSlider
                     images={branchImages}
                     alt={isRtl ? branch.nameAr : branch.name}
-                    sizes="(max-width: 1024px) 100vw, 33vw"
-                    imageClassName="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                    sizes="(max-width: 768px) 100vw, 768px"
+                    imageClassName="object-contain"
                   />
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent z-10" />
 
-                  <div className="pointer-events-none absolute bottom-3 left-4 right-4 z-10">
-                    <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block mb-0.5">
+                  <div className={`pointer-events-none absolute top-3 ${isRtl ? "left-4" : "right-4"} z-10`}>
+                    <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#012052]/90 border border-[#DFBF57]/60 text-[11px] font-mono font-bold text-[#DFBF57] tracking-wider uppercase backdrop-blur-md">
                       {isRtl ? "عيادة متخصصة" : "CLINICAL BRANCH"}
                     </span>
-                    <h2 className="text-lg font-bold font-display text-white">
-                      {isRtl ? branch.nameAr : branch.name}
-                    </h2>
                   </div>
+                </div>
+
+                {/* Branch Title Below Image */}
+                <div className="px-6 pt-5 pb-1">
+                  <h2 className="text-xl font-bold font-display text-[#0F266A]">
+                    {isRtl ? branch.nameAr : branch.name}
+                  </h2>
                 </div>
 
                 {/* Branch Details */}

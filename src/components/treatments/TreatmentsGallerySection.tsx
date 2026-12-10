@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionBackground } from "@/components/ui/SplitSectionBackground";
+import { ImageLightbox, type LightboxImage } from "@/components/ui/ImageLightbox";
 import { Crown, CalendarCheck, ArrowRight, ArrowLeft } from "lucide-react";
 
 export function TreatmentsGallerySection() {
@@ -14,6 +15,10 @@ export function TreatmentsGallerySection() {
   const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
 
   const [activeFilter, setActiveFilter] = useState<string>("all");
+  const [lightboxState, setLightboxState] = useState<{
+    images: LightboxImage[];
+    index: number;
+  } | null>(null);
 
   const galleryCases = [
     {
@@ -154,13 +159,21 @@ export function TreatmentsGallerySection() {
                   key={item.id}
                   className="rounded-3xl overflow-hidden bg-gradient-to-b from-[#03112E] to-[#01091A] border-2 border-[#DFBF57] p-4 flex flex-col justify-between shadow-[0_12px_30px_rgba(1,32,82,0.6)] backdrop-blur-md sm:col-span-2 lg:col-span-1"
                 >
-                  <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-black/60 border border-[#DFBF57]/50">
+                  <div
+                    onClick={() =>
+                      setLightboxState({
+                        images: [{ src: item.image!, alt: item.label }],
+                        index: 0,
+                      })
+                    }
+                    className="relative aspect-[3/2] w-full rounded-2xl overflow-hidden bg-black/60 border border-[#DFBF57]/50 cursor-zoom-in"
+                  >
                     <Image
                       src={item.image!}
                       alt={item.label}
                       fill
                       sizes="(max-width: 768px) 100vw, 400px"
-                      className="object-cover"
+                      className="object-contain"
                     />
                     <div className="absolute top-2.5 left-2.5 px-3 py-1 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[10px] font-mono font-bold text-[#DFBF57] shadow-md">
                       {item.clinicalTag}
@@ -189,13 +202,24 @@ export function TreatmentsGallerySection() {
                 {/* Before & After Dual Images */}
                 <div className="grid grid-cols-2 gap-2.5">
                   {/* Before */}
-                  <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-black/50 border border-amber-500/40">
+                  <div
+                    onClick={() =>
+                      setLightboxState({
+                        images: [
+                          { src: item.beforeImg!, alt: `${item.label} - Before` },
+                          { src: item.afterImg!, alt: `${item.label} - After` },
+                        ],
+                        index: 0,
+                      })
+                    }
+                    className="relative aspect-[3/2] rounded-xl overflow-hidden bg-black/50 border border-amber-500/40 cursor-zoom-in"
+                  >
                     <Image
                       src={item.beforeImg!}
                       alt={`${item.label} - Before`}
                       fill
                       sizes="(max-width: 768px) 50vw, 200px"
-                      className="object-cover object-center"
+                      className="object-contain"
                     />
                     <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-black/85 text-[10px] font-mono text-amber-200 border border-amber-500/50 shadow-xs">
                       {isRtl ? "قبل العلاج" : "Before"}
@@ -203,13 +227,24 @@ export function TreatmentsGallerySection() {
                   </div>
 
                   {/* After */}
-                  <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-black/50 border border-[#DFBF57]/60">
+                  <div
+                    onClick={() =>
+                      setLightboxState({
+                        images: [
+                          { src: item.beforeImg!, alt: `${item.label} - Before` },
+                          { src: item.afterImg!, alt: `${item.label} - After` },
+                        ],
+                        index: 1,
+                      })
+                    }
+                    className="relative aspect-[3/2] rounded-xl overflow-hidden bg-black/50 border border-[#DFBF57]/60 cursor-zoom-in"
+                  >
                     <Image
                       src={item.afterImg!}
                       alt={`${item.label} - After`}
                       fill
                       sizes="(max-width: 768px) 50vw, 200px"
-                      className="object-cover object-center"
+                      className="object-contain"
                     />
                     <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-[#012052]/90 text-[10px] font-mono text-[#DFBF57] border border-[#DFBF57]/70 shadow-xs">
                       {isRtl ? "بعد العلاج" : "After"}
@@ -243,6 +278,13 @@ export function TreatmentsGallerySection() {
           </Link>
         </div>
       </div>
+
+      <ImageLightbox
+        images={lightboxState?.images ?? []}
+        initialIndex={lightboxState?.index ?? 0}
+        isOpen={lightboxState !== null}
+        onClose={() => setLightboxState(null)}
+      />
     </section>
   );
 }

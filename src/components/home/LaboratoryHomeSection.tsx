@@ -149,18 +149,16 @@ export function LaboratoryHomeSection() {
           ref={bannerRef}
           className="max-w-5xl mx-auto mb-8 sm:mb-10 rounded-3xl bg-gradient-to-r from-[#0B2456]/95 via-[#07193D]/95 to-[#020B1D]/95 border-2 border-[#C8A232]/80 overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.55)] backdrop-blur-xl p-5 sm:p-7 md:p-8 flex flex-col md:flex-row items-center gap-6 sm:gap-8 group hover:border-[#DFBF57] transition-all duration-300"
         >
-          {/* Framed Photo Container (Elegant tall portrait proportion) */}
-          <div className="relative w-62 h-78 sm:w-60 sm:h-72 md:w-76 md:h-100 rounded-2xl overflow-hidden bg-[#020B1D] border-2 border-[#DFBF57] shadow-xl shrink-0">
+          {/* Framed Photo Container (Exact 2:3 Portrait Ratio) */}
+          <div className="relative aspect-[2/3] w-56 sm:w-64 md:w-72 rounded-2xl overflow-hidden bg-[#020B1D] border-2 border-[#DFBF57] shadow-xl shrink-0">
             <Image
               src="/images/doctors/dr.abdulkader-dorgham.webp"
               alt={t("managerName")}
               fill
-              sizes="(max-width: 768px) 224px, 260px"
-              className="object-cover object-top hover:scale-105 transition-transform duration-500"
+              sizes="(max-width: 768px) 224px, 288px"
+              className="object-contain"
               priority
             />
-            {/* Subtle bottom gradient */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
           </div>
 
           {/* Director Credentials & Tech Integration */}

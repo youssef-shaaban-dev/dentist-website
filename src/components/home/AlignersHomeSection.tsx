@@ -195,18 +195,19 @@ export function AlignersHomeSection() {
           ref={showcaseRef}
           className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center p-6 sm:p-8 rounded-3xl bg-[#FCFAF5]/90 border-2 border-[#C8A232]/40 shadow-xl backdrop-blur-md"
         >
-          {/* Patient Aligner Visual (Aspect 4:3 with Gold Frame) */}
+          {/* Patient Aligner Visual (Aspect 3:2 with Gold Frame) */}
           <div className="lg:col-span-5">
-            <div className="relative rounded-2xl overflow-hidden bg-[#0A1128] border-2 border-[#C8A232]/70 shadow-lg aspect-[4/3] group">
-              <Image
-                src="/clear-aligner.png"
-                alt="The Magnificent Aligners Treatment"
-                fill
-                sizes="(max-width: 1024px) 100vw, 40vw"
-                className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-              <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-[#011438]/85 backdrop-blur-md border border-[#DFBF57]/40 text-center">
+            <div className="rounded-2xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/70 shadow-lg">
+              <div className="relative w-full aspect-[3/2] bg-[#0A1128]">
+                <Image
+                  src="/clear-aligner.png"
+                  alt="The Magnificent Aligners Treatment"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                  className="object-contain"
+                />
+              </div>
+              <div className="p-3 bg-[#011438] border-t border-[#DFBF57]/40 text-center">
                 <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
                   {isRtl ? "شفافية كريستالية ١٠٠٪ بدون أسلاك" : "100% CRYSTAL CLEAR & WIRELESS"}
                 </span>
