@@ -158,42 +158,43 @@ export function OurDoctors() {
         {/* Doctor Cards Stack — single column vertical stack */}
         <div
           ref={gridRef}
-         className="grid grid-cols-1 max-w-2xl mx-auto gap-8"
+          className="grid grid-cols-1 max-w-2xl mx-auto gap-8"
         >
           {doctors.map((doc, idx) => (
             <div
               key={doc.id}
-            className="rounded-2xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] group"
+              className="rounded-2xl bg-linear-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] group"
             >
               {/* Gold Accent Bar */}
-              <div className="h-1.5 w-full bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13]" />
+              <div className="h-1.5 w-full bg-linear-to-r from-[#9A5F13] via-gold-bright to-[#9A5F13]" />
 
-              {/* Portrait Photo (16:9 Full-Bleed, Zero Letterboxing) */}
-             <div className="relative aspect-3/4 w-full overflow-hidden bg-[#020B1D]">
-              <Image
+              {/* Portrait Photo — Full Uncropped, Zero Bottom Gap */}
+              <div className="relative w-full">
+                <Image
                   src={doc.image}
                   alt={doc.name}
-                  fill
-                  sizes="(max-width: 480px) 100vw, (max-width: 768px) 100vw, (max-width: 1024px) 100vw, 20vw"
-                  className="object-contain  object-top transition-transform duration-500 ease-out group-hover:scale-105"
+                  width={1200}
+                  height={900}
+                  sizes="(max-width: 768px) 100vw, 672px"
+                  className="w-full h-auto object-contain transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                 />
                 {/* Number Badge */}
                 <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10`}>
-                  <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[#DFBF57] text-xs font-mono font-bold shadow-md backdrop-blur-sm">
+                  <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#012052]/90 border border-gold-bright text-gold-bright text-xs font-mono font-bold shadow-md backdrop-blur-sm">
                     0{idx + 1}
                   </span>
                 </div>
               </div>
 
               {/* Info Area */}
-              <div className="px-6 py-5 text-center border-t border-[#DFBF57]/25">
+              <div className="px-6 py-5 text-center border-t border-gold-bright/25">
                 <div className="flex items-center justify-center gap-2 mb-1.5">
-                  <Award className="w-4 h-4 text-[#DFBF57]" />
+                  <Award className="w-4 h-4 text-gold-bright" />
                   <h3 className="text-lg sm:text-xl font-bold font-display text-white">
                     {doc.name}
                   </h3>
                 </div>
-                <p className="text-sm text-[#DFBF57] font-body">
+                <p className="text-sm text-gold-bright font-body">
                   {doc.role}
                 </p>
               </div>
