@@ -174,8 +174,8 @@ export function OurDoctors() {
                   src={doc.image}
                   alt={doc.name}
                   fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw"
-                  className="object-contain object-top transition-transform duration-500 ease-out group-hover:scale-105"
+                  sizes="(max-width: 480px) 100vw, (max-width: 768px) 100vw, (max-width: 1024px) 100vw, 20vw"
+                  className="object-contain  object-top transition-transform duration-500 ease-out group-hover:scale-105"
                 />
                 {/* Number Badge */}
                 <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10`}>

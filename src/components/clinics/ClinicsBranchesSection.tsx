@@ -91,11 +91,6 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                     imageClassName="object-contain"
                   />
 
-                  <div className={`pointer-events-none absolute top-3 ${isRtl ? "left-4" : "right-4"} z-10`}>
-                    <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#012052]/90 border border-[#DFBF57]/60 text-[11px] font-mono font-bold text-[#DFBF57] tracking-wider uppercase backdrop-blur-md">
-                      {isRtl ? "عيادة متخصصة" : "CLINICAL BRANCH"}
-                    </span>
-                  </div>
                 </div>
 
                 {/* Branch Title Below Image */}
