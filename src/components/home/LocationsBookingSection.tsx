@@ -196,7 +196,7 @@ export function LocationsBookingSection() {
                   imageClassName="object-contain"
                 />
 
-                <div className={`pointer-events-none absolute top-3 ${isRtl ? "left-3" : "right-3"} z-20`}>
+                <div className={`pointer-events-none absolute top-3 ${isRtl ? "right-3" : "left-3"} z-20`}>
                   <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/95 text-white text-[10px] sm:text-xs font-bold shadow-md backdrop-blur-md">
                     <MapPin className="w-3.5 h-3.5 text-gold-bright" />
                     <span>{branch.badge}</span>
