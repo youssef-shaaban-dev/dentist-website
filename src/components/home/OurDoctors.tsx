@@ -64,7 +64,6 @@ export function OurDoctors() {
     gsap.registerPlugin(ScrollTrigger);
 
     const ctx = gsap.context(() => {
-      // Animate header
       if (headerRef.current) {
         gsap.fromTo(
           headerRef.current.children,
@@ -84,7 +83,6 @@ export function OurDoctors() {
         );
       }
 
-      // Animate cards grid
       if (gridRef.current) {
         gsap.fromTo(
           gridRef.current.children,
@@ -126,7 +124,6 @@ export function OurDoctors() {
           ref={headerRef}
           className="max-w-3xl mx-auto mb-12 sm:mb-16 p-6 sm:p-8 rounded-3xl bg-[#011638]/80 backdrop-blur-md border border-[#DFBF57]/35 shadow-[0_15px_40px_rgba(0,0,0,0.4)] text-center"
         >
-          {/* Category Kicker Badge */}
           <div className="flex items-center justify-center gap-2.5 mb-4">
             <span className="h-[1px] w-8 sm:w-12 bg-[#DFBF57]/60" />
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#DFBF57]/50 bg-[#012052]/90 backdrop-blur-md shadow-md">
@@ -138,62 +135,26 @@ export function OurDoctors() {
             <span className="h-[1px] w-8 sm:w-12 bg-[#DFBF57]/60" />
           </div>
 
-          {/* Two-Tone Luxury Headline */}
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-bold font-display leading-[1.28] mb-3 text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
             {t("title")}
           </h2>
 
-          {/* Subtitle */}
           <p className="text-sm sm:text-base md:text-[17px] text-[#FAF1DD]/95 leading-relaxed font-body">
             {t("subtitle")}
           </p>
         </div>
 
-        {/* Doctor Cards Stack — single column vertical stack */}
+        {/* Doctor Cards Stack — Single column vertical stack */}
         <div
           ref={gridRef}
-          className="flex flex-col max-w-full sm:max-w-xl md:max-w-3xl lg:max-w-4xl mx-auto gap-8"
+          className="flex flex-col max-w-full sm:max-w-xl md:max-w-4xl mx-auto gap-8"
         >
           {doctors.map((doc, idx) => (
             <div
               key={doc.id}
-              className="w-full rounded-2xl bg-linear-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] group flex flex-col md:flex-row items-stretch"
+              className="w-full rounded-2xl border-2 border-[#C8A232]/75 overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.4)] group flex flex-col md:flex-row items-stretch bg-[#07193D] md:bg-transparent"
             >
-              {/* Gold Accent Bar */}
-              <div className="h-1.5 w-full md:h-auto md:w-1.5 shrink-0 bg-linear-to-r md:bg-linear-to-b from-[#9A5F13] via-gold-bright to-[#9A5F13]" />
-
-              {/* Doctor Name & Role — Right on English (LTR), Left on Arabic (RTL) */}
-              <div
-                className={`order-2 ${
-                  !isRtl ? "md:order-2" : "md:order-1"
-                } flex-1 px-6 py-5 md:px-10 md:py-10 flex flex-col justify-center items-center md:items-start text-center md:text-start border-t md:border-t-0 ${
-                  !isRtl ? "md:border-s" : "md:border-e"
-                } border-gold-bright/25`}
-              >
-                {/* Desktop-only Badge */}
-                <div className="hidden md:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#012052]/90 border border-gold-bright/45 text-gold-bright text-sm font-mono font-bold mb-4">
-                  <Award className="w-4 h-4 shrink-0" />
-                  <span>0{idx + 1}</span>
-                </div>
-
-                {/* Mobile: compact size like original | Desktop: large & clear */}
-                <div className="flex items-center justify-center md:justify-start gap-2 mb-1.5 md:mb-3">
-                  <Award className="w-4 h-4 md:hidden text-gold-bright shrink-0" />
-                  <h3 className="text-lg sm:text-xl md:text-3xl lg:text-4xl font-bold font-display text-white leading-snug">
-                    {doc.name}
-                  </h3>
-                </div>
-
-                {/* Desktop-only divider */}
-                <div className="hidden md:block h-[2px] w-14 bg-gold-bright/70 rounded-full mb-4" />
-
-                {/* Mobile: compact role text like original | Desktop: larger & clear */}
-                <p className="text-sm md:text-lg lg:text-xl text-gold-bright font-body leading-relaxed max-w-xl">
-                  {doc.role}
-                </p>
-              </div>
-
-              {/* Doctor Portrait Photo — Left on English (LTR), Right on Arabic (RTL) */}
+              {/* Photo Subsection: Left on English (!isRtl), Right on Arabic (isRtl) */}
               <div
                 onClick={() => setLightboxIndex(idx)}
                 role="button"
@@ -203,7 +164,7 @@ export function OurDoctors() {
                 }}
                 className={`order-1 ${
                   !isRtl ? "md:order-1" : "md:order-2"
-                } relative w-full md:w-[340px] lg:w-[380px] shrink-0 cursor-pointer`}
+                } relative w-full md:w-[340px] lg:w-[380px] shrink-0 cursor-pointer bg-[#F5F2EB]`}
               >
                 <Image
                   src={doc.image}
@@ -219,6 +180,54 @@ export function OurDoctors() {
                     0{idx + 1}
                   </span>
                 </div>
+              </div>
+
+              {/* Center Gold Divider Line — Visible between the two subsections on desktop */}
+              <div
+                className={`hidden md:block w-[2px] shrink-0 bg-linear-to-b from-[#DFBF57]/40 via-[#F5DC87] to-[#DFBF57]/40 ${
+                  !isRtl ? "md:order-2" : "md:order-2"
+                }`}
+              />
+
+              {/* Content Subsection: Right on English (!isRtl), Left on Arabic (isRtl) */}
+              <div
+                className={`order-2 ${
+                  !isRtl ? "md:order-3" : "md:order-1"
+                } flex-1 px-6 py-5 md:px-10 md:py-10 flex flex-col justify-center items-center md:items-start text-center md:text-start bg-linear-to-b md:bg-linear-to-r from-[#0B2456] via-[#07193D] to-[#020B1D] border-t md:border-t-0 border-gold-bright/25`}
+              >
+                {/* Desktop-only Badge */}
+                <div className="hidden md:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#012052]/90 border border-gold-bright/45 text-gold-bright text-sm font-mono font-bold mb-4">
+                  <Award className="w-4 h-4 shrink-0" />
+                  <span>0{idx + 1}</span>
+                </div>
+
+                {/* Mobile compact; Desktop classic serif like reference in English */}
+                <div className="flex items-center justify-center md:justify-start gap-2 mb-1.5 md:mb-3">
+                  <Award className="w-4 h-4 md:hidden text-gold-bright shrink-0" />
+                  <h3
+                    className={`text-lg sm:text-xl md:text-3xl lg:text-4xl font-bold text-white leading-snug ${
+                      !isRtl
+                        ? "font-serif tracking-[0.01em] normal-case"
+                        : "font-display"
+                    }`}
+                  >
+                    {doc.name}
+                  </h3>
+                </div>
+
+                {/* Desktop-only divider */}
+                <div className="hidden md:block h-[2px] w-14 bg-gold-bright/70 rounded-full mb-4" />
+
+                {/* Mobile compact; Desktop clean sans with comfortable spacing */}
+                <p
+                  className={`text-sm md:text-lg lg:text-xl text-gold-bright leading-relaxed max-w-xl ${
+                    !isRtl
+                      ? "font-sans tracking-[0.015em] font-normal"
+                      : "font-body"
+                  }`}
+                >
+                  {doc.role}
+                </p>
               </div>
             </div>
           ))}
