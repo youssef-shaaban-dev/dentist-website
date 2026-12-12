@@ -190,7 +190,7 @@ function BookingForm({
                   className="shrink-0 inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#25D366] text-[#020B1D] hover:text-white font-bold text-xs hover:bg-[#20ba5a] transition-all shadow-sm"
                 >
                   <WhatsAppIcon className="w-3.5 h-3.5 fill-current" />
-                  <span>{isRtl ? "واتساب VIP: 01033615059" : "VIP WhatsApp: 01033615059"}</span>
+                  <span>{isRtl ? "واتساب : 01033615059" : " WhatsApp: 01033615059"}</span>
                 </a>
               </div>
             )}
@@ -361,7 +361,7 @@ export function ClinicsBookingSection({
                       }`}
                     >
                       <WhatsAppIcon className="w-3.5 h-3.5 fill-current" />
-                      <span>{item.isVip ? (isRtl ? "واتساب VIP" : "VIP WhatsApp") : "WhatsApp"}</span>
+                      <span>{item.isVip ? (isRtl ? "واتساب VIP" : " WhatsApp") : "WhatsApp"}</span>
                     </a>
                   </div>
                 ))}

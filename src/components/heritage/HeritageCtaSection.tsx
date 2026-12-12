@@ -65,7 +65,7 @@ export function HeritageCtaSection() {
               className="inline-flex items-center gap-1.5 px-4 py-3 rounded-xl bg-[#25D366] text-[#020B1D] hover:bg-[#20ba5a] hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-sm transition-all"
             >
               <WhatsAppIcon className="w-4 h-4 fill-current" />
-              <span>{isRtl ? "واتساب VIP" : "VIP WhatsApp"}</span>
+              <span>{isRtl ? "واتساب " : " WhatsApp"}</span>
             </a>
           </div>
         </div>
