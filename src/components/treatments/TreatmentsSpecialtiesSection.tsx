@@ -149,8 +149,6 @@ export function TreatmentsSpecialtiesSection() {
                     sizes="(max-width: 1024px) 100vw, 40vw"
                     className="object-contain"
                   />
-
-                
                 </div>
 
                 {/* Express Caption Below Image */}
@@ -219,6 +217,17 @@ export function TreatmentsSpecialtiesSection() {
 
               {/* Actions Row */}
               <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-[#DFBF57]/25">
+              
+                {/* Form Booking Link */}
+                <Link
+                  href={`/${locale}/clinics?treatment=vip#booking`}
+                  className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-r from-[#DFBF57] via-[#F6E29F] to-[#DFBF57] text-[#020B1D] font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_25px_rgba(223,191,87,0.4)] hover:shadow-[0_6px_35px_rgba(223,191,87,0.6)] hover:scale-[1.02] transition-all duration-300 cursor-pointer"
+                >
+                  <Crown className="w-4 h-4 fill-[#020B1D]" />
+                  <span>{t("vipService.cta")}</span>
+                  <ArrowIcon className="w-4 h-4" />
+                </Link>
+
                 {/* Direct WhatsApp CTA Button */}
                 <a
                   href={`https://wa.me/201033615059?text=${encodeURIComponent(
@@ -228,7 +237,7 @@ export function TreatmentsSpecialtiesSection() {
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#25D366] via-[#2ce46f] to-[#1ebe5b] text-[#020B1D] hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_25px_rgba(37,211,102,0.45)] hover:shadow-[0_6px_35px_rgba(37,211,102,0.65)] hover:scale-[1.02] transition-all duration-300 cursor-pointer"
+                  className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-green-700 text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_25px_rgba(37,211,102,0.45)] hover:shadow-[0_6px_35px_rgba(37,211,102,0.65)] hover:scale-[1.02] transition-all duration-300 cursor-pointer"
                 >
                   <WhatsAppIcon className="w-4 h-4 fill-current shrink-0" />
                   <span>{isRtl ? "واتساب " : " WhatsApp"}</span>
@@ -245,15 +254,7 @@ export function TreatmentsSpecialtiesSection() {
                   <span>01033615059</span>
                 </a>
 
-                {/* Form Booking Link */}
-                <Link
-                  href={`/${locale}/clinics?treatment=vip#booking`}
-                  className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-r from-[#DFBF57] via-[#F6E29F] to-[#DFBF57] text-[#020B1D] font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_25px_rgba(223,191,87,0.4)] hover:shadow-[0_6px_35px_rgba(223,191,87,0.6)] hover:scale-[1.02] transition-all duration-300 cursor-pointer"
-                >
-                  <Crown className="w-4 h-4 fill-[#020B1D]" />
-                  <span>{t("vipService.cta")}</span>
-                  <ArrowIcon className="w-4 h-4" />
-                </Link>
+
               </div>
             </div>
           </div>

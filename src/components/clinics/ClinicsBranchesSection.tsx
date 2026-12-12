@@ -4,7 +4,7 @@ import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionBackground } from "@/components/ui/SplitSectionBackground";
 import { BranchImageSlider } from "@/components/ui/BranchImageSlider";
-import { MapPin, PhoneCall, ExternalLink } from "lucide-react";
+import { MapPin, PhoneCall, ExternalLink, Map } from "lucide-react";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
@@ -25,7 +25,7 @@ export interface ClinicBranch {
   phoneRaw: string;
   mapUrl: string;
   images?: string[];
-  image?: string; 
+  image?: string;
   featured?: boolean;
 }
 
@@ -60,8 +60,8 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
               branch.images && branch.images.length > 0
                 ? branch.images
                 : branch.image
-                ? [branch.image]
-                : [];
+                  ? [branch.image]
+                  : [];
 
             const whatsappBranchUrl = `https://wa.me/${branch.phoneRaw.replace(
               /[^0-9]/g,
@@ -76,11 +76,10 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
               <div
                 key={branch.id}
                 id={branch.anchor}
-                className={`group rounded-3xl bg-white/95 border transition-all duration-300 flex flex-col justify-between shadow-md hover:shadow-2xl backdrop-blur-xs ${
-                  branch.featured
+                className={`group rounded-3xl bg-white/95 border transition-all duration-300 flex flex-col justify-between shadow-md hover:shadow-2xl backdrop-blur-xs ${branch.featured
                     ? "border-[#C8A232] shadow-[0_8px_30px_rgba(200,162,50,0.25)] ring-2 ring-[#C8A232]/30"
                     : "border-[#C8A232]/35 hover:border-[#C8A232]"
-                }`}
+                  }`}
               >
                 {/* Branch Image / Slider */}
                 <div className="relative h-72 sm:h-96 md:h-[440px] w-full rounded-t-3xl overflow-hidden bg-[#0A1128]">
@@ -90,7 +89,6 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                     sizes="(max-width: 768px) 100vw, 768px"
                     imageClassName="object-contain"
                   />
-
                 </div>
 
                 {/* Branch Title Below Image */}
@@ -123,7 +121,7 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                   </div>
 
                   {/* Action Buttons */}
-                  <div className="flex flex-col gap-2 pt-4 border-t border-[#C8A232]/25">
+                  <div className="flex flex-col gap-2.5 pt-4 border-t border-[#C8A232]/25">
                     <div className="grid grid-cols-2 gap-2">
                       <a
                         href={`tel:${branch.phoneRaw}`}
@@ -148,10 +146,10 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                       href={branch.mapUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-1 text-[11px] font-mono text-[#955904] hover:underline py-1"
+                      className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#FAF1DC]/75 hover:bg-[#FAF1DC] border border-[#C8A232]/55 hover:border-[#C8A232] text-[#7D4A03] text-xs font-bold tracking-wide transition-all shadow-2xs group/map"
                     >
                       <span>{isRtl ? "عرض الموقع والاتجاهات على الخريطة" : "View Map & Directions"}</span>
-                      <ExternalLink className="w-3 h-3" />
+                      <MapPin className="h-4.5 w-4.5 md:w-5.5 md:h-5.5 text-[#955904] shrink-0 transition-transform group-hover/map:translate-x-0.5 group-hover/map:-translate-y-0.5" />
                     </a>
 
                     <button

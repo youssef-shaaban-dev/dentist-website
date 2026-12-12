@@ -451,13 +451,13 @@ export function SmileTransformations() {
                 description={
                   isRtl
                     ? "مريضنا يروي قصة استعادة ابتسامته ووظيفة المضغ براحة تامة بعد سنوات من تآكل الأسنان وصعوبة الأكل."
-                    : "Our patient shares his personal journey of restoring complete chewing function and confident smile after severe tooth wear."
+                    : "Our patient shares her personal journey of restoring complete chewing function and confident smile after severe tooth wear."
                 }
                 patientTag={isRtl ? "مريض حقيقي • زراعة الفكين" : "Verified Patient • Full Arch"}
                 treatmentType="All-on-6 Rehabilitation"
                 highlights={[
                   isRtl ? "استعادة القدرة على تناول الطعام بدون أي ألم" : "Restored full pain-free chewing ability",
-                  isRtl ? "تركيبة زركونيا سويسرية بمظهر طبيعي تماماً" : "100% natural looking Swiss Prettau zirconia",
+                  isRtl ? "تركيبة زركونيا سويسرية بمظهر طبيعي تماماً" : "100% natural looking Emax Veneers",
                   isRtl ? "متابعة طبية مستمرة ورعاية فائقة" : "Attentive post-procedure clinical care",
                 ]}
               />
