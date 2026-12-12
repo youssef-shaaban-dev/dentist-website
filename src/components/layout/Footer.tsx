@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
-import { MapPin, Phone, Crown } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
@@ -90,8 +90,6 @@ export function Footer() {
             <p className="text-xs text-[#FDFBF7]/70 leading-relaxed mb-4 max-w-md font-body">
               {t("manifesto")}
             </p>
-
-
           </div>
 
           {/* Navigation Links (3 cols) */}
@@ -121,11 +119,6 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/our-heritage`} className="hover:text-[#DFBF57] transition-colors">
-                  {tNav("ourHeritage")}
-                </Link>
-              </li>
-              <li>
                 <Link href={`/${locale}/laboratory`} className="hover:text-[#DFBF57] transition-colors">
                   {tNav("ourLab")}
                 </Link>
@@ -133,6 +126,11 @@ export function Footer() {
               <li>
                 <Link href={`/${locale}/for-dentists`} className="hover:text-[#DFBF57] transition-colors">
                   {t("links.forDentists")}
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${locale}/our-heritage`} className="hover:text-[#DFBF57] transition-colors">
+                  {tNav("ourHeritage")}
                 </Link>
               </li>
             </ul>
