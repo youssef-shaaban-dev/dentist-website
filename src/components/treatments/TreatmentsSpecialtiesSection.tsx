@@ -35,10 +35,17 @@ export function TreatmentsSpecialtiesSection() {
 
   const treatments: TreatmentItem[] = [
     {
-      id: "cosmetic",
+      id: "smile-design",
       titleKey: "cards.0.title",
       descKey: "cards.0.desc",
       image: "/images/treatments/smile-design.png",
+    },
+     {
+      id: "orthodontics",
+      titleKey: "cards.2.title",
+      descKey: "cards.2.desc",
+      image: "/images/treatments/orthodontics.png",
+      hasAlignersLink: true,
     },
     {
       id: "implants",
@@ -46,12 +53,11 @@ export function TreatmentsSpecialtiesSection() {
       descKey: "cards.1.desc",
       image: "/images/treatments/dental-implants.png",
     },
-    {
-      id: "orthodontics",
-      titleKey: "cards.2.title",
-      descKey: "cards.2.desc",
-      image: "/images/treatments/orthodontics.png",
-      hasAlignersLink: true,
+     {
+      id: "pediatric",
+      titleKey: "cards.6.title",
+      descKey: "cards.6.desc",
+      image: "/images/treatments/pediatric.png",
     },
     {
       id: "crowns",
@@ -60,22 +66,16 @@ export function TreatmentsSpecialtiesSection() {
       image: "/images/treatments/crown-and-bridge.png",
     },
     {
-      id: "endodontics",
+      id: "root-canal",
       titleKey: "cards.4.title",
       descKey: "cards.4.desc",
       image: "/images/treatments/root-canal.png",
     },
     {
-      id: "periodontics",
+      id: "gum-care",
       titleKey: "cards.5.title",
       descKey: "cards.5.desc",
       image: "/images/treatments/gum-care.png",
-    },
-    {
-      id: "pediatric",
-      titleKey: "cards.6.title",
-      descKey: "cards.6.desc",
-      image: "/images/treatments/pediatric.png",
     },
     {
       id: "general",
