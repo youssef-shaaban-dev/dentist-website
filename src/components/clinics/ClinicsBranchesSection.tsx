@@ -4,7 +4,9 @@ import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionBackground } from "@/components/ui/SplitSectionBackground";
 import { BranchImageSlider } from "@/components/ui/BranchImageSlider";
-import { MapPin, PhoneCall, ExternalLink, Map } from "lucide-react";
+import { MapPin, PhoneCall } from "lucide-react";
+
+const HURGHADA_WHATSAPP_NUMBER = "201122208262";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
@@ -38,8 +40,20 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
   const t = useTranslations("clinicsPage");
   const { isRtl } = useLanguage();
 
+  const getBranchWhatsAppUrl = (branch: ClinicBranch) => {
+    const branchLabel = isRtl ? branch.nameAr : branch.name;
+    const message = isRtl
+      ? `مرحباً، أود الاستفسار عن المواعيد بخصوص فرع (${branchLabel}) في عيادات ماغنيفيسنت سمايل.`
+      : `Hello, I would like to enquire about appointments regarding the (${branchLabel}) branch of Magnificent Smile.`;
+
+    return `https://wa.me/${HURGHADA_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  };
+
   return (
-    <section id="branches" className="relative w-full py-20 sm:py-28 px-4 sm:px-6 lg:px-8 overflow-hidden z-20 shadow-2xl">
+    <section
+      id="branches"
+      className="relative w-full py-20 sm:py-28 px-4 sm:px-6 lg:px-8 overflow-hidden z-20 shadow-2xl"
+    >
       <SplitSectionBackground inverted={!isRtl} waveVariant="B" />
 
       <div className="max-w-7xl mx-auto relative z-10">
@@ -63,23 +77,17 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                   ? [branch.image]
                   : [];
 
-            const whatsappBranchUrl = `https://wa.me/${branch.phoneRaw.replace(
-              /[^0-9]/g,
-              ""
-            )}?text=${encodeURIComponent(
-              isRtl
-                ? `مرحباً، أود الاستفسار عن المواعيد في فرع (${branch.nameAr}) في عيادات ماغنيفيسنت سمايل.`
-                : `Hello, I would like to enquire about appointments at the ${branch.name} branch of Magnificent Smile.`
-            )}`;
+            const whatsappBranchUrl = getBranchWhatsAppUrl(branch);
 
             return (
               <div
                 key={branch.id}
                 id={branch.anchor}
-                className={`group rounded-3xl bg-white/95 border transition-all duration-300 flex flex-col justify-between shadow-md hover:shadow-2xl backdrop-blur-xs ${branch.featured
+                className={`group rounded-3xl bg-white/95 border transition-all duration-300 flex flex-col justify-between shadow-md hover:shadow-2xl backdrop-blur-xs ${
+                  branch.featured
                     ? "border-[#C8A232] shadow-[0_8px_30px_rgba(200,162,50,0.25)] ring-2 ring-[#C8A232]/30"
                     : "border-[#C8A232]/35 hover:border-[#C8A232]"
-                  }`}
+                }`}
               >
                 {/* Branch Image / Slider */}
                 <div className="relative h-72 sm:h-96 md:h-[440px] w-full rounded-t-3xl overflow-hidden bg-[#0A1128]">
@@ -135,7 +143,7 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                         href={whatsappBranchUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-green-700 text-white hover:bg-green-600  text-xs font-bold tracking-wide transition-colors border border-[#25D366]/40"
+                        className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-green-700 text-white hover:bg-green-600 text-xs font-bold tracking-wide transition-colors border border-[#25D366]/40"
                       >
                         <WhatsAppIcon className="w-3.5 h-3.5 text-[#25D366]" />
                         <span>{t("whatsapp")}</span>

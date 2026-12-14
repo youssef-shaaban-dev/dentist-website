@@ -5,7 +5,9 @@ import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionBackground } from "@/components/ui/SplitSectionBackground";
-import { MapPin, CheckCircle2, AlertCircle, Crown, Phone } from "lucide-react";
+import { MapPin, CheckCircle2, AlertCircle } from "lucide-react";
+
+const HURGHADA_WHATSAPP_NUMBER = "201122208262";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
@@ -47,12 +49,18 @@ function BookingForm({
     }
 
     if (treatmentParam) {
-      const match = t.raw("treatmentOptions")?.find((opt: string) =>
-        opt.toLowerCase().includes(treatmentParam.toLowerCase())
+      const match = t.raw("treatmentOptions")?.find(
+        (opt: string) =>
+          !opt.toLowerCase().includes("vip") &&
+          opt.toLowerCase().includes(treatmentParam.toLowerCase())
       );
       if (match) setSelectedTreatment(match);
     }
   }, [searchParams, setSelectedBranch, setSelectedTreatment, t]);
+
+  const treatmentOptions = (t.raw("treatmentOptions") as string[] | undefined)?.filter(
+    (opt) => !opt.toLowerCase().includes("vip")
+  );
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -162,38 +170,12 @@ function BookingForm({
               onChange={(e) => setSelectedTreatment(e.target.value)}
               className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body"
             >
-              {t.raw("treatmentOptions")?.map((opt: string) => (
+              {treatmentOptions?.map((opt: string) => (
                 <option key={opt} value={opt}>
                   {opt}
                 </option>
               ))}
             </select>
-
-            {selectedTreatment?.toLowerCase().includes("vip") && (
-              <div className="mt-2.5 p-3.5 rounded-xl bg-gradient-to-r from-[#020B1D] via-[#051538] to-[#0A255C] border border-[#DFBF57] text-[#DFBF57] text-xs font-mono flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-md">
-                <div className="flex items-center gap-2">
-                  <Crown className="w-4 h-4 fill-[#DFBF57] shrink-0" />
-                  <span className="text-[11px] sm:text-xs">
-                    {isRtl
-                      ? "باقة كبار الشخصيات VIP: تشمل غرفة خاصة مستقلة، طاقم طبي استشاري، وتسليم التركيبات في خلال 24 ساعة فقط."
-                      : "VIP Executive Package: Includes private suite, dedicated consultant team, and 24h prosthetics delivery."}
-                  </span>
-                </div>
-                <a
-                  href={`https://wa.me/201033615059?text=${encodeURIComponent(
-                    isRtl
-                      ? "مرحباً، أود حجز استشارة خدمة كبار الشخصيات VIP في عيادات Magnificent Smile."
-                      : "Hello, I would like to book a VIP Executive consultation at Magnificent Smile Clinic."
-                  )}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="shrink-0 inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#25D366] text-[#020B1D] hover:text-white font-bold text-xs hover:bg-[#20ba5a] transition-all shadow-sm"
-                >
-                  <WhatsAppIcon className="w-3.5 h-3.5 fill-current" />
-                  <span>{isRtl ? "واتساب : 01033615059" : " WhatsApp: 01033615059"}</span>
-                </a>
-              </div>
-            )}
           </div>
         </div>
 
@@ -255,6 +237,32 @@ export function ClinicsBookingSection({
 }: ClinicsBookingSectionProps) {
   const { isRtl } = useLanguage();
 
+  const branchHotlines = [
+    {
+      branch: isRtl ? "فرع الغردقة (البحر الأحمر)" : "Hurghada Branch",
+      phone: "01122208262",
+      raw: "+201122208262",
+    },
+    {
+      branch: isRtl ? "فرع بيفرلي هيلز (الشيخ زايد)" : "Sheikh Zayed (Beverly Hills)",
+      phone: "01114159449",
+      raw: "+201114159449",
+    },
+    {
+      branch: isRtl ? "فرع شارع الهرم (الجيزة)" : "Giza (Pyramids Road)",
+      phone: "01124336636",
+      raw: "+201124336636",
+    },
+  ];
+
+  const getBranchWhatsAppUrl = (branchName: string) => {
+    const welcomeText = isRtl
+      ? `مرحباً بكم، أود الاستفسار عن المواعيد بخصوص فرع (${branchName}) في عيادات Magnificent Smile.`
+      : `Hello, I would like to inquire about appointments regarding the (${branchName}) branch at Magnificent Smile.`;
+
+    return `https://wa.me/${HURGHADA_WHATSAPP_NUMBER}?text=${encodeURIComponent(welcomeText)}`;
+  };
+
   return (
     <section className="relative w-full py-20 sm:py-28 px-0 overflow-hidden z-20 shadow-2xl">
       <SplitSectionBackground inverted={!isRtl} waveVariant="A" />
@@ -264,7 +272,13 @@ export function ClinicsBookingSection({
           {/* Booking Form (Parchment Side) */}
           <div className="w-full flex justify-center items-center p-4 sm:p-6 lg:p-0 px-4 sm:px-8 lg:px-12 xl:px-16 2xl:px-20">
             <div className="w-full max-w-xl mx-auto">
-              <Suspense fallback={<div className="text-center py-10 font-bold text-[#0F266A]">Loading booking form...</div>}>
+              <Suspense
+                fallback={
+                  <div className="text-center py-10 font-bold text-[#0F266A]">
+                    Loading booking form...
+                  </div>
+                }
+              >
                 <BookingForm
                   selectedBranch={selectedBranch}
                   setSelectedBranch={setSelectedBranch}
@@ -293,42 +307,15 @@ export function ClinicsBookingSection({
               </div>
 
               <div className="space-y-4 mb-6">
-                {[
-                  {
-                    branch: isRtl ? "فرع الغردقة (البحر الأحمر)" : "Hurghada Branch",
-                    phone: "01122208262",
-                    raw: "+201122208262",
-                    isVip: false,
-                  },
-                  {
-                    branch: isRtl ? "فرع بيفرلي هيلز (الشيخ زايد)" : "Sheikh Zayed (Beverly Hills)",
-                    phone: "01114159449",
-                    raw: "+201114159449",
-                    isVip: false,
-                  },
-                  {
-                    branch: isRtl ? "فرع شارع الهرم (الجيزة)" : "Giza (Pyramids Road)",
-                    phone: "01124336636",
-                    raw: "+201124336636",
-                    isVip: false,
-                  },
-                
-                ].map((item, idx) => (
+                {branchHotlines.map((item, idx) => (
                   <div
                     key={idx}
-                    className={`p-3.5 rounded-2xl flex items-center justify-between ${
-                      item.isVip
-                        ? "bg-gradient-to-r from-[#DFBF57]/20 via-[#DFBF57]/10 to-transparent border border-[#DFBF57] shadow-md"
-                        : "bg-white/5 border border-[#C8A232]/25"
-                    }`}
+                    className="p-3.5 rounded-2xl flex items-center justify-between bg-white/5 border border-[#C8A232]/25"
                   >
                     <div>
-                      <div className="flex items-center gap-1.5">
-                        {item.isVip && <Crown className="w-3.5 h-3.5 fill-[#DFBF57] text-[#DFBF57]" />}
-                        <p className={`text-xs font-bold mb-0.5 ${item.isVip ? "text-[#DFBF57]" : "text-white"}`}>
-                          {item.branch}
-                        </p>
-                      </div>
+                      <p className="text-xs font-bold mb-0.5 text-white">
+                        {item.branch}
+                      </p>
                       <a
                         href={`tel:${item.raw}`}
                         className="text-xs font-mono text-[#DFBF57] hover:underline"
@@ -338,25 +325,13 @@ export function ClinicsBookingSection({
                       </a>
                     </div>
                     <a
-                      href={`https://wa.me/${item.phone.replace(/[^0-9]/g, "")}${
-                        item.isVip
-                          ? `?text=${encodeURIComponent(
-                              isRtl
-                                ? "مرحباً، أود الاستفسار وحجز خدمة كبار الشخصيات VIP في عيادات Magnificent Smile."
-                                : "Hello, I would like to book a VIP Executive consultation at Magnificent Smile Clinic."
-                            )}`
-                          : ""
-                      }`}
+                      href={getBranchWhatsAppUrl(item.branch)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
-                        item.isVip
-                          ? "bg-[#25D366] text-[#020B1D] hover:bg-[#20ba5a] shadow-sm font-mono font-bold"
-                          : "bg-[#25D366]/20 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366]/30"
-                      }`}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-[#25D366]/20 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366]/30"
                     >
                       <WhatsAppIcon className="w-3.5 h-3.5 fill-current" />
-                      <span>{item.isVip ? (isRtl ? "واتساب VIP" : " WhatsApp") : "WhatsApp"}</span>
+                      <span>{isRtl ? "واتساب" : "WhatsApp"}</span>
                     </a>
                   </div>
                 ))}

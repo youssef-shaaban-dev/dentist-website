@@ -7,6 +7,8 @@ import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { MapPin, Phone } from "lucide-react";
 
+const HURGHADA_WHATSAPP_NUMBER = "201122208262";
+
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="currentColor">
@@ -30,7 +32,6 @@ export function Footer() {
       addressAr: "الكوثر، شارع مترو",
       phone: "01122208262",
       tel: "+201122208262",
-      wa: "https://wa.me/201122208262",
     },
     {
       id: "zayed",
@@ -40,7 +41,6 @@ export function Footer() {
       addressAr: "أيكون مول، بوابة 9",
       phone: "01114159449",
       tel: "+201114159449",
-      wa: "https://wa.me/201114159449",
     },
     {
       id: "giza",
@@ -50,9 +50,17 @@ export function Footer() {
       addressAr: "التعاون، شارع الهرم",
       phone: "01124336636",
       tel: "+201124336636",
-      wa: "https://wa.me/201124336636",
     },
   ];
+
+  const getBranchWhatsAppUrl = (branch: (typeof branches)[number]) => {
+    const branchLabel = isRtl ? branch.nameAr : branch.name;
+    const message = isRtl
+      ? `مرحباً بكم، أود التواصل بخصوص فرع (${branchLabel}).`
+      : `Hello, I would like to inquire regarding the (${branchLabel}) branch.`;
+
+    return `https://wa.me/${HURGHADA_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  };
 
   return (
     <footer
@@ -167,7 +175,7 @@ export function Footer() {
                   </div>
 
                   <a
-                    href={branch.wa}
+                    href={getBranchWhatsAppUrl(branch)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#25D366]/15 hover:bg-[#25D366]/25 border border-[#25D366]/40 hover:border-[#25D366]/70 text-[#25D366] hover:text-white transition-all text-xs font-bold shrink-0 shadow-xs active:scale-95 group"
