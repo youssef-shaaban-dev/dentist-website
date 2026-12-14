@@ -375,8 +375,7 @@ export function HeroSection() {
                 </span>
               </div>
             </div>
-          </div>,
-          document.body
+          </div>
         )}
     </section>
   );

@@ -92,7 +92,8 @@ export default function RootLayout({
         ${cairo.variable} 
         ${tajawal.variable} 
         ${arefRuqaa.variable} 
-        bg-ivory text-[#0A1128]
+        bg-ivory text-black
+        overflow-x-hidden
       `}
       suppressHydrationWarning
     >
