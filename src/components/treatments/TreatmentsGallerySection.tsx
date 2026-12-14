@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import  { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -35,36 +35,12 @@ export function TreatmentsGallerySection() {
 
   const galleryCases: GalleryCase[] = [
     {
-      id: "case-veneers-incisors",
-      category: "veneers",
-      label: isRtl ? "ترميم القواطع وعدسات فينير E.max" : "Incisor Restoration & E.max Veneers",
-      beforeImg: "/images/cases/case-2-before.jpg",
-      afterImg: "/images/cases/case-2-after.jpg",
-      clinicalTag: isRtl ? "فينير E.max" : "E.max Veneers",
-    },
-    {
-      id: "case-gingival",
-      category: "aesthetic",
-      label: isRtl ? "تجميل الابتسامة اللثوية وعدسات E.max" : "Gingival Smile Recontouring",
-      beforeImg: "/images/cases/case-7-before.jpg",
-      afterImg: "/images/cases/case-7-after.jpg",
-      clinicalTag: isRtl ? "تجميل لثوي" : "Gingival Design",
-    },
-    {
       id: "case-hollywood",
       category: "aesthetic",
       label: isRtl ? "تصميم ابتسامة هوليوود المتكاملة" : "Hollywood Smile Makeover",
       beforeImg: "/images/cases/case-8-before.jpg",
       afterImg: "/images/cases/case-8-after.jpg",
       clinicalTag: isRtl ? "ابتسامة هوليوود" : "Hollywood Smile",
-    },
-    {
-      id: "case-men-veneers",
-      category: "veneers",
-      label: isRtl ? "ابتسامة هوليوود وتبييض الأسنان للرجال" : "Men's Aesthetic Veneers",
-      beforeImg: "/images/cases/case-3-before.jpg",
-      afterImg: "/images/cases/case-3-after.jpg",
-      clinicalTag: isRtl ? "تجميل أسنان" : "Aesthetic Smile",
     },
     {
       id: "case-enamel-restoration",
@@ -75,12 +51,12 @@ export function TreatmentsGallerySection() {
       clinicalTag: isRtl ? "عدسات لاصقة خزفية" : "Ceramic Veneers / Contact Lenses",
     },
     {
-      id: "case-friend-1",
-      category: "veneers",
-      label: isRtl ? "عدسات فينير رقمية ميكرونية" : "Precision Digital Veneers",
-      beforeImg: "/images/cases/case-5-before.jpg",
-      afterImg: "/images/cases/case-5-after.jpg",
-      clinicalTag: isRtl ? "فينير رقمي" : "Digital Veneers",
+      id: "case-allon6",
+      category: "crowns",
+      label: isRtl ? "تعويض فكي كامل" : "Full Mouth Rehab",
+      beforeImg: "/images/cases/case-1-before.jpg",
+      afterImg: "/images/cases/case-1-after.jpg",
+      clinicalTag: isRtl ? "تعويض فكي كامل" : "Full Mouth Rehab",
     },
     {
       id: "case-friend-2",
@@ -91,6 +67,14 @@ export function TreatmentsGallerySection() {
       clinicalTag: isRtl ? "تصميم ابتسامة" : "Smile Design",
     },
     {
+      id: "case-friend-1",
+      category: "veneers",
+      label: isRtl ? "عدسات فينير رقمية ميكرونية" : "Precision Digital Veneers",
+      beforeImg: "/images/cases/case-5-before.jpg",
+      afterImg: "/images/cases/case-5-after.jpg",
+      clinicalTag: isRtl ? "فينير رقمي" : "Digital Veneers",
+    },
+    {
       id: "case-duo",
       category: "aesthetic",
       label: isRtl ? "قصة نجاح مشتركة لصديقين بابتسامة متألقة" : "Shared Patient Success Story",
@@ -99,13 +83,31 @@ export function TreatmentsGallerySection() {
       clinicalTag: isRtl ? "توثيق سريري" : "Clinical Proof",
     },
     {
-      id: "case-allon6",
-      category: "crowns",
-      label: isRtl ? "زراعة وترميم كامل الفك All-on-6" : "All-on-6 Full Arch Reconstruction",
-      beforeImg: "/images/cases/case-1-before.jpg",
-      afterImg: "/images/cases/case-1-after.jpg",
-      clinicalTag: isRtl ? "تعويض فكي كامل" : "Full Mouth Rehab",
+      id: "case-veneers-incisors",
+      category: "veneers",
+      label: isRtl ? "ترميم القواطع وعدسات فينير E.max" : "Incisor Restoration & E.max Veneers",
+      beforeImg: "/images/cases/case-2-before.jpg",
+      afterImg: "/images/cases/case-2-after.jpg",
+      clinicalTag: isRtl ? "فينير E.max" : "E.max Veneers",
     },
+    {
+      id: "case-men-veneers",
+      category: "veneers",
+      label: isRtl ? "ابتسامة هوليوود وتبييض الأسنان للرجال" : "Men's Aesthetic Veneers",
+      beforeImg: "/images/cases/case-3-before.jpg",
+      afterImg: "/images/cases/case-3-after.jpg",
+      clinicalTag: isRtl ? "تجميل أسنان" : "Aesthetic Smile",
+    },
+
+    {
+      id: "case-gingival",
+      category: "aesthetic",
+      label: isRtl ? "تجميل الابتسامة اللثوية وعدسات E.max" : "Gingival Smile Recontouring",
+      beforeImg: "/images/cases/case-7-before.jpg",
+      afterImg: "/images/cases/case-7-after.jpg",
+      clinicalTag: isRtl ? "تجميل لثوي" : "Gingival Design",
+    },
+
     // قسم All-on-6 (implants) مفرغ حالياً لإضافة الحالات فيه مستقبلاً
   ];
 
@@ -158,11 +160,10 @@ export function TreatmentsGallerySection() {
                 key={f.id}
                 type="button"
                 onClick={() => setActiveFilter(f.id)}
-                className={`px-3.5 sm:px-4 py-2 rounded-full text-xs font-bold font-display transition-all duration-300 border cursor-pointer ${
-                  activeFilter === f.id
+                className={`px-3.5 sm:px-4 py-2 rounded-full text-xs font-bold font-display transition-all duration-300 border cursor-pointer ${activeFilter === f.id
                     ? "bg-[#012052] text-white border-[#C8A232] shadow-md ring-1 ring-[#C8A232]"
                     : "bg-white/90 text-[#4A5E7B] border-[#C8A232]/35 hover:bg-[#FAF1DC]/50 hover:text-[#012052]"
-                }`}
+                  }`}
               >
                 {f.label}
               </button>
@@ -297,8 +298,8 @@ export function TreatmentsGallerySection() {
                   ? "قسم All-on-6 قيد التحديث"
                   : "All-on-6 Section Coming Soon"
                 : isRtl
-                ? "لا توجد حالات متاحة حالياً"
-                : "No Cases Available Right Now"}
+                  ? "لا توجد حالات متاحة حالياً"
+                  : "No Cases Available Right Now"}
             </h3>
             <p className="text-xs sm:text-sm text-[#FAF1DD]/80 font-body leading-relaxed">
               {activeFilter === "implants"
@@ -306,8 +307,8 @@ export function TreatmentsGallerySection() {
                   ? "لا توجد عناصر مضافة في هذا القسم حالياً، وسيتم إضافة حالات جديدة فيه مستقبلاً."
                   : "No items have been added to this section yet — new cases will be added in the future."
                 : isRtl
-                ? "لا توجد عناصر مضافة في هذا القسم حالياً، وسيتم إضافة حالات جديدة فيه مستقبلاً."
-                : "No items are available in this section yet — new cases will be added in the future."}
+                  ? "لا توجد عناصر مضافة في هذا القسم حالياً، وسيتم إضافة حالات جديدة فيه مستقبلاً."
+                  : "No items are available in this section yet — new cases will be added in the future."}
             </p>
           </div>
         )}
