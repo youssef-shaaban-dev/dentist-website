@@ -135,7 +135,7 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                         href={whatsappBranchUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366]/25 text-[#128C7E] text-xs font-bold tracking-wide transition-colors border border-[#25D366]/40"
+                        className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-green-700 text-white hover:bg-green-600  text-xs font-bold tracking-wide transition-colors border border-[#25D366]/40"
                       >
                         <WhatsAppIcon className="w-3.5 h-3.5 text-[#25D366]" />
                         <span>{t("whatsapp")}</span>

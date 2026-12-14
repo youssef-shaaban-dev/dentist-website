@@ -138,7 +138,7 @@ export function HeritageHeroSection() {
       royalBlueContent={
         <div className="w-full max-w-lg mx-auto flex flex-col items-center">
           {/* Museum Relief Showcase Card */}
-          <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-gradient-to-br from-[#0c1a38] via-[#030E26] to-[#081b40] border-2 border-[#C8A232]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] p-6 flex flex-col items-center justify-center text-center group">
+          <div className="relative w-full min-h-fit sm:aspect-[4/3] rounded-3xl overflow-hidden bg-gradient-to-br from-[#0c1a38] via-[#030E26] to-[#081b40] border-2 border-[#C8A232]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] px-4 pt-5 pb-4 sm:p-6 flex flex-col items-center justify-between text-center group gap-2.5">
             {/* Pharaonic Gold Corner Ornaments */}
             <div className="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#DFBF57] pointer-events-none" />
             <div className="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-[#DFBF57] pointer-events-none" />
@@ -148,39 +148,41 @@ export function HeritageHeroSection() {
             {/* Ambient Halo */}
             <div className="absolute inset-0 bg-[#DFBF57]/10 rounded-full blur-3xl group-hover:scale-110 transition-transform duration-700 pointer-events-none" />
 
-            {/* Clinic Hesy-Ra Emblem */}
-            <div className="relative w-20 h-20 sm:w-24 sm:h-24 mb-4">
-              <Image
-                src="/logo.png"
-                alt="Hesy-Ra Emblem"
-                fill
-                sizes="96px"
-                className="object-contain drop-shadow-[0_4px_20px_rgba(223,191,87,0.7)] group-hover:scale-105 transition-transform duration-500"
-                priority
-              />
-            </div>
+            <div className="relative z-10 flex flex-col items-center">
+              {/* Clinic Hesy-Ra Emblem */}
+              <div className="relative w-16 h-16 sm:w-24 sm:h-24 mb-2.5 sm:mb-4">
+                <Image
+                  src="/logo.png"
+                  alt="Hesy-Ra Emblem"
+                  fill
+                  sizes="96px"
+                  className="object-contain drop-shadow-[0_4px_20px_rgba(223,191,87,0.7)] group-hover:scale-105 transition-transform duration-500"
+                  priority
+                />
+              </div>
 
-            {/* Ancient Hieroglyphic Title of Hesy-Ra */}
-            <div
-              className="text-xl sm:text-2xl text-[#DFBF57] tracking-[0.25em] mb-2 font-serif select-all drop-shadow-[0_2px_10px_rgba(223,191,87,0.5)]"
-              style={{
-                fontFamily: "'Noto Sans Egyptian Hieroglyphs', 'Segoe UI Historic', 'Gardiner', serif",
-              }}
-            >
-              𓅨𓂋𓇋𓃀𓎛𓋴𓈖𓅱
-            </div>
+              {/* Ancient Hieroglyphic Title of Hesy-Ra */}
+              <div
+                className="text-lg sm:text-2xl text-[#DFBF57] tracking-[0.2em] sm:tracking-[0.25em] mb-1.5 sm:mb-2 font-serif select-all drop-shadow-[0_2px_10px_rgba(223,191,87,0.5)]"
+                style={{
+                  fontFamily: "'Noto Sans Egyptian Hieroglyphs', 'Segoe UI Historic', 'Gardiner', serif",
+                }}
+              >
+                𓅨𓂋𓇋𓃀𓎛𓋴𓈖𓅱
+              </div>
 
-            <span className="text-[11px] sm:text-xs font-mono font-bold text-[#FAF1DD]/90 tracking-widest uppercase block mb-1">
-              WER-IBEH-SENJW • ور إبحي سنّو
-            </span>
-            <span className="text-[10px] sm:text-[11px] font-mono text-[#DFBF57] block">
-              {isRtl
-                ? "كبير أطباء وأطباء الأسنان • الملك زوسر ٢٦٠٠ ق.م"
-                : "Chief of Dentists & Physicians • King Djoser 2600 BCE"}
-            </span>
+              <span className="text-[10px] sm:text-xs font-mono font-bold text-[#FAF1DD]/90 tracking-widest uppercase block mb-0.5 sm:mb-1">
+                WER-IBEH-SENJW • ور إبحي سنّو
+              </span>
+              <span className="text-[10px] sm:text-[11px] font-mono text-[#DFBF57] block leading-relaxed">
+                {isRtl
+                  ? "كبير أطباء الأسنان • الملك زوسر ٢٦٠٠ ق.م"
+                  : "Chief of Dentists & Physicians • King Djoser 2600 BCE"}
+              </span>
+            </div>
 
             {/* Bottom Relief Capsule */}
-            <div className="absolute bottom-3 inset-x-4 p-2.5 rounded-xl bg-[#011438]/90 backdrop-blur-md border border-[#DFBF57]/40 text-center shadow-md">
+            <div className="relative z-10 w-full mt-1 p-2 sm:p-2.5 rounded-xl bg-[#011438]/90 backdrop-blur-md border border-[#DFBF57]/40 text-center shadow-md">
               <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
                 {isRtl
                   ? "أقدم طبيب أسنان في التاريخ البشري • سقارة"

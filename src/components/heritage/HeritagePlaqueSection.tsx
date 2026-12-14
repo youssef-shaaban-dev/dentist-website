@@ -156,7 +156,7 @@ export function HeritagePlaqueSection({
           </div>
 
           {/* 3 Pillars Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-5 text-start">
+          {/* <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-5 text-start">
             {plaque.points.map((pt, idx) => (
               <div
                 key={idx}
@@ -175,7 +175,7 @@ export function HeritagePlaqueSection({
                 </p>
               </div>
             ))}
-          </div>
+          </div> */}
 
           {/* In-Plaque Language Switcher & QR Tools Bar */}
           <div className="pt-4 border-t border-[#C8A232]/25 flex flex-wrap items-center justify-between gap-2.5">
