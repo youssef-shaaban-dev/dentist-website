@@ -9,6 +9,21 @@ import { MapPin, CheckCircle2, AlertCircle } from "lucide-react";
 
 const HURGHADA_WHATSAPP_NUMBER = "201122208262";
 
+const BRANCH_LABELS: Record<string, { ar: string; en: string }> = {
+  "sheikh-zayed": {
+    ar: "بيفرلي هيلز — الشيخ زايد",
+    en: "Beverly Hills — Sheikh Zayed",
+  },
+  giza: {
+    ar: "طريق الأهرامات — الجيزة",
+    en: "Pyramids Road — Giza",
+  },
+  hurghada: {
+    ar: "الغردقة",
+    en: "Hurghada",
+  },
+};
+
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="currentColor">
@@ -70,13 +85,42 @@ function BookingForm({
     }
 
     setStatus("loading");
-    setTimeout(() => {
-      setStatus("success");
-      setFullName("");
-      setPhone("");
-      setDateTime("");
-      setMessage("");
-    }, 800);
+
+    const branchName = isRtl
+      ? BRANCH_LABELS[selectedBranch]?.ar || selectedBranch
+      : BRANCH_LABELS[selectedBranch]?.en || selectedBranch;
+
+    const lines = isRtl
+      ? [
+          "📋 *طلب حجز جديد — عيادات Magnificent Smile*",
+          `• *الاسم الكامل:* ${fullName.trim()}`,
+          `• *رقم الهاتف:* ${phone.trim()}`,
+          `• *الفرع المفضل:* ${branchName}`,
+          `• *العلاج / الخدمة المطلوبة:* ${selectedTreatment.trim()}`,
+          dateTime.trim() ? `• *الموعد المفضل:* ${dateTime.trim()}` : null,
+          message.trim() ? `• *ملاحظات / استفسار:* ${message.trim()}` : null,
+        ]
+      : [
+          "📋 *New Appointment Request — Magnificent Smile*",
+          `• *Full Name:* ${fullName.trim()}`,
+          `• *Phone Number:* ${phone.trim()}`,
+          `• *Preferred Branch:* ${branchName}`,
+          `• *Treatment of Interest:* ${selectedTreatment.trim()}`,
+          dateTime.trim() ? `• *Preferred Date / Time:* ${dateTime.trim()}` : null,
+          message.trim() ? `• *Notes / Message:* ${message.trim()}` : null,
+        ];
+
+    const whatsappUrl = `https://wa.me/${HURGHADA_WHATSAPP_NUMBER}?text=${encodeURIComponent(
+      lines.filter(Boolean).join("\n")
+    )}`;
+
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
+    setStatus("success");
+    setFullName("");
+    setPhone("");
+    setDateTime("");
+    setMessage("");
   };
 
   return (
@@ -97,8 +141,14 @@ function BookingForm({
         <div className="mb-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-800 text-xs sm:text-sm flex items-start gap-3">
           <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
           <div>
-            <p className="font-bold mb-1">{isRtl ? "تم استلام طلبك بنجاح" : "Request Received"}</p>
-            <p>{t("success")}</p>
+            <p className="font-bold mb-1">
+              {isRtl ? "تم تجهيز بياناتك للواتساب" : "WhatsApp Request Ready"}
+            </p>
+            <p>
+              {isRtl
+                ? "تم فتح واتساب على رقم فرع الغردقة ببيانات الحجز؛ أتمم إرسال الرسالة مباشرة من واتساب."
+                : "WhatsApp opened with your booking details for our Hurghada branch; complete sending directly in WhatsApp."}
+            </p>
           </div>
         </div>
       )}
