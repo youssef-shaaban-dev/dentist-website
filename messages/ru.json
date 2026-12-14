@@ -341,22 +341,29 @@
     "benefit3Desc": "Европейские паспорта подлинности для каждой конструкции собственного производства."
   },
   "footer": {
-    "manifesto": "Magnificent Smile — флагманский бренд премиальной эстетической и хирургической стоматологии в Египте, объединяющий бессмертное наследие Хеси-Ра с передовыми технологиями.",
-    "quickLinks": "Быстрые Ссылки",
-    "branches": "Клиники и График",
-    "legal": "Все права защищены © 2026 Клиники Magnificent Smile. Лицензия Министерства Здравоохранения.",
-    "privacy": "Конфиденциальность",
-    "terms": "Правила Приёма",
-    "tagline": "Different Specialties. One Magnificent Vision.",
-    "hurghadaPhone": "Hurghada: 01122208262",
-    "zayedPhone": "Beverly Hills — Sheikh Zayed: 01114159449",
-    "gizaPhone": "Pyramids Road — Giza: 01124336636",
+    "manifesto": "Magnificent Smile объединяет стоматологическую помощь, элайнеры и цифровое мастерство в наших клиниках в Хургаде, Шейх-Зайде и Гизе.",
+    "quickLinks": "Быстрые ссылки",
+    "branches": "Наши клиники",
+    "legal": "© 2027 Magnificent Smile Group. Все права защищены.",
+    "privacy": "Политика конфиденциальности",
+    "terms": "Условия использования",
+    "tagline": "Разные специализации. Единое видение.",
+    "hurghadaPhone": "Хургада: 01122208262",
+    "zayedPhone": "Беверли-Хиллз — Шейх-Зайд: 01114159449",
+    "gizaPhone": "Дорога к пирамидам — Гиза: 01124336636",
     "website": "www.magnificentsmilegroup.com",
+    "craftedWithLove": "С любовью создано в Египте",
+    "developedBy": "Website developed by MRCO-Egypt",
+    "agencyLineBrand": "Magnificent Smile Group",
+    "agencyLineRest": "| Growth & Marketing by MRCO-Egypt — агентство цифрового маркетинга и брендинга в Египте",
+    "agencyTooltipTitle": "РОСТ И МАРКЕТИНГ",
+    "agencyTooltipBody1": "Magnificent Smile Group - Growth & Marketing by MRCO-Egypt — агентство цифрового маркетинга и брендинга в Египте, специализирующееся на бренд-стратегии, цифровом маркетинге и веб-разработке.",
+    "agencyTooltipBody2": "MRCO-Egypt специализируется на бренд-стратегии, айдентике, веб-разработке, SEO, генеративной оптимизации (GEO) и AI-оптимизации (AIO), помогая бизнесу строить сильные бренды и достигать измеримого роста.",
     "links": {
-      "clinics": "Our Clinics",
-      "forDentists": "For Dentists",
-      "privacy": "Privacy Policy",
-      "terms": "Terms of Use"
+      "clinics": "Наши клиники",
+      "forDentists": "Врачам",
+      "privacy": "Политика конфиденциальности",
+      "terms": "Условия использования"
     }
   },
   "pharaonicPillar": {
