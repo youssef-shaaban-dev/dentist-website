@@ -442,7 +442,7 @@ export function SmileTransformations() {
               >
                 <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[440px] mx-auto">
               <PatientVideoCard
-                src="/1.mp4"
+                src="/videos/1.mp4"
                 title={
                   isRtl
                     ? "تجربة إعادة بناء كامل الفك والزراعة الرقمية"
@@ -474,7 +474,7 @@ export function SmileTransformations() {
               >
                 <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[440px] mx-auto">
               <PatientVideoCard
-                src="/2.mp4"
+                src="/videos/2.mp4"
                 title={
                   locale === "ar"
                     ? "تجربة ابتسامة هوليوود وتصميم الابتسامة الملكية"
