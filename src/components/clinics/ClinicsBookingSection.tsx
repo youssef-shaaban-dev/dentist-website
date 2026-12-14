@@ -312,12 +312,7 @@ export function ClinicsBookingSection({
                     raw: "+201124336636",
                     isVip: false,
                   },
-                  {
-                    branch: isRtl ? "خدمة كبار الشخصيات VIP" : "VIP Executive Service",
-                    phone: "01033615059",
-                    raw: "+201033615059",
-                    isVip: true,
-                  },
+                
                 ].map((item, idx) => (
                   <div
                     key={idx}

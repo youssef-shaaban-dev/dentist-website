@@ -55,7 +55,7 @@ export function AlignersClosingSection() {
             <p className="text-xs sm:text-sm text-[#CBD5E1] font-body mb-6 leading-relaxed">
               {isRtl
                 ? "منظومة تقويم شفافة مصنعة خصيصاً لعيادتك بخامات معتمدة وتخطيط سريري ومتابعة رقمية مستمرة."
-                : "Custom clear aligner manufacturing engineered for your clinic with certified polymers and digital planning."}
+                : "Custom clear aligner manufacturing engineered for your clinic with certified digital planning."}
             </p>
           </div>
           <Link

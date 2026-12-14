@@ -68,7 +68,7 @@ export function AlignersHeroSection() {
           </div>
           <div className="p-3.5 bg-[#020B1D] border-t border-[#C8A232]/40 text-center">
             <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase">
-              Crystal Clear • Advanced Polymer Technology
+              Crystal Clear • Most Advanced Technology
             </span>
           </div>
         </div>

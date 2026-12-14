@@ -52,21 +52,6 @@ export function HeritageCtaSection() {
               <span>{t("btn")}</span>
               <ArrowIcon className="w-4 h-4 text-white" />
             </Link>
-
-            {/* Direct VIP WhatsApp Button */}
-            <a
-              href={`https://wa.me/201033615059?text=${encodeURIComponent(
-                isRtl
-                  ? "مرحباً، أود الاستفسار وحجز استشارة بخصوص إرث حسي رع في عيادات Magnificent Smile."
-                  : "Hello, I would like to book a consultation at Magnificent Smile Clinic."
-              )}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-4 py-3 rounded-xl bg-[#25D366] text-[#020B1D] hover:bg-[#20ba5a] hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-sm transition-all"
-            >
-              <WhatsAppIcon className="w-4 h-4 fill-current" />
-              <span>{isRtl ? "واتساب " : " WhatsApp"}</span>
-            </a>
           </div>
         </div>
       }
