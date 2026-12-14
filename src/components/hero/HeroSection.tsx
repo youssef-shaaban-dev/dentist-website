@@ -52,19 +52,6 @@ export function HeroSection() {
     };
   }, [isVideoModalOpen]);
 
-  // Close modal on Escape key
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setIsVideoModalOpen(false);
-      }
-    };
-    if (isVideoModalOpen) {
-      window.addEventListener("keydown", handleKeyDown);
-    }
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [isVideoModalOpen]);
-
   useEffect(() => {
     const ctx = gsap.context(() => {
       // 1. Right Content Entrance
@@ -131,38 +118,36 @@ export function HeroSection() {
       ref={heroRef}
       id="home"
       aria-label="Magnificent Smile Dental Center"
-      className="relative mt-10 md:mt-0 z-10 w-full min-h-0 lg:min-h-[100dvh] flex flex-col justify-between overflow-x-clip lg:overflow-hidden select-none bg-[#FDFBF7]"
+      className="relative mt-10 md:mt-0 z-10 w-full max-w-full min-w-0 min-h-0 lg:min-h-[100dvh] flex flex-col justify-between overflow-x-clip select-none bg-[#FDFBF7]"
       dir={isRtl ? "rtl" : "ltr"}
     >
       {/* 1. Main Stage Container */}
-      <div className="relative w-full flex-1 flex flex-col justify-center overflow-x-clip lg:overflow-hidden pt-20 sm:pt-24 lg:pt-36 xl:pt-40 pb-20 sm:pb-24 lg:pb-14">
+      <div className="relative w-full max-w-full min-w-0 flex-1 flex flex-col justify-center overflow-x-clip pt-20 sm:pt-24 lg:pt-36 xl:pt-40 pb-20 sm:pb-24 lg:pb-14">
         {/* 2. Signature Multi-Line 3D Ribbon Split Background */}
-        <SplitSectionBackground inverted={!isRtl}  />
+        <SplitSectionBackground inverted={!isRtl} />
 
-        {/* 3. Hero Main Content Grid - Full Width Spanning so Left=25vw and Right=75vw */}
-        <div className="w-full relative z-10 my-auto px-4 sm:px-6 lg:px-0">
-          <div className="w-full grid grid-cols-1 lg:grid-cols-2 items-center gap-8 lg:gap-0 min-h-0 lg:min-h-[520px] xl:min-h-[560px]">
-            
-            {/* CONTENT COLUMN (Warm Gold / Parchment Side): Order 1 on Mobile & Desktop */}
-            {/* Dedicated exception for Hero: offsets the Hieroglyphic Pillar (w-32/w-36) so content is centered with generous breathing room */}
+        {/* 3. Hero Main Content Grid */}
+        <div className="w-full max-w-full min-w-0 relative z-10 my-auto px-4 sm:px-6 lg:px-0">
+          <div className="w-full max-w-full grid grid-cols-1 lg:grid-cols-2 items-center gap-8 lg:gap-0 min-h-0 lg:min-h-[520px] xl:min-h-[560px]">
+            {/* CONTENT COLUMN (Warm Gold / Parchment Side) */}
             <div
               ref={rightContentRef}
-              className={`flex flex-col justify-center items-center text-center order-1 lg:order-1 p-5 sm:p-7 lg:p-0 rounded-3xl lg:rounded-none bg-[#FCFAF5]/95 lg:bg-transparent border border-[#C8A232]/40 lg:border-0 shadow-xl lg:shadow-none backdrop-blur-md lg:backdrop-blur-none } px-2 sm:px-4 lg:px-0`}
+              className="w-full max-w-full min-w-0 flex flex-col justify-center items-center text-center order-1 lg:order-1 p-4 sm:p-7 lg:p-0 rounded-3xl lg:rounded-none bg-[#FCFAF5]/95 lg:bg-transparent border border-[#C8A232]/40 lg:border-0 shadow-xl lg:shadow-none backdrop-blur-md lg:backdrop-blur-none"
             >
-              <div className="w-full max-w-xl mx-auto flex flex-col items-center">
+              <div className="w-full max-w-xl min-w-0 mx-auto flex flex-col items-center">
                 {/* Top Kicker Line — Pure Dental Innovation */}
-                <div className="flex items-center justify-center gap-1.5 sm:gap-3 mb-2 sm:mb-4 lg:mb-5">
-                  <span className="h-[1px] w-4 sm:w-8 lg:w-12 bg-[#9A5F13]/60" />
+                <div className="flex items-center justify-center gap-1.5 sm:gap-3 mb-2 sm:mb-4 lg:mb-5 max-w-full min-w-0">
+                  <span className="h-[1px] w-4 sm:w-8 lg:w-12 bg-[#9A5F13]/60 shrink-0" />
                   <span className="text-[9px] sm:text-[11px] lg:text-xs font-mono font-bold tracking-wider uppercase text-[#9A5F13] truncate">
                     {isRtl
                       ? "أحدث ابتكارات التكنولوجيا الطبية في طب وتجميل الأسنان"
                       : "ADVANCED DENTAL TECHNOLOGY & DIGITAL PRECISION"}
                   </span>
-                  <span className="h-[1px] w-4 sm:w-8 lg:w-12 bg-[#9A5F13]/60" />
+                  <span className="h-[1px] w-4 sm:w-8 lg:w-12 bg-[#9A5F13]/60 shrink-0" />
                 </div>
 
                 {/* Two-Tone Luxury Headline */}
-                <h1 className="text-xl sm:text-2xl md:text-4xl lg:text-[48px] xl:text-[52px] font-bold font-display leading-[1.2] mb-3 sm:mb-4 lg:mb-5 tracking-tight text-center">
+                <h1 className="w-full max-w-full break-words text-xl sm:text-2xl md:text-4xl lg:text-[48px] xl:text-[52px] font-bold font-display leading-[1.2] mb-3 sm:mb-4 lg:mb-5 tracking-tight text-center">
                   <span className="block text-[#0F266A]">
                     {isRtl ? "تخصصات مختلفة." : "Different Specialties."}
                   </span>
@@ -172,44 +157,42 @@ export function HeroSection() {
                 </h1>
 
                 {/* Subtitle Paragraph */}
-                <p className="text-xs sm:text-sm md:text-base lg:text-lg text-[#2A3B56] font-body leading-relaxed max-w-xl mx-auto mb-4 sm:mb-6 lg:mb-8 text-center">
+                <p className="text-xs sm:text-sm md:text-base lg:text-lg text-[#2A3B56] font-body leading-relaxed max-w-xl mx-auto mb-4 sm:mb-6 lg:mb-8 text-center break-words">
                   {t("websiteCopy")}
                 </p>
 
-                {/* Action Buttons according to Developer Handoff */}
-                <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 lg:gap-4 mb-4 sm:mb-6 lg:mb-8">
-                  {/* Primary Button: Book a Consultation -> /clinics#booking */}
+                {/* Action Buttons */}
+                <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 lg:gap-4 mb-4 sm:mb-6 lg:mb-8 max-w-full">
                   <a
                     href={`/${locale}/clinics#booking`}
-                    className="inline-flex items-center gap-1.5 sm:gap-2 px-4 py-2.5 sm:px-6 sm:py-3.5 lg:px-7 lg:py-4 rounded-xl bg-[#012052] hover:bg-[#022A6D] text-white font-bold text-xs sm:text-xs lg:text-sm tracking-wider uppercase shadow-md transition-all cursor-pointer border border-[#C8A232]/40"
+                    className="inline-flex items-center gap-1.5 sm:gap-2 px-4 py-2.5 sm:px-6 sm:py-3.5 lg:px-7 lg:py-4 rounded-xl bg-[#012052] hover:bg-[#022A6D] text-white font-bold text-xs lg:text-sm tracking-wider uppercase shadow-md transition-all cursor-pointer border border-[#C8A232]/40 max-w-full"
                   >
-                    <CalendarCheck className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#DFBF57]" />
-                    <span>{t("bookCta")}</span>
-                    <ArrowIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#DFBF57]" />
+                    <CalendarCheck className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#DFBF57] shrink-0" />
+                    <span className="truncate">{t("bookCta")}</span>
+                    <ArrowIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#DFBF57] shrink-0" />
                   </a>
 
-                  {/* Secondary Button: Explore Our Services -> /#divisions */}
                   <a
                     href="#divisions"
-                    className="inline-flex items-center gap-1 sm:gap-2 px-3 py-2.5 sm:px-5 sm:py-3.5 rounded-xl bg-white/90 hover:bg-white border border-[#C8A232]/60 text-[#0F266A] font-bold text-xs sm:text-xs lg:text-sm tracking-wider uppercase transition-all shadow-xs"
+                    className="inline-flex items-center gap-1 sm:gap-2 px-3 py-2.5 sm:px-5 sm:py-3.5 rounded-xl bg-white/90 hover:bg-white border border-[#C8A232]/60 text-[#0F266A] font-bold text-xs lg:text-sm tracking-wider uppercase transition-all shadow-xs max-w-full"
                   >
-                    <span>{t("exploreCta")}</span>
+                    <span className="truncate">{t("exploreCta")}</span>
                   </a>
                 </div>
 
                 {/* Quick Clinical Badges */}
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 pt-3 sm:pt-4 border-t border-[#C8A232]/30 max-w-xl mx-auto w-full">
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 pt-3 sm:pt-4 border-t border-[#C8A232]/30 max-w-xl mx-auto w-full min-w-0">
                   {statsList.map((stat, sIdx) => {
                     const Icon = stat.icon;
                     return (
                       <div key={sIdx} className="flex flex-col items-center text-center min-w-0">
-                        <div className="flex items-center justify-center gap-1 mb-0.5 min-w-0">
+                        <div className="flex items-center justify-center gap-1 mb-0.5 min-w-0 max-w-full">
                           <Icon className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#9A5F13] shrink-0" />
                           <span className="text-[11px] sm:text-xs lg:text-sm font-bold font-mono text-[#0F266A] truncate">
                             {stat.val}
                           </span>
                         </div>
-                        <span className="text-[9px] sm:text-[10px] lg:text-[11px] text-[#5B6782] font-body truncate">
+                        <span className="text-[9px] sm:text-[10px] lg:text-[11px] text-[#5B6782] font-body truncate max-w-full">
                           {stat.label}
                         </span>
                       </div>
@@ -217,32 +200,28 @@ export function HeroSection() {
                   })}
                 </div>
               </div>
-
             </div>
 
-            {/* VISUAL COLUMN (Deep Royal Blue Side): Order 2 on Mobile & Desktop */}
+            {/* VISUAL COLUMN (Deep Royal Blue Side) */}
             <div
               ref={leftVisualRef}
-              className={`relative flex justify-center items-center order-2 lg:order-2 w-full pt-4 pb-6 lg:py-0 px-4 sm:px-8 lg:px-12 xl:px-16`}
+              className="relative flex justify-center items-center order-2 lg:order-2 w-full max-w-full min-w-0 pt-4 pb-6 lg:py-0 px-4 sm:px-8 lg:px-12 xl:px-16"
             >
               <div className="w-full max-w-[280px] sm:max-w-[320px] md:max-w-[340px] lg:max-w-[370px] xl:max-w-[390px] mx-auto relative group">
-                
                 {/* Subtle Glow behind Frame */}
                 <div className="absolute -inset-2 sm:-inset-4 bg-gradient-to-tr from-[#C8A232]/20 via-[#DFBF57]/10 to-transparent rounded-full blur-xl sm:blur-2xl pointer-events-none" />
 
                 {/* Luxury Clinical Showcase Frame with 24K Sculpted Gold Trim */}
-                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border-1.5 sm:border-2 border-[#C8A232]/80 shadow-[0_15px_40px_rgba(0,0,0,0.6)] bg-[#020B1D]">
-                  
+                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border-[1.5px] sm:border-2 border-[#C8A232]/80 shadow-[0_15px_40px_rgba(0,0,0,0.6)] bg-[#020B1D]">
                   {/* Gold Shimmer Bar on Top */}
                   <div className="h-1 sm:h-1.5 w-full bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13]" />
 
-                  {/* Real Smile Video / High-Res Fallback Poster Canvas (Click to expand on mobile & desktop) */}
+                  {/* Real Smile Video / High-Res Fallback Poster Canvas */}
                   <div
                     onClick={() => setIsVideoModalOpen(true)}
                     className="relative w-full aspect-[3/4] overflow-hidden bg-[#020B1D] cursor-pointer group/vid select-none"
                     title={isRtl ? "اضغط لتكبير الفيديو" : "Click to enlarge video"}
                   >
-                    {/* Background Silent Ambient Video */}
                     <video
                       autoPlay
                       loop
@@ -254,26 +233,23 @@ export function HeroSection() {
                       <source src="/videos/hero-video.mp4" type="video/mp4" />
                     </video>
 
-                    {/* Gradient Vignette Overlay for Contrast */}
                     <div className="absolute inset-0 bg-gradient-to-t from-[#020B1D]/90 via-black/20 to-black/30 pointer-events-none" />
 
                     {/* Real Clinical Verification Badge */}
-                    <div className="absolute top-2 sm:top-3.5 right-2 sm:right-3.5 px-2 sm:px-3 py-0.5 sm:py-1 rounded-full bg-[#011438]/90 border border-[#DFBF57]/70 backdrop-blur-md flex items-center gap-1.5 shadow-md pointer-events-none">
-                      <ShieldCheck className="w-3 h-3 text-[#DFBF57]" />
-                      <span className="text-[8px] sm:text-[10px] font-mono font-bold text-[#DFBF57] tracking-wider uppercase">
+                    <div className="absolute top-2 sm:top-3.5 right-2 sm:right-3.5 px-2 sm:px-3 py-0.5 sm:py-1 rounded-full bg-[#011438]/90 border border-[#DFBF57]/70 backdrop-blur-md flex items-center gap-1.5 shadow-md pointer-events-none max-w-[46%]">
+                      <ShieldCheck className="w-3 h-3 text-[#DFBF57] shrink-0" />
+                      <span className="text-[8px] sm:text-[10px] font-mono font-bold text-[#DFBF57] tracking-wider uppercase truncate">
                         {isRtl ? "نتائج سريرية حقيقية" : "AUTHENTIC RESULTS"}
                       </span>
                     </div>
 
                     {/* Tap to Enlarge Play Button Badge */}
-                    <div
-                      className="absolute top-2 sm:top-3.5 left-2 sm:left-3.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full bg-[#011438]/95 hover:bg-[#012052] border border-[#DFBF57] backdrop-blur-md flex items-center gap-1.5 shadow-lg text-[#DFBF57] text-[9px] sm:text-[11px] font-mono font-bold transition-all z-10 hover:scale-105 active:scale-95"
-                    >
-                      <Maximize2 className="w-3 h-3 text-[#DFBF57]" />
-                      <span>{isRtl ? "اضغط للتكبير" : "Tap to Enlarge"}</span>
+                    <div className="absolute top-2 sm:top-3.5 left-2 sm:left-3.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full bg-[#011438]/95 hover:bg-[#012052] border border-[#DFBF57] backdrop-blur-md flex items-center gap-1.5 shadow-lg text-[#DFBF57] text-[9px] sm:text-[11px] font-mono font-bold transition-all z-10 hover:scale-105 active:scale-95 max-w-[46%]">
+                      <Maximize2 className="w-3 h-3 text-[#DFBF57] shrink-0" />
+                      <span className="truncate">{isRtl ? "اضغط للتكبير" : "Tap to Enlarge"}</span>
                     </div>
 
-                    {/* Center Floating Play Button on Hover/Mobile */}
+                    {/* Center Floating Play Button */}
                     <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-10 opacity-75 group-hover/vid:opacity-100 group-hover/vid:scale-110 transition-all duration-300">
                       <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-[#DFBF57] via-[#C8A232] to-[#9A5F13] text-[#012052] flex items-center justify-center shadow-[0_0_25px_rgba(200,162,50,0.7)] border-2 border-white/80">
                         <Play className="w-5 h-5 sm:w-6 sm:h-6 fill-current text-[#012052] translate-x-0.5 rtl:-translate-x-0.5" />
@@ -282,25 +258,22 @@ export function HeroSection() {
 
                     {/* Bottom Caption Pill */}
                     <div className="absolute bottom-2 sm:bottom-3.5 left-2 sm:left-3.5 right-2 sm:right-3.5 p-2 sm:p-2.5 rounded-xl bg-[#011438]/90 border border-[#DFBF57]/50 backdrop-blur-md shadow-lg text-center">
-                      <span className="text-[9px] sm:text-[11px] lg:text-xs font-bold text-white block">
+                      <span className="text-[9px] sm:text-[11px] lg:text-xs font-bold text-white block truncate">
                         {isRtl ? "ابتسامة طبيعية متناسقة • حالات واقعية" : "Natural Smile Design • Verified Clinical Cases"}
                       </span>
                     </div>
                   </div>
 
                   {/* Footer Bar */}
-                  <div className="px-2.5 sm:px-4 py-1.5 sm:py-2.5 bg-[#010F28] border-t border-[#DFBF57]/30 flex items-center justify-between text-[#DFBF57] text-[8.5px] sm:text-[11px] font-mono">
-                    <span>MAGNIFICENT SMILE</span>
-                    <span className="text-white/60">
+                  <div className="px-2.5 sm:px-4 py-1.5 sm:py-2.5 bg-[#010F28] border-t border-[#DFBF57]/30 flex items-center justify-between gap-2 text-[#DFBF57] text-[8.5px] sm:text-[11px] font-mono">
+                    <span className="truncate">MAGNIFICENT SMILE</span>
+                    <span className="text-white/60 truncate">
                       {isRtl ? "عيادات · تقويم · معمل" : "Clinics • Aligners • Lab"}
                     </span>
                   </div>
-
                 </div>
-
               </div>
             </div>
-
           </div>
         </div>
       </div>
@@ -331,7 +304,6 @@ export function HeroSection() {
                   </span>
                 </div>
 
-                {/* Action Buttons (Minimize + Close) */}
                 <div className="flex items-center gap-2 shrink-0">
                   <button
                     type="button"
@@ -375,7 +347,8 @@ export function HeroSection() {
                 </span>
               </div>
             </div>
-          </div>
+          </div>,
+          document.body
         )}
     </section>
   );
