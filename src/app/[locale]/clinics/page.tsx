@@ -19,7 +19,7 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
     addressAr: "الكوثر، شارع مترو، الغردقة، البحر الأحمر",
     phone: "01122208262",
     phoneRaw: "+201122208262",
-    mapUrl: "https://maps.google.com/?q=Al+Kawthar+Metro+Street+Hurghada+Egypt",
+    mapUrl: "https://maps.app.goo.gl/VYLEqzofJDYiYi3F7",
     images: ["/images/clinics/hurghada/1.png","/images/clinics/hurghada/2.png"],
   },
   {
@@ -31,7 +31,7 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
     addressAr: "آيكون مول، بوابة ٩، بيفرلي هيلز، الشيخ زايد",
     phone: "01114159449",
     phoneRaw: "+201114159449",
-    mapUrl: "https://maps.google.com/?q=Icon+Mall+Gate+9+Beverly+Hills+Sheikh+Zayed+Egypt",
+    mapUrl: "https://maps.app.goo.gl/9h2HqRouyZUVGhNS9",
     image: "/images/clinics/baverly/1.png",
     featured: true,
   },
@@ -44,7 +44,7 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
     addressAr: "التعاون، شارع الهرم، الجيزة",
     phone: "01124336636",
     phoneRaw: "+201124336636",
-    mapUrl: "https://maps.google.com/?q=El+Taawun+Haram+Street+Giza+Egypt",
+    mapUrl: "https://maps.app.goo.gl/LCEE7mHUSBDcFVgq9",
     image: "/images/clinics/haram/1.png",
   },
 ];
