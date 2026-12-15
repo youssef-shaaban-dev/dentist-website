@@ -45,7 +45,7 @@ export function TreatmentsGallerySection() {
     {
       id: "case-enamel-restoration",
       category: "veneers",
-      label: isRtl ? "إعادة تأهيل وتجميل الأسنان المتهالكة" : "Enamel Restoration & Whitening",
+      label: isRtl ? "قشور إيماكس (Emax) السويسرية" : "Swiss Emax Veneers",
       beforeImg: "/images/cases/case-4-before.jpg",
       afterImg: "/images/cases/case-4-after.jpg",
       clinicalTag: isRtl ? "عدسات لاصقة خزفية" : "Ceramic Veneers / Contact Lenses",
