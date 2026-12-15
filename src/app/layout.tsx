@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import Script from "next/script";
 import { Montserrat, Cairo, Tajawal, Aref_Ruqaa } from "next/font/google";
 import "./globals.css";
 
@@ -97,6 +98,25 @@ export default function RootLayout({
       `}
       suppressHydrationWarning
     >
+      <head>
+        {/* Google Tag Manager Init */}
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+              'gtm.start': new Date().getTime(),
+              event: 'gtm.js'
+            });
+          `}
+        </Script>
+
+        {/* Google Tag Manager Script */}
+        <Script
+          id="gtm-script"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-KXRDMRWS"
+          strategy="afterInteractive"
+        />
+      </head>
       <body className="font-body bg-ivory text-[#0A1128] antialiased selection:bg-[#C8A232] selection:text-ivory">
         {children}
       </body>
