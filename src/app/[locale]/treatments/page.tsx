@@ -1,7 +1,3 @@
-"use client";
-
-import React from "react";
-import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import {
   TreatmentsHeroSection,
   TreatmentsSpecialtiesSection,
@@ -11,10 +7,9 @@ import {
 } from "@/components/treatments";
 
 export default function TreatmentsPage() {
-  const { isRtl } = useLanguage();
 
   return (
-    <main className="relative w-full overflow-x-hidden pt-20 sm:pt-24" dir={isRtl ? "rtl" : "ltr"}>
+    <>
       {/* SECTION 1: HERO */}
       <TreatmentsHeroSection />
 
@@ -29,6 +24,6 @@ export default function TreatmentsPage() {
 
       {/* SECTION 5: CONSULTATION ACTION */}
       <TreatmentsClosingSection />
-    </main>
+    </>
   );
 }
