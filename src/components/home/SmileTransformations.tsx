@@ -88,17 +88,16 @@ export function SmileTransformations() {
   const cases = [
     {
       id: "implants",
-      tag: isRtl ? "زراعة كامل الفك All-on-6" : "All-on-6 Full Arch",
+      tag: isRtl ? " تيجان زركونيا " : "Crowns",
       title: isRtl
-        ? "زراعة القوس الكامل All-on-6 وتثبيت جسر زركونيا دائم"
-        : "Full Arch All-on-6 Rehabilitation with Prettau Zirconia",
+        ? "تبييض الأسنان بالليزر"
+        : "Full Arch  Rehabilitation with  Zirconia",
       beforeImage: "/images/cases/case-1-before.jpg",
       afterImage: "/images/cases/case-1-after.jpg",
       beforeLabel: isRtl ? "قبل العلاج • تسوس حاد وفقدان أسنان" : "Before: Severe Decay & Missing Teeth",
       afterLabel: isRtl ? "بعد العلاج • فك متكامل وأسنان نظيفة" : "After: Fully Restored Arch",
       specs: [
-        isRtl ? "زركونيا Prettau السويسرية فائقة الصلابة" : "Genuine Swiss Prettau Zirconia",
-        isRtl ? "تحميل فوري وتثبيت خلال ٤٨ ساعة" : "48-Hour Immediate Loading",
+        isRtl ? "زركونيا Prettau السويسرية فائقة الصلابة" : "Genuine Swiss Crowns Zirconia",
         isRtl ? "ضمان مدى الحياة ومتابعة دورية" : "Lifetime Guarantee & Follow-up",
       ],
     },
@@ -202,11 +201,10 @@ export function SmileTransformations() {
             <button
               type="button"
               onClick={() => setViewMode("slider")}
-              className={`flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold font-display transition-all duration-300 cursor-pointer ${
-                viewMode === "slider"
+              className={`flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold font-display transition-all duration-300 cursor-pointer ${viewMode === "slider"
                   ? "bg-gradient-to-r from-[#012052] to-[#0A2E6E] text-white shadow-md ring-1 ring-[#C8A232]"
                   : "text-[#0F266A] hover:text-[#9A5F13] hover:bg-[#FAF1DC]/50"
-              }`}
+                }`}
             >
               <Sliders className="w-4 h-4 text-[#DFBF57]" />
               <span>{isRtl ? "مقارنة الحالات (قبل وبعد)" : "Before & After Slider"}</span>
@@ -215,11 +213,10 @@ export function SmileTransformations() {
             <button
               type="button"
               onClick={() => setViewMode("videos")}
-              className={`flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold font-display transition-all duration-300 cursor-pointer relative ${
-                viewMode === "videos"
+              className={`flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold font-display transition-all duration-300 cursor-pointer relative ${viewMode === "videos"
                   ? "bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white shadow-md"
                   : "text-[#0F266A] hover:text-[#9A5F13] hover:bg-[#FAF1DC]/50"
-              }`}
+                }`}
             >
               <Video className="w-4 h-4 text-white" />
               <span>{isRtl ? "تجارب المرضى بالفيديو" : "Patient Video Stories"}</span>
@@ -235,13 +232,12 @@ export function SmileTransformations() {
       {/* ======================================================== */}
       {viewMode === "slider" && (
         <div className="w-full grid grid-cols-1 lg:grid-cols-2 items-center relative z-10 min-h-0">
-          
+
           {/* CONTENT COLUMN (Warm Gold / Parchment Side): Order 1 on Desktop */}
           <div
             ref={rightRef}
-            className={`w-full flex items-center justify-center order-2 lg:order-1 p-4 sm:p-6 lg:p-0 ${
-              isRtl ? "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20" : "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
-            }`}
+            className={`w-full flex items-center justify-center order-2 lg:order-1 p-4 sm:p-6 lg:p-0 ${isRtl ? "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20" : "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
+              }`}
           >
             <div className="w-full max-w-xl mx-auto flex flex-col p-2 sm:p-4 lg:p-0">
               {/* Case Selection Tabs */}
@@ -257,11 +253,10 @@ export function SmileTransformations() {
                         setActiveTab(idx);
                         setSliderPosition(50);
                       }}
-                      className={`px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold font-display transition-all duration-300 border cursor-pointer shadow-xs active:scale-95 ${
-                        isSelected
+                      className={`px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold font-display transition-all duration-300 border cursor-pointer shadow-xs active:scale-95 ${isSelected
                           ? "bg-[#012052] text-white border-[#C8A232] shadow-md ring-2 ring-[#C8A232]/30 scale-102"
                           : "bg-white/90 text-[#4A5E7B] border-[#C8A232]/35 hover:border-[#C8A232] hover:bg-[#FAF1DC]/50 hover:text-[#012052]"
-                      }`}
+                        }`}
                     >
                       {item.tag}
                     </button>
@@ -300,6 +295,16 @@ export function SmileTransformations() {
 
               {/* Action CTAs */}
               <div className="flex flex-wrap items-center gap-3">
+                {/* Quick Video Trigger Link */}
+                <button
+                  type="button"
+                  onClick={() => setViewMode("videos")}
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all font-body cursor-pointer"
+                >
+                  <Play className="w-3.5 h-3.5 fill-current" />
+                  <span>{isRtl ? "شاهد تجارب المرضى بالفيديو ➔" : "Watch Patient Video Stories ➔"}</span>
+                </button>
+
                 <Link
                   href={`/${locale}/treatments#smile-gallery`}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all font-body cursor-pointer"
@@ -316,15 +321,7 @@ export function SmileTransformations() {
                   <span>{isRtl ? "احجز استشارة" : "Book a Consultation"}</span>
                 </Link>
 
-                {/* Quick Video Trigger Link */}
-                <button
-                  type="button"
-                  onClick={() => setViewMode("videos")}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#9A5F13] hover:text-[#012052] transition-colors py-2 px-3 cursor-pointer"
-                >
-                  <Play className="w-3.5 h-3.5 fill-current" />
-                  <span>{isRtl ? "شاهد تجارب المرضى بالفيديو ➔" : "Watch Patient Video Stories ➔"}</span>
-                </button>
+
               </div>
 
             </div>
@@ -336,229 +333,227 @@ export function SmileTransformations() {
             className="w-full flex items-center justify-center order-1 lg:order-2 p-4 sm:p-6 lg:p-0 px-4 sm:px-8 lg:px-12 xl:px-20"
           >
             <div className="w-full max-w-[420px] xl:max-w-[460px] mx-auto">
-              
+
               {/* Interactive Comparison Card with Royal 24K Gold Frame */}
               <div className="relative rounded-3xl bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 p-3 sm:p-4 shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
-                
+
                 {/* Gold Crest Accent Bar */}
                 <div className="h-1 w-full bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13] rounded-full mb-3" />
 
                 {/* Slider Canvas */}
                 <div className="relative aspect-[3/2] w-full rounded-2xl overflow-hidden select-none border border-[#DFBF57]/40 bg-[#020B1D] shadow-inner">
-                    
-                    {/* AFTER LAYER (Clean White Teeth) */}
-                    <div className="absolute inset-0">
-                      <Image
-                        src={currentCase.afterImage}
-                        alt={currentCase.afterLabel}
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 440px"
-                        className="object-contain"
-                        priority
-                      />
 
-                      {/* Clean Teeth Badge */}
-                      <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10 pointer-events-none`}>
-                        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[#FAF1DD] text-[11px] sm:text-xs font-bold shadow-md backdrop-blur-md">
-                          <CheckCircle2 className="w-3 h-3 text-[#DFBF57]" />
-                          <span>{isRtl ? "بعد العلاج" : "After Treatment"}</span>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* BEFORE LAYER (Decayed Teeth) */}
-                    <div
-                      className="absolute inset-0 z-10 pointer-events-none transition-[clip-path] duration-75"
-                      style={beforeClipStyle}
-                    >
-                      <Image
-                        src={currentCase.beforeImage}
-                        alt={currentCase.beforeLabel}
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 440px"
-                        className="object-contain"
-                        priority
-                      />
-
-                      {/* Decayed Teeth Badge */}
-                      <div className={`absolute top-3 ${isRtl ? "right-3" : "left-3"} z-10`}>
-                        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#1A0E04]/90 border border-amber-500/50 text-amber-200 text-[11px] sm:text-xs font-bold shadow-md backdrop-blur-md">
-                          <span className="w-2 h-2 rounded-full bg-amber-400" />
-                          <span>{isRtl ? "قبل العلاج" : "Before Treatment"}</span>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* 24K Gold Divider Line & Jewel Handle */}
-                    <div
-                      className="absolute top-0 bottom-0 w-1 bg-gradient-to-b from-[#DFBF57] via-[#C8A232] to-[#9A5F13] pointer-events-none shadow-[0_0_15px_rgba(200,162,50,0.8)] z-20"
-                      style={{ [isRtl ? "right" : "left"]: `${sliderPosition}%` }}
-                    >
-                      <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 left-1/2 w-8 h-8 rounded-full bg-gradient-to-br from-[#DFBF57] via-[#C8A232] to-[#9A5F13] text-white border-2 border-white flex items-center justify-center shadow-xl text-xs font-bold">
-                        ↔
-                      </div>
-                    </div>
-
-                    {/* Range Input for dragging */}
-                    <input
-                      type="range"
-                      min="0"
-                      max="100"
-                      value={sliderPosition}
-                      onChange={(e) => setSliderPosition(Number(e.target.value))}
-                      className="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30"
-                      aria-label="Smile comparison slider"
+                  {/* AFTER LAYER (Clean White Teeth) */}
+                  <div className="absolute inset-0">
+                    <Image
+                      src={currentCase.afterImage}
+                      alt={currentCase.afterLabel}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 440px"
+                      className="object-contain"
+                      priority
                     />
+
+                    {/* Clean Teeth Badge */}
+                    <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10 pointer-events-none`}>
+                      <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[#FAF1DD] text-[11px] sm:text-xs font-bold shadow-md backdrop-blur-md">
+                        <CheckCircle2 className="w-3 h-3 text-[#DFBF57]" />
+                        <span>{isRtl ? "بعد العلاج" : "After Treatment"}</span>
+                      </div>
+                    </div>
                   </div>
 
-                  {/* Bottom Frame Caption */}
-                  <div className="mt-3 text-center">
-                    <span className="text-[11px] font-mono text-[#DFBF57] tracking-wider uppercase font-semibold">
-                      {isRtl ? "اسحب الشريط للمقارنة بين قبل وبعد" : "Drag slider to compare Before & After"}
-                    </span>
+                  {/* BEFORE LAYER (Decayed Teeth) */}
+                  <div
+                    className="absolute inset-0 z-10 pointer-events-none transition-[clip-path] duration-75"
+                    style={beforeClipStyle}
+                  >
+                    <Image
+                      src={currentCase.beforeImage}
+                      alt={currentCase.beforeLabel}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 440px"
+                      className="object-contain"
+                      priority
+                    />
+
+                    {/* Decayed Teeth Badge */}
+                    <div className={`absolute top-3 ${isRtl ? "right-3" : "left-3"} z-10`}>
+                      <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#1A0E04]/90 border border-amber-500/50 text-amber-200 text-[11px] sm:text-xs font-bold shadow-md backdrop-blur-md">
+                        <span className="w-2 h-2 rounded-full bg-amber-400" />
+                        <span>{isRtl ? "قبل العلاج" : "Before Treatment"}</span>
+                      </div>
+                    </div>
                   </div>
 
+                  {/* 24K Gold Divider Line & Jewel Handle */}
+                  <div
+                    className="absolute top-0 bottom-0 w-1 bg-gradient-to-b from-[#DFBF57] via-[#C8A232] to-[#9A5F13] pointer-events-none shadow-[0_0_15px_rgba(200,162,50,0.8)] z-20"
+                    style={{ [isRtl ? "right" : "left"]: `${sliderPosition}%` }}
+                  >
+                    <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 left-1/2 w-8 h-8 rounded-full bg-gradient-to-br from-[#DFBF57] via-[#C8A232] to-[#9A5F13] text-white border-2 border-white flex items-center justify-center shadow-xl text-xs font-bold">
+                      ↔
+                    </div>
+                  </div>
+
+                  {/* Range Input for dragging */}
+                  <input
+                    type="range"
+                    min="0"
+                    max="100"
+                    value={sliderPosition}
+                    onChange={(e) => setSliderPosition(Number(e.target.value))}
+                    className="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30"
+                    aria-label="Smile comparison slider"
+                  />
+                </div>
+
+                {/* Bottom Frame Caption */}
+                <div className="mt-3 text-center">
+                  <span className="text-[11px] font-mono text-[#DFBF57] tracking-wider uppercase font-semibold">
+                    {isRtl ? "اسحب الشريط للمقارنة بين قبل وبعد" : "Drag slider to compare Before & After"}
+                  </span>
                 </div>
 
               </div>
-            </div>
 
-          </div>
-        )}
-
-        {/* ======================================================== */}
-        {/* VIEW 2: REAL PATIENT VIDEO STORIES (1.mp4 & 2.mp4)       */}
-        {/* ======================================================== */}
-        {viewMode === "videos" && (
-          <div className="w-full relative z-10 space-y-10 animate-in fade-in duration-300">
-            <div className="w-full grid grid-cols-1 lg:grid-cols-2 items-center gap-8 lg:gap-0 min-h-0">
-              {/* Video 1: Centered in Right Half (Parchment side in RTL) */}
-              <div
-                className={`w-full flex items-center justify-center p-4 sm:p-6 lg:p-0 ${
-                  isRtl
-                    ? "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20"
-                    : "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
-                }`}
-              >
-                <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[440px] mx-auto">
-              <PatientVideoCard
-                src="/videos/1.mp4"
-                title={
-                  isRtl
-                    ? "تجربة إعادة بناء كامل الفك والزراعة الرقمية"
-                    : "Full Arch Dental Rehabilitation Experience"
-                }
-                description={
-                  isRtl
-                    ? "مريضنا يروي قصة استعادة ابتسامته ووظيفة المضغ براحة تامة بعد سنوات من تآكل الأسنان وصعوبة الأكل."
-                    : "Our patient shares her personal journey of restoring complete chewing function and confident smile after severe tooth wear."
-                }
-                patientTag={isRtl ? "مريض حقيقي • زراعة الفكين" : "Verified Patient • Full Arch"}
-                treatmentType="All-on-6 Rehabilitation"
-                highlights={[
-                  isRtl ? "استعادة القدرة على تناول الطعام بدون أي ألم" : "Restored full pain-free chewing ability",
-                  isRtl ? "تركيبة زركونيا سويسرية بمظهر طبيعي تماماً" : "100% natural looking Emax Veneers",
-                  isRtl ? "متابعة طبية مستمرة ورعاية فائقة" : "Attentive post-procedure clinical care",
-                ]}
-              />
-                </div>
-              </div>
-
-              {/* Video 2: Centered in Left Half (Royal Blue side in RTL) */}
-              <div
-                className={`w-full flex items-center justify-center p-4 sm:p-6 lg:p-0 ${
-                  isRtl
-                    ? "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
-                    : "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20"
-                }`}
-              >
-                <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[440px] mx-auto">
-              <PatientVideoCard
-                src="/videos/2.mp4"
-                title={
-                  locale === "ar"
-                    ? "تجربة ابتسامة هوليوود وتصميم الابتسامة الملكية"
-                    : locale === "fr"
-                    ? "Expérience Hollywood Smile & Facettes E.max Royales"
-                    : locale === "ru"
-                    ? "Голливудская улыбка и королевские виниры E.max"
-                    : "Royal Hollywood Smile & E.max Veneers Experience"
-                }
-                description={
-                  locale === "ar"
-                    ? "قصة نجاح مريضنا في الحصول على ابتسامة متناسقة وطبيعية من خلال عدسات الفينير الرقمية بمعملنا الحصري."
-                    : locale === "fr"
-                    ? "Témoignage patient célébrant un sourire éclatant et naturel grâce aux facettes numériques de notre laboratoire exclusif."
-                    : locale === "ru"
-                    ? "Реальная история пациента: гармоничная и естественная улыбка с цифровыми винирами из нашей собственной лаборатории."
-                    : "An authentic patient testimonial celebrating a symmetrical, radiant Hollywood smile crafted with digital precision in our in-house lab."
-                }
-                patientTag={
-                  locale === "ar"
-                    ? "مريضة حقيقية • ابتسامة هوليوود"
-                    : locale === "fr"
-                    ? "Patiente Réelle • Hollywood Smile"
-                    : locale === "ru"
-                    ? "Реальный пациент • Голливудская улыбка"
-                    : "Verified Patient • Hollywood Smile"
-                }
-                treatmentType="E.max Veneers"
-                highlights={[
-                  locale === "ar"
-                    ? "عدسات ايماكس مصممة خصيصاً لتناسب ملامح الوجه"
-                    : locale === "fr"
-                    ? "Facettes E.max sur mesure adaptées aux traits du visage"
-                    : locale === "ru"
-                    ? "Виниры E.max, созданные с учетом черт лица"
-                    : "Custom E.max veneers matched to facial aesthetics",
-                  locale === "ar"
-                    ? "جلسات علاج مريحة دون أي تحسس أو ألم"
-                    : locale === "fr"
-                    ? "Séances confortables sans aucune sensibilité ni douleur"
-                    : locale === "ru"
-                    ? "Комфортные приемы без чувствительности и боли"
-                    : "Zero sensitivity with painless appointments",
-                  locale === "ar"
-                    ? "نتائج فاقت التوقعات وثقة لا حدود لها"
-                    : locale === "fr"
-                    ? "Des résultats au-delà des attentes et une confiance retrouvée"
-                    : locale === "ru"
-                    ? "Результат превзошел ожидания и подарил уверенность"
-                    : "Exceeded expectations with unmatched confidence",
-                ]}
-              />
-                </div>
-              </div>
-            </div>
-
-            {/* Bottom Callout Bar */}
-            <div className="max-w-5xl mx-auto px-4 sm:px-6">
-              <div className="p-6 rounded-3xl bg-[#FCFAF5]/95 border-2 border-[#C8A232]/50 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
-                <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#DFBF57] to-[#9A5F13] text-white flex items-center justify-center shrink-0 shadow-md">
-                    <Crown className="w-6 h-6 text-white" />
-                  </div>
-                  <div>
-                    <h4 className="text-base sm:text-lg font-bold font-display text-[#0F266A]">
-                      {isRtl ? "هل ترغب في الحصول على استشارة خاصة بحالتك؟" : "Ready for your personalized clinical consultation?"}
-                    </h4>
-                    <p className="text-xs sm:text-sm text-[#2A3B56] font-body">
-                      {isRtl ? "استشاريونا جاهزون لتشخيص حالتك ووضع خطة علاجية مخصصة رقمياً." : "Our senior consultants are ready to design your 3D digital treatment plan."}
-                    </p>
-                  </div>
-                </div>
-
-                <Link
-                  href={`/${locale}/clinics#booking`}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all shrink-0"
-                >
-                  <CalendarCheck className="w-4 h-4 text-white" />
-                  <span>{isRtl ? "احجز كشفك الآن" : "Book Your Visit Now"}</span>
-                </Link>
-              </div>
             </div>
           </div>
-        )}
+
+        </div>
+      )}
+
+      {/* ======================================================== */}
+      {/* VIEW 2: REAL PATIENT VIDEO STORIES (1.mp4 & 2.mp4)       */}
+      {/* ======================================================== */}
+      {viewMode === "videos" && (
+        <div className="w-full relative z-10 space-y-10 animate-in fade-in duration-300">
+          <div className="w-full grid grid-cols-1 lg:grid-cols-2 items-center gap-8 lg:gap-0 min-h-0">
+            {/* Video 1: Centered in Right Half (Parchment side in RTL) */}
+            <div
+              className={`w-full flex items-center justify-center p-4 sm:p-6 lg:p-0 ${isRtl
+                  ? "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20"
+                  : "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
+                }`}
+            >
+              <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[440px] mx-auto">
+                <PatientVideoCard
+                  src="/videos/1.mp4"
+                  title={
+                    isRtl
+                      ? "تجربة إعادة بناء كامل الفك والزراعة الرقمية"
+                      : "Full Arch Dental Rehabilitation Experience"
+                  }
+                  description={
+                    isRtl
+                      ? "مريضنا يروي قصة استعادة ابتسامته ووظيفة المضغ براحة تامة بعد سنوات من تآكل الأسنان وصعوبة الأكل."
+                      : "Our patient shares her personal journey of restoring complete chewing function and confident smile after severe tooth wear."
+                  }
+                  patientTag={isRtl ? "مريض حقيقي • زراعة الفكين" : "Verified Patient • Full Arch"}
+                  treatmentType="All-on-6 Rehabilitation"
+                  highlights={[
+                    isRtl ? "استعادة القدرة على تناول الطعام بدون أي ألم" : "Restored full pain-free chewing ability",
+                    isRtl ? "تركيبة زركونيا سويسرية بمظهر طبيعي تماماً" : "100% natural looking Emax Veneers",
+                    isRtl ? "متابعة طبية مستمرة ورعاية فائقة" : "Attentive post-procedure clinical care",
+                  ]}
+                />
+              </div>
+            </div>
+
+            {/* Video 2: Centered in Left Half (Royal Blue side in RTL) */}
+            <div
+              className={`w-full flex items-center justify-center p-4 sm:p-6 lg:p-0 ${isRtl
+                  ? "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
+                  : "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20"
+                }`}
+            >
+              <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[440px] mx-auto">
+                <PatientVideoCard
+                  src="/videos/2.mp4"
+                  title={
+                    locale === "ar"
+                      ? "تجربة ابتسامة هوليوود وتصميم الابتسامة الملكية"
+                      : locale === "fr"
+                        ? "Expérience Hollywood Smile & Facettes E.max Royales"
+                        : locale === "ru"
+                          ? "Голливудская улыбка и королевские виниры E.max"
+                          : "Royal Hollywood Smile & E.max Veneers Experience"
+                  }
+                  description={
+                    locale === "ar"
+                      ? "قصة نجاح مريضنا في الحصول على ابتسامة متناسقة وطبيعية من خلال عدسات الفينير الرقمية بمعملنا الحصري."
+                      : locale === "fr"
+                        ? "Témoignage patient célébrant un sourire éclatant et naturel grâce aux facettes numériques de notre laboratoire exclusif."
+                        : locale === "ru"
+                          ? "Реальная история пациента: гармоничная и естественная улыбка с цифровыми винирами из нашей собственной лаборатории."
+                          : "An authentic patient testimonial celebrating a symmetrical, radiant Hollywood smile crafted with digital precision in our in-house lab."
+                  }
+                  patientTag={
+                    locale === "ar"
+                      ? "مريضة حقيقية • ابتسامة هوليوود"
+                      : locale === "fr"
+                        ? "Patiente Réelle • Hollywood Smile"
+                        : locale === "ru"
+                          ? "Реальный пациент • Голливудская улыбка"
+                          : "Verified Patient • Hollywood Smile"
+                  }
+                  treatmentType="E.max Veneers"
+                  highlights={[
+                    locale === "ar"
+                      ? "عدسات ايماكس مصممة خصيصاً لتناسب ملامح الوجه"
+                      : locale === "fr"
+                        ? "Facettes E.max sur mesure adaptées aux traits du visage"
+                        : locale === "ru"
+                          ? "Виниры E.max, созданные с учетом черт лица"
+                          : "Custom E.max veneers matched to facial aesthetics",
+                    locale === "ar"
+                      ? "جلسات علاج مريحة دون أي تحسس أو ألم"
+                      : locale === "fr"
+                        ? "Séances confortables sans aucune sensibilité ni douleur"
+                        : locale === "ru"
+                          ? "Комфортные приемы без чувствительности и боли"
+                          : "Zero sensitivity with painless appointments",
+                    locale === "ar"
+                      ? "نتائج فاقت التوقعات وثقة لا حدود لها"
+                      : locale === "fr"
+                        ? "Des résultats au-delà des attentes et une confiance retrouvée"
+                        : locale === "ru"
+                          ? "Результат превзошел ожидания и подарил уверенность"
+                          : "Exceeded expectations with unmatched confidence",
+                  ]}
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Bottom Callout Bar */}
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <div className="p-6 rounded-3xl bg-[#FCFAF5]/95 border-2 border-[#C8A232]/50 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div className="flex items-center gap-3">
+                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#DFBF57] to-[#9A5F13] text-white flex items-center justify-center shrink-0 shadow-md">
+                  <Crown className="w-6 h-6 text-white" />
+                </div>
+                <div>
+                  <h4 className="text-base sm:text-lg font-bold font-display text-[#0F266A]">
+                    {isRtl ? "هل ترغب في الحصول على استشارة خاصة بحالتك؟" : "Ready for your personalized clinical consultation?"}
+                  </h4>
+                  <p className="text-xs sm:text-sm text-[#2A3B56] font-body">
+                    {isRtl ? "استشاريونا جاهزون لتشخيص حالتك ووضع خطة علاجية مخصصة رقمياً." : "Our senior consultants are ready to design your 3D digital treatment plan."}
+                  </p>
+                </div>
+              </div>
+
+              <Link
+                href={`/${locale}/clinics#booking`}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all shrink-0"
+              >
+                <CalendarCheck className="w-4 h-4 text-white" />
+                <span>{isRtl ? "احجز كشفك الآن" : "Book Your Visit Now"}</span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 }

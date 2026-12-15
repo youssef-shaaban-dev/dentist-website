@@ -43,18 +43,18 @@ export function TreatmentsHeroSection() {
               <span>{isRtl ? "احجز استشارة" : "Book a Consultation"}</span>
               <ArrowIcon className="w-4 h-4 text-white" />
             </Link>
-            <a
-              href="#smile-gallery"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-[#DFBF57]/50 text-white font-bold text-xs sm:text-sm tracking-wider uppercase transition-all cursor-pointer shadow-xs backdrop-blur-sm"
-            >
-              <span>{isRtl ? "معرض الحالات الحقيقية" : "Smile Gallery"}</span>
-            </a>
-            <a
+              <a
               href="#video-testimonials"
               className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-[#DFBF57]/15 hover:bg-[#DFBF57]/25 border border-[#DFBF57]/50 text-[#DFBF57] hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase transition-all cursor-pointer shadow-xs"
             >
               <Video className="w-4 h-4 text-[#DFBF57]" />
               <span>{isRtl ? "تجارب بالفيديو" : "Video Stories"}</span>
+            </a>
+            <a
+              href="#smile-gallery"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-[#DFBF57]/50 text-white font-bold text-xs sm:text-sm tracking-wider uppercase transition-all cursor-pointer shadow-xs backdrop-blur-sm"
+            >
+              <span>{isRtl ? "معرض الحالات الحقيقية" : "Smile Gallery"}</span>
             </a>
           </div>
         </div>
