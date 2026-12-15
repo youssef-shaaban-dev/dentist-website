@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -10,14 +9,6 @@ import { VipExecutiveCard } from "./VipExecutiveCard";
 import {
   ArrowRight,
   ArrowLeft,
-  SmilePlus,
-  ShieldCheck,
-  Layers,
-  Smile,
-  Zap,
-  Scissors,
-  Baby,
-  Activity,
 } from "lucide-react";
 
 interface TreatmentItem {
@@ -40,7 +31,7 @@ export function TreatmentsSpecialtiesSection() {
       descKey: "cards.0.desc",
       image: "/images/treatments/smile-design.png",
     },
-     {
+    {
       id: "orthodontics",
       titleKey: "cards.2.title",
       descKey: "cards.2.desc",
@@ -53,7 +44,7 @@ export function TreatmentsSpecialtiesSection() {
       descKey: "cards.1.desc",
       image: "/images/treatments/dental-implants.png",
     },
-     {
+    {
       id: "pediatric",
       titleKey: "cards.6.title",
       descKey: "cards.6.desc",
@@ -137,22 +128,22 @@ export function TreatmentsSpecialtiesSection() {
                     </p>
                   </div>
 
-                  <div className="pt-3 border-t border-[#C8A232]/25 flex items-center justify-between">
+                  <div className="pt-3 border-t border-[#C8A232]/25 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
                     <Link
                       href={`/${locale}/clinics#booking`}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold font-body text-[#955904] hover:text-[#0F266A] transition-colors"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold font-body text-[#955904] hover:text-[#0F266A] transition-colors whitespace-nowrap shrink-0"
                     >
                       <span>{isRtl ? "طلب استشارة" : "Request Visit"}</span>
-                      <ArrowIcon className="w-3 h-3" />
+                      <ArrowIcon className="w-3.5 h-3.5 shrink-0" />
                     </Link>
 
                     {treatment.hasAlignersLink && (
                       <Link
                         href={`/${locale}/aligners`}
-                        className="inline-flex items-center gap-1 text-[11px] font-mono text-[#0F266A] hover:text-[#955904] transition-colors bg-[#FAF1DC] px-2 py-0.5 rounded-full border border-[#C8A232]/35"
+                        className="group/aligners inline-flex items-center gap-1 text-xs font-bold font-body text-[#955904] hover:text-[#0F266A] transition-colors whitespace-nowrap shrink-0"
                       >
                         <span>{t("discoverAligners")}</span>
-                        <ArrowIcon className="w-3.5 h-3.5" />
+                        <ArrowIcon className="w-3.5 h-3.5 shrink-0 transition-transform duration-200 group-hover/aligners:translate-x-1 rtl:group-hover/aligners:-translate-x-1" />
                       </Link>
                     )}
                   </div>
