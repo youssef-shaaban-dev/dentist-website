@@ -74,6 +74,7 @@ export function PatientVideoCard({
   const openExpanded = (e?: React.MouseEvent) => {
     if (e) e.stopPropagation();
     if (videoRef.current) {
+      setCurrentTime(videoRef.current.currentTime);
       videoRef.current.pause();
       setIsPlaying(false);
     }
@@ -111,21 +112,6 @@ export function PatientVideoCard({
     setIsMuted(!isMuted);
   };
 
-  const handleFullscreen = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    if (!containerRef.current) return;
-    if (document.fullscreenElement) {
-      document.exitFullscreen().catch(() => {});
-    } else {
-      containerRef.current.requestFullscreen().catch(() => {
-        // Fallback for iOS / Safari video element fullscreen
-        if (videoRef.current && "webkitEnterFullscreen" in videoRef.current) {
-          (videoRef.current as HTMLVideoElement & { webkitEnterFullscreen: () => void }).webkitEnterFullscreen();
-        }
-      });
-    }
-  };
-
   const handleTimeUpdate = () => {
     if (!videoRef.current) return;
     const curr = videoRef.current.currentTime;
@@ -149,6 +135,7 @@ export function PatientVideoCard({
     const pct = Math.max(0, Math.min(1, clickX / rect.width));
     const newTime = pct * (videoRef.current.duration || 0);
     videoRef.current.currentTime = newTime;
+    setCurrentTime(newTime);
     setProgress(pct * 100);
   };
 
@@ -180,7 +167,7 @@ export function PatientVideoCard({
     <div
       ref={containerRef}
       onMouseMove={handleMouseMove}
-      className={`group relative rounded-3xl overflow-hidden bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_16px_45px_rgba(1,32,82,0.65)] hover:border-[#DFBF57] transition-all duration-300 flex flex-col ${className}`}
+      className={`group relative rounded-3xl overflow-hidden bg-gradient-to-b from-[#0B2456] via-[#07193D] to-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_16px_45px_rgba(1,32,82,0.65)] hover:border-[#DFBF57] transition-all duration-300 flex flex-col min-w-0 ${className}`}
     >
       {/* Top Gold Crest Bar */}
       <div className="h-1 w-full bg-gradient-to-r from-[#9A5F13] via-[#DFBF57] to-[#9A5F13]" />
@@ -208,33 +195,25 @@ export function PatientVideoCard({
           }`}
         />
 
-        {/* Top Badges (Patient Tag, Treatment & Expand Button) */}
+        {/* Top Badges (Patient Tag & Expand Button) */}
         <div
-          className={`absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none transition-opacity duration-300 z-10 ${
+          className={`absolute top-2.5 sm:top-3 inset-x-2.5 sm:inset-x-3 flex items-center justify-between gap-2 pointer-events-none transition-opacity duration-300 z-10 min-w-0 ${
             isPlaying && !showControls ? "opacity-0" : "opacity-100"
           }`}
         >
-          <div className="flex items-center gap-2">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[#FAF1DD] text-[11px] sm:text-xs font-bold shadow-md backdrop-blur-md">
-              <CheckCircle2 className="w-3 h-3 text-[#DFBF57]" />
-              <span>{patientTag}</span>
-            </div>
-
-            {treatmentType && (
-              <div className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-black/60 border border-white/20 text-white/90 text-[10px] sm:text-[11px] font-mono backdrop-blur-md">
-                <span>{treatmentType}</span>
-              </div>
-            )}
+          <div className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[#FAF1DD] text-[10px] sm:text-xs font-bold shadow-md backdrop-blur-md min-w-0 max-w-[68%]">
+            <CheckCircle2 className="w-3 h-3 text-[#DFBF57] shrink-0" />
+            <span className="truncate">{patientTag}</span>
           </div>
 
           {/* Quick Expand Button on Mobile & Desktop */}
           <button
             type="button"
             onClick={openExpanded}
-            className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full bg-[#011438]/95 hover:bg-[#012052] active:scale-95 border border-[#DFBF57] text-[#DFBF57] text-[10px] sm:text-xs font-bold shadow-lg backdrop-blur-md pointer-events-auto cursor-pointer transition-all hover:scale-105"
+            className="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1 rounded-full bg-[#011438]/95 hover:bg-[#012052] active:scale-95 border border-[#DFBF57] text-[#DFBF57] text-[10px] sm:text-xs font-bold shadow-lg backdrop-blur-md pointer-events-auto cursor-pointer transition-all hover:scale-105 whitespace-nowrap shrink-0"
             title={isRtl ? "تكبير الفيديو" : "Expand Video"}
           >
-            <Maximize2 className="w-3.5 h-3.5 text-[#DFBF57]" />
+            <Maximize2 className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#DFBF57] shrink-0" />
             <span>{isRtl ? "تكبير" : "Expand"}</span>
           </button>
         </div>
@@ -242,7 +221,11 @@ export function PatientVideoCard({
         {/* Central Play/Pause Button (Shows when paused or on hover) */}
         <div
           className={`absolute inset-0 flex items-center justify-center pointer-events-none z-10 transition-all duration-300 ${
-            !isPlaying ? "opacity-100 scale-100" : showControls ? "opacity-80 scale-95" : "opacity-0 scale-90"
+            !isPlaying
+              ? "opacity-100 scale-100"
+              : showControls
+              ? "opacity-80 scale-95"
+              : "opacity-0 scale-90"
           }`}
         >
           <div className="w-16 h-16 sm:w-18 sm:h-18 rounded-full bg-gradient-to-br from-[#DFBF57] via-[#C8A232] to-[#9A5F13] text-[#012052] flex items-center justify-center shadow-[0_0_30px_rgba(200,162,50,0.6)] border-2 border-white/80 transform group-hover:scale-110 transition-transform">
@@ -284,7 +267,11 @@ export function PatientVideoCard({
                 aria-label={isPlaying ? "Pause video" : "Play video"}
                 className="p-1 text-[#DFBF57] hover:text-white transition-colors cursor-pointer"
               >
-                {isPlaying ? <Pause className="w-4 h-4 fill-current" /> : <Play className="w-4 h-4 fill-current" />}
+                {isPlaying ? (
+                  <Pause className="w-4 h-4 fill-current" />
+                ) : (
+                  <Play className="w-4 h-4 fill-current" />
+                )}
               </button>
 
               <button
@@ -293,7 +280,11 @@ export function PatientVideoCard({
                 aria-label={isMuted ? "Unmute video" : "Mute video"}
                 className="p-1 text-white/85 hover:text-[#DFBF57] transition-colors cursor-pointer"
               >
-                {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                {isMuted ? (
+                  <VolumeX className="w-4 h-4" />
+                ) : (
+                  <Volume2 className="w-4 h-4" />
+                )}
               </button>
 
               <span className="text-[11px] font-mono text-white/75 select-none">
@@ -331,7 +322,10 @@ export function PatientVideoCard({
         {highlights.length > 0 && (
           <div className="pt-3 border-t border-[#DFBF57]/20 space-y-1.5">
             {highlights.map((item, idx) => (
-              <div key={idx} className="flex items-center gap-2 text-[11px] sm:text-xs text-[#FAF1DD]/90">
+              <div
+                key={idx}
+                className="flex items-center gap-2 text-[11px] sm:text-xs text-[#FAF1DD]/90"
+              >
                 <CheckCircle2 className="w-3.5 h-3.5 text-[#DFBF57] shrink-0" />
                 <span>{item}</span>
               </div>
@@ -398,7 +392,7 @@ export function PatientVideoCard({
                 autoPlay
                 controls
                 playsInline
-                src={`${src}#t=${videoRef.current ? Math.floor(videoRef.current.currentTime) : 0}`}
+                src={`${src}#t=${Math.floor(currentTime)}`}
                 className="w-full h-full object-contain"
               />
             </div>
@@ -412,7 +406,9 @@ export function PatientVideoCard({
                 )}
               </div>
               <span className="text-white/50 text-[11px]">
-                {isRtl ? "اضغط على تصغير أو خارج الفيديو للرجوع" : "Tap minimize or outside to return"}
+                {isRtl
+                  ? "اضغط على تصغير أو خارج الفيديو للرجوع"
+                  : "Tap minimize or outside to return"}
               </span>
             </div>
           </div>

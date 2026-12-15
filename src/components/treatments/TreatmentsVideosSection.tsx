@@ -12,11 +12,11 @@ export function TreatmentsVideosSection() {
   return (
     <section
       id="video-testimonials"
-      className="relative w-full py-20 sm:py-28 px-4 sm:px-6 lg:px-8 overflow-hidden z-20 shadow-2xl"
+      className="relative w-full py-20 sm:py-28 px-4 sm:px-6 lg:px-8 overflow-x-clip z-20 shadow-2xl"
     >
       <SplitSectionBackground inverted={!isRtl} waveVariant="B" />
 
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="max-w-7xl mx-auto relative z-10 min-w-0">
         <div className="text-center max-w-3xl mx-auto mb-12 p-6 rounded-3xl bg-[#FCFAF5]/90 border border-[#C8A232]/35 shadow-md">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#C8A232]/50 bg-white/90 shadow-xs mb-3">
             <Video className="w-3.5 h-3.5 text-[#955904]" />
@@ -42,8 +42,8 @@ export function TreatmentsVideosSection() {
           className="w-full grid grid-cols-1 lg:grid-cols-2 items-start gap-8 lg:gap-10 min-h-0"
         >
           {/* Video 1: Centered in First Half */}
-          <div className="w-full flex items-center justify-center px-2 sm:px-6 lg:px-10 xl:px-14">
-            <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[420px] mx-auto">
+          <div className="w-full flex items-center justify-center px-2 sm:px-6 lg:px-10 xl:px-14 min-w-0">
+            <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[420px] mx-auto min-w-0">
               <PatientVideoCard
                 src="/videos/1.mp4"
                 title={
@@ -57,7 +57,6 @@ export function TreatmentsVideosSection() {
                     : "Our patient shares her personal journey of restoring complete chewing function and confident smile after severe tooth wear."
                 }
                 patientTag={isRtl ? "مريض حقيقي • زراعة الفكين" : "Verified Patient • Full Arch"}
-                treatmentType="All-on-6 Rehabilitation"
                 highlights={[
                   isRtl ? "استعادة القدرة على تناول الطعام بدون أي ألم" : "Restored full pain-free chewing ability",
                   isRtl ? "تركيبة زركونيا سويسرية بمظهر طبيعي تماماً" : "100% natural looking Swiss Emax Veneers",
@@ -68,8 +67,8 @@ export function TreatmentsVideosSection() {
           </div>
 
           {/* Video 2: Centered in Second Half */}
-          <div className="w-full flex items-center justify-center px-2 sm:px-6 lg:px-10 xl:px-14">
-            <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[420px] mx-auto">
+          <div className="w-full flex items-center justify-center px-2 sm:px-6 lg:px-10 xl:px-14 min-w-0">
+            <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[420px] mx-auto min-w-0">
               <PatientVideoCard
                 src="/videos/2.mp4"
                 title={
@@ -99,7 +98,6 @@ export function TreatmentsVideosSection() {
                     ? "Реальный пациент • Голливудская улыбка"
                     : "Verified Patient • Hollywood Smile"
                 }
-                treatmentType="E.max Veneers"
                 highlights={[
                   locale === "ar"
                     ? "عدسات ايماكس مصممة خصيصاً لتناسب ملامح الوجه"
