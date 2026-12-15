@@ -206,7 +206,7 @@ export function Footer() {
         </div>
 
         {/* Crafted & Agency Credits with Hover/Focus Popover */}
-        <div className="mt-5 pt-4 border-t border-[#C8A232]/15 flex flex-col items-center text-center gap-2 text-xs text-[#FDFBF7]/80 font-body">
+        {/* <div className="mt-5 pt-4 border-t border-[#C8A232]/15 flex flex-col items-center text-center gap-2 text-xs text-[#FDFBF7]/80 font-body">
           <p className="flex flex-wrap items-center justify-center gap-1.5">
             <span>{t("craftedWithLove")}</span>
             <span aria-hidden="true">❤️</span>
@@ -268,7 +268,7 @@ export function Footer() {
               </div>
             )}
           </div>
-        </div>
+        </div> */}
       </div>
     </footer>
   );
