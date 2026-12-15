@@ -43,7 +43,7 @@ export function TreatmentsHeroSection() {
               <span>{isRtl ? "احجز استشارة" : "Book a Consultation"}</span>
               <ArrowIcon className="w-4 h-4 text-white" />
             </Link>
-              <a
+            <a
               href="#video-testimonials"
               className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-[#DFBF57]/15 hover:bg-[#DFBF57]/25 border border-[#DFBF57]/50 text-[#DFBF57] hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase transition-all cursor-pointer shadow-xs"
             >
@@ -61,13 +61,14 @@ export function TreatmentsHeroSection() {
       }
       royalBlueContent={
         <div className="w-full max-w-lg rounded-3xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_16px_45px_rgba(1,32,82,0.65)] mx-auto">
-          <div className="relative w-full aspect-[6/5] bg-[#0A1128]">
+          <div className="relative w-full">
             <Image
               src="/images/treatments/treatments-hero.png"
               alt="Specialized Dental Care"
-              fill
+              width={1200}
+              height={900}
               sizes="(max-width: 1024px) 100vw, 40vw"
-              className="object-contain"
+              className="w-full h-auto block"
               priority
               loading="eager"
             />

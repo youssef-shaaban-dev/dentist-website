@@ -1,4 +1,3 @@
-import { HieroglyphicWall } from "@/components/ui/HieroglyphicWall";
 import { HeroSection } from "@/components/hero/HeroSection";
 import { DivisionsSection } from "@/components/home/DivisionsSection";
 import { SmileTransformations } from "@/components/home/SmileTransformations";

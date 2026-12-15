@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { gsap } from "gsap";
@@ -32,7 +32,7 @@ export function SmileTransformations() {
   const titleRef = useRef<HTMLHeadingElement>(null);
 
   // View mode: 'slider' (interactive before & after) or 'videos' (patient video testimonials)
-  const [viewMode, setViewMode] = useState<"slider" | "videos">("slider");
+  const [viewMode, setViewMode] = useState<"slider" | "videos">("videos");
   const [activeTab, setActiveTab] = useState<number>(0);
   const [sliderPosition, setSliderPosition] = useState<number>(50);
 
