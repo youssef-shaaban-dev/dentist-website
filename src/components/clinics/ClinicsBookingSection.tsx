@@ -64,18 +64,15 @@ function BookingForm({
     }
 
     if (treatmentParam) {
-      const match = t.raw("treatmentOptions")?.find(
-        (opt: string) =>
-          !opt.toLowerCase().includes("vip") &&
-          opt.toLowerCase().includes(treatmentParam.toLowerCase())
+      const options = t.raw("treatmentOptions") as string[] | undefined;
+      const match = options?.find((opt: string) =>
+        opt.toLowerCase().includes(treatmentParam.toLowerCase())
       );
       if (match) setSelectedTreatment(match);
     }
   }, [searchParams, setSelectedBranch, setSelectedTreatment, t]);
 
-  const treatmentOptions = (t.raw("treatmentOptions") as string[] | undefined)?.filter(
-    (opt) => !opt.toLowerCase().includes("vip")
-  );
+  const treatmentOptions = t.raw("treatmentOptions") as string[] | undefined;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
