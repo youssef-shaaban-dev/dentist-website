@@ -441,8 +441,8 @@ export function SmileTransformations() {
                   src="/videos/1.mp4"
                   title={
                     isRtl
-                      ? "تجربة إعادة بناء كامل الفك والزراعة الرقمية"
-                      : "Full Arch Dental Rehabilitation Experience"
+                      ? "قشور إيماكس (Emax) السويسرية"
+                      : "Swiss Emax Veneers"
                   }
                   description={
                     isRtl
