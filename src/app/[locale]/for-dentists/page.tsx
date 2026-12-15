@@ -1,7 +1,3 @@
-"use client";
-
-import React from "react";
-import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import {
   DentistsHeroSection,
   DentistsFaqSection,
@@ -9,10 +5,9 @@ import {
 } from "@/components/for-dentists";
 
 export default function ForDentistsPage() {
-  const { isRtl } = useLanguage();
 
   return (
-    <main className="relative w-full overflow-x-hidden pt-20 sm:pt-24" dir={isRtl ? "rtl" : "ltr"}>
+    <>
       {/* SECTION 1: HERO */}
       <DentistsHeroSection />
 
@@ -21,6 +16,6 @@ export default function ForDentistsPage() {
 
       {/* SECTION 3: B2B ENQUIRY FORM */}
       <DentistsEnquirySection />
-    </main>
+    </>
   );
 }

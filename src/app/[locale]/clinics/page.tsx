@@ -1,7 +1,4 @@
-"use client";
-
-import React, { useState } from "react";
-import { useLanguage } from "@/i18n/IntlProviderWrapper";
+import { useState } from "react";
 import {
   ClinicsHeroSection,
   ClinicsBranchesSection,
@@ -50,12 +47,11 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
 ];
 
 export default function ClinicsPage() {
-  const { isRtl } = useLanguage();
   const [selectedBranch, setSelectedBranch] = useState("sheikh-zayed");
   const [selectedTreatment, setSelectedTreatment] = useState("Clear Aligners");
 
   return (
-    <main className="relative w-full overflow-x-hidden pt-20 sm:pt-24" dir={isRtl ? "rtl" : "ltr"}>
+    <>
       {/* SECTION 1: HERO */}
       <ClinicsHeroSection />
 
@@ -78,6 +74,6 @@ export default function ClinicsPage() {
         selectedTreatment={selectedTreatment}
         setSelectedTreatment={setSelectedTreatment}
       />
-    </main>
+    </>
   );
 }

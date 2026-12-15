@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import {
@@ -42,7 +41,7 @@ export default function OurHeritagePage() {
   };
 
   return (
-    <main className="relative w-full overflow-x-hidden pt-20 sm:pt-24" dir={isRtl ? "rtl" : "ltr"}>
+    <>
       {/* 1. HERO WITH CLINIC EMBLEM & QUICK JUMP */}
       <HeritageHeroSection />
 
@@ -72,6 +71,6 @@ export default function OurHeritagePage() {
 
       {/* 4. CLOSING HERITAGE CTA & VIP HOTLINE */}
       <HeritageCtaSection />
-    </main>
+    </>
   );
 }

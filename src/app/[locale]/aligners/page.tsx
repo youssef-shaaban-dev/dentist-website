@@ -1,7 +1,3 @@
-"use client";
-
-import React from "react";
-import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import {
   AlignersHeroSection,
   AlignersAdvantagesSection,
@@ -11,10 +7,9 @@ import {
 } from "@/components/aligners";
 
 export default function AlignersPage() {
-  const { isRtl } = useLanguage();
 
   return (
-    <main className="relative w-full overflow-x-hidden pt-20 sm:pt-24" dir={isRtl ? "rtl" : "ltr"}>
+    <>
       {/* 1. Hero / Intro */}
       <AlignersHeroSection />
 
@@ -29,6 +24,6 @@ export default function AlignersPage() {
 
       {/* 5. Closing Consultation Actions */}
       <AlignersClosingSection />
-    </main>
+    </>
   );
 }

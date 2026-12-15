@@ -8,18 +8,13 @@ import { LaboratoryHomeSection } from "@/components/home/LaboratoryHomeSection";
 
 export default function Home() {
   return (
-    <main className="relative w-full overflow-x-hidden">
-      {/* Heritage Entrance Enclosure: Hero & Divisions framed by Architectural Hieroglyphic Stone Pillar */}
-      <div className="relative w-full">
-        {/* Ancient Egyptian Architectural Stone Column — strictly extends from Hero top to Divisions bottom */}
-        {/* <HieroglyphicWall /> */}
+    <>
 
-        {/* 1. Section 01: Hero Section */}
-        <HeroSection />
+      {/* 1. Section 01: Hero Section */}
+      <HeroSection />
 
-        {/* 2. Section 02: Our Divisions (#divisions) */}
-        <DivisionsSection />
-      </div>
+      {/* 2. Section 02: Our Divisions (#divisions) */}
+      <DivisionsSection />
 
       {/* 3. Section 03: Smile Transformations (See the Difference) */}
       <SmileTransformations />
@@ -35,6 +30,6 @@ export default function Home() {
 
       {/* 7. Section 07: Magnificent Smile Dental Lab */}
       <LaboratoryHomeSection />
-    </main>
+    </>
   );
 }

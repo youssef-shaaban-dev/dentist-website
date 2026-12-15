@@ -1,7 +1,3 @@
-"use client";
-
-import React from "react";
-import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import {
   LabHeroSection,
   LabServicesSection,
@@ -10,10 +6,9 @@ import {
 } from "@/components/laboratory";
 
 export default function LaboratoryPage() {
-  const { isRtl } = useLanguage();
 
   return (
-    <main className="relative w-full overflow-x-hidden pt-20 sm:pt-24" dir={isRtl ? "rtl" : "ltr"}>
+    <>
       {/* SECTION 1: HERO */}
       <LabHeroSection />
 
@@ -25,6 +20,6 @@ export default function LaboratoryPage() {
 
       {/* SECTION 4: CLOSING ACTION */}
       <LabClosingSection />
-    </main>
+    </>
   );
 }
