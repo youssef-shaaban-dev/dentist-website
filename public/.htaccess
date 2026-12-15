@@ -2,6 +2,6 @@
   RewriteEngine On
   RewriteBase /
 
-  # Redirect root to default language /ar/
-  RewriteRule ^$ /ar/ [R=302,L]
+  # Redirect root to default language /en/
+  RewriteRule ^$ /en/ [R=302,L]
 </IfModule>
