@@ -202,8 +202,8 @@ export function SmileTransformations() {
               type="button"
               onClick={() => setViewMode("slider")}
               className={`flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold font-display transition-all duration-300 cursor-pointer ${viewMode === "slider"
-                  ? "bg-gradient-to-r from-[#012052] to-[#0A2E6E] text-white shadow-md ring-1 ring-[#C8A232]"
-                  : "text-[#0F266A] hover:text-[#9A5F13] hover:bg-[#FAF1DC]/50"
+                ? "bg-gradient-to-r from-[#012052] to-[#0A2E6E] text-white shadow-md ring-1 ring-[#C8A232]"
+                : "text-[#0F266A] hover:text-[#9A5F13] hover:bg-[#FAF1DC]/50"
                 }`}
             >
               <Sliders className="w-4 h-4 text-[#DFBF57]" />
@@ -214,8 +214,8 @@ export function SmileTransformations() {
               type="button"
               onClick={() => setViewMode("videos")}
               className={`flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold font-display transition-all duration-300 cursor-pointer relative ${viewMode === "videos"
-                  ? "bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white shadow-md"
-                  : "text-[#0F266A] hover:text-[#9A5F13] hover:bg-[#FAF1DC]/50"
+                ? "bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white shadow-md"
+                : "text-[#0F266A] hover:text-[#9A5F13] hover:bg-[#FAF1DC]/50"
                 }`}
             >
               <Video className="w-4 h-4 text-white" />
@@ -254,8 +254,8 @@ export function SmileTransformations() {
                         setSliderPosition(50);
                       }}
                       className={`px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold font-display transition-all duration-300 border cursor-pointer shadow-xs active:scale-95 ${isSelected
-                          ? "bg-[#012052] text-white border-[#C8A232] shadow-md ring-2 ring-[#C8A232]/30 scale-102"
-                          : "bg-white/90 text-[#4A5E7B] border-[#C8A232]/35 hover:border-[#C8A232] hover:bg-[#FAF1DC]/50 hover:text-[#012052]"
+                        ? "bg-[#012052] text-white border-[#C8A232] shadow-md ring-2 ring-[#C8A232]/30 scale-102"
+                        : "bg-white/90 text-[#4A5E7B] border-[#C8A232]/35 hover:border-[#C8A232] hover:bg-[#FAF1DC]/50 hover:text-[#012052]"
                         }`}
                     >
                       {item.tag}
@@ -432,8 +432,8 @@ export function SmileTransformations() {
             {/* Video 1: Centered in Right Half (Parchment side in RTL) */}
             <div
               className={`w-full flex items-center justify-center p-4 sm:p-6 lg:p-0 ${isRtl
-                  ? "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20"
-                  : "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
+                ? "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20"
+                : "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
                 }`}
             >
               <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[440px] mx-auto">
@@ -449,7 +449,7 @@ export function SmileTransformations() {
                       ? "مريضنا يروي قصة استعادة ابتسامته ووظيفة المضغ براحة تامة بعد سنوات من تآكل الأسنان وصعوبة الأكل."
                       : "Our patient shares her personal journey of restoring complete chewing function and confident smile after severe tooth wear."
                   }
-                  patientTag={isRtl ? "مريض حقيقي • زراعة الفكين" : "Verified Patient • Full Arch"}
+                  patientTag={isRtl ? "مريض حقيقي • قشور إيماكس (Emax) السويسرية" : "Verified Patient • Swiss Emax Veneers"}
                   treatmentType="All-on-6 Rehabilitation"
                   highlights={[
                     isRtl ? "استعادة القدرة على تناول الطعام بدون أي ألم" : "Restored full pain-free chewing ability",
@@ -463,8 +463,8 @@ export function SmileTransformations() {
             {/* Video 2: Centered in Left Half (Royal Blue side in RTL) */}
             <div
               className={`w-full flex items-center justify-center p-4 sm:p-6 lg:p-0 ${isRtl
-                  ? "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
-                  : "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20"
+                ? "lg:ps-16 xl:ps-24 lg:pe-12 xl:pe-20"
+                : "lg:pe-16 xl:pe-24 lg:ps-12 xl:ps-20"
                 }`}
             >
               <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[440px] mx-auto">

@@ -53,10 +53,10 @@ export function TreatmentsVideosSection() {
                 }
                 description={
                   isRtl
-                    ? "مريضنا يتحدث عن تجربته السريرية واستعادة الابتسامة ووظيفة الفك بالكامل بعد سنوات من المعاناة مع الأسنان."
+                    ? "تجربة مريضتنا مع قشور البورسلين السويسرية عالية الجودة."
                     : "Our patient shares her personal journey of restoring complete chewing function and confident smile after severe tooth wear."
                 }
-                patientTag={isRtl ? "مريض حقيقي • زراعة الفكين" : "Verified Patient • Full Arch"}
+                patientTag={isRtl ? "مريض حقيقي • قشور إيماكس (Emax) السويسرية" : "Verified Patient • Swiss Emax Veneers"}
                 highlights={[
                   isRtl ? "استعادة القدرة على تناول الطعام بدون أي ألم" : "Restored full pain-free chewing ability",
                   isRtl ? "تركيبة زركونيا سويسرية بمظهر طبيعي تماماً" : "100% natural looking Swiss Emax Veneers",
