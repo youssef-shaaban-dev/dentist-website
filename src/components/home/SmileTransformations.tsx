@@ -91,7 +91,7 @@ export function SmileTransformations() {
       tag: isRtl ? " تيجان زركونيا " : "Crowns",
       title: isRtl
         ? "تبييض الأسنان بالليزر"
-        : "Full Arch  Rehabilitation with  Zirconia",
+        : "Full Arch Rehabilitation with Zirconia Crowns",
       beforeImage: "/images/cases/case-1-before.jpg",
       afterImage: "/images/cases/case-1-after.jpg",
       beforeLabel: isRtl ? "قبل العلاج • تسوس حاد وفقدان أسنان" : "Before: Severe Decay & Missing Teeth",
