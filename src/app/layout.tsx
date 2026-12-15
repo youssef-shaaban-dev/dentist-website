@@ -53,10 +53,14 @@ export const viewport: Viewport = {
   colorScheme: "light",
 };
 
+const siteTitle = "Magnificent Smile | Modern Clinical Luxury & Implantology";
+const siteDescription =
+  "We are the descendants of Hesy-Ra. Magnificent Smile combines timeless Pharaonic heritage with cutting-edge dental implantology, clear aligners, and high-precision CAD/CAM laboratories.";
+
 export const metadata: Metadata = {
-  title: "Magnificent Smile | Modern Clinical Luxury & Implantology",
-  description:
-    "We are the descendants of Hesy-Ra. Magnificent Smile combines timeless Pharaonic heritage with cutting-edge dental implantology, clear aligners, and high-precision CAD/CAM laboratories.",
+  metadataBase: new URL("https://www.magnificentsmilegroup.com"),
+  title: siteTitle,
+  description: siteDescription,
   keywords: [
     "Magnificent Smile",
     "Dentist",
@@ -72,6 +76,27 @@ export const metadata: Metadata = {
     "تقويم شفاف",
   ],
   authors: [{ name: "Magnificent Smile Dental Clinic" }],
+  openGraph: {
+    title: siteTitle,
+    description: siteDescription,
+    url: "https://www.magnificentsmilegroup.com",
+    siteName: "Magnificent Smile Group",
+    images: [
+      {
+        url: "/logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Magnificent Smile Group",
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/logo.png"],
+  },
   icons: {
     icon: "/logo.png",
     apple: "/logo.png",
