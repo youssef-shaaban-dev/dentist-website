@@ -3,9 +3,9 @@ import { notFound } from "next/navigation";
 import { routing, Locale } from "@/i18n/routing";
 import { IntlProviderWrapper } from "@/i18n/IntlProviderWrapper";
 import { SmoothScrollProvider } from "@/components/layout/SmoothScrollProvider";
-import { Navbar } from "@/components/layout/Navbar";
-import { Footer } from "@/components/layout/Footer";
 import { setRequestLocale } from "next-intl/server";
+import { Navbar } from "@/components/layout/navbar";
+import { Footer } from "@/components/layout/footer";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
