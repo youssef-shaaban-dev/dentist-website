@@ -1,6 +1,6 @@
 "use client";
 
-import  { useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -98,7 +98,6 @@ export function TreatmentsGallerySection() {
       afterImg: "/images/cases/case-3-after.jpg",
       clinicalTag: isRtl ? "تجميل أسنان" : "Aesthetic Smile",
     },
-
     {
       id: "case-gingival",
       category: "aesthetic",
@@ -107,8 +106,6 @@ export function TreatmentsGallerySection() {
       afterImg: "/images/cases/case-7-after.jpg",
       clinicalTag: isRtl ? "تجميل لثوي" : "Gingival Design",
     },
-
-    // قسم All-on-6 (implants) مفرغ حالياً لإضافة الحالات فيه مستقبلاً
   ];
 
   const filterOptions: { id: FilterCategory; label: string }[] = [
@@ -160,10 +157,11 @@ export function TreatmentsGallerySection() {
                 key={f.id}
                 type="button"
                 onClick={() => setActiveFilter(f.id)}
-                className={`px-3.5 sm:px-4 py-2 rounded-full text-xs font-bold font-display transition-all duration-300 border cursor-pointer ${activeFilter === f.id
+                className={`px-3.5 sm:px-4 py-2 rounded-full text-xs font-bold font-display transition-all duration-300 border cursor-pointer ${
+                  activeFilter === f.id
                     ? "bg-[#012052] text-white border-[#C8A232] shadow-md ring-1 ring-[#C8A232]"
                     : "bg-white/90 text-[#4A5E7B] border-[#C8A232]/35 hover:bg-[#FAF1DC]/50 hover:text-[#012052]"
-                  }`}
+                }`}
               >
                 {f.label}
               </button>
@@ -188,14 +186,14 @@ export function TreatmentsGallerySection() {
                           index: 0,
                         })
                       }
-                      className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-black/60 border border-[#DFBF57]/50 cursor-zoom-in"
+                      className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-[#DFBF57]/50 cursor-zoom-in"
                     >
                       <Image
                         src={item.image!}
                         alt={item.label}
                         fill
                         sizes="(max-width: 1024px) 100vw, 896px"
-                        className="object-contain"
+                        className="object-cover"
                       />
                       <div className="absolute top-3 start-3 px-3 py-1 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[10px] sm:text-xs font-mono font-bold text-[#DFBF57] shadow-md">
                         {item.clinicalTag}
@@ -234,16 +232,16 @@ export function TreatmentsGallerySection() {
                           index: 0,
                         })
                       }
-                      className="relative aspect-[16/10] rounded-2xl overflow-hidden bg-black/50 border border-amber-500/40 cursor-zoom-in"
+                      className="relative aspect-16/10 rounded-2xl overflow-hidden border border-amber-500/40 cursor-zoom-in"
                     >
                       <Image
                         src={item.beforeImg!}
                         alt={`${item.label} - Before`}
                         fill
                         sizes="(max-width: 640px) 100vw, 440px"
-                        className="object-contain"
+                        className="object-cover"
                       />
-                      <span className="absolute bottom-2.5 start-2.5 px-2.5 py-1 rounded-full bg-black/85 text-[10px] sm:text-xs font-mono text-amber-200 border border-amber-500/50 shadow-xs">
+                      <span className="absolute bottom-2.5 inset-s-2.5 px-2.5 py-1 rounded-full bg-black/85 text-[10px] sm:text-xs font-mono text-amber-200 border border-amber-500/50 shadow-xs">
                         {isRtl ? "قبل العلاج" : "Before"}
                       </span>
                     </div>
@@ -259,16 +257,16 @@ export function TreatmentsGallerySection() {
                           index: 1,
                         })
                       }
-                      className="relative aspect-[16/10] rounded-2xl overflow-hidden bg-black/50 border border-[#DFBF57]/60 cursor-zoom-in"
+                      className="relative aspect-16/10 rounded-2xl overflow-hidden border border-gold-bright/60 cursor-zoom-in"
                     >
                       <Image
                         src={item.afterImg!}
                         alt={`${item.label} - After`}
                         fill
                         sizes="(max-width: 640px) 100vw, 440px"
-                        className="object-contain"
+                        className="object-cover"
                       />
-                      <span className="absolute bottom-2.5 start-2.5 px-2.5 py-1 rounded-full bg-[#012052]/90 text-[10px] sm:text-xs font-mono text-[#DFBF57] border border-[#DFBF57]/70 shadow-xs">
+                      <span className="absolute bottom-2.5 inset-s-2.5 px-2.5 py-1 rounded-full bg-[#012052]/90 text-[10px] sm:text-xs font-mono text-gold-bright border border-gold-bright/70 shadow-xs">
                         {isRtl ? "بعد العلاج" : "After"}
                       </span>
                     </div>
@@ -279,7 +277,7 @@ export function TreatmentsGallerySection() {
                     <h3 className="text-sm sm:text-base font-bold font-display text-white">
                       {item.label}
                     </h3>
-                    <span className="text-[11px] font-mono text-[#DFBF57] bg-white/10 px-2.5 py-1 rounded-md border border-white/15">
+                    <span className="text-[11px] font-mono text-gold-bright bg-white/10 px-2.5 py-1 rounded-md border border-white/15">
                       {item.clinicalTag}
                     </span>
                   </div>
