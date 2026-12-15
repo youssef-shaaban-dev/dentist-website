@@ -97,7 +97,7 @@ export function SmileTransformations() {
       beforeLabel: isRtl ? "قبل العلاج • تسوس حاد وفقدان أسنان" : "Before: Severe Decay & Missing Teeth",
       afterLabel: isRtl ? "بعد العلاج • فك متكامل وأسنان نظيفة" : "After: Fully Restored Arch",
       specs: [
-        isRtl ? "زركونيا Prettau السويسرية فائقة الصلابة" : "Genuine Swiss Crowns Zirconia",
+        isRtl ? "زركونيا Prettau السويسرية فائقة الصلابة" : "Genuine Swiss Zirconia Crowns",
         isRtl ? "ضمان مدى الحياة ومتابعة دورية" : "Lifetime Guarantee & Follow-up",
       ],
     },
