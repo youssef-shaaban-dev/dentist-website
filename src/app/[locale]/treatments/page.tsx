@@ -21,11 +21,11 @@ export default function TreatmentsPage() {
       {/* SECTION 2: 8 SPECIALIZED TREATMENTS + VIP EXPERIENCE CARD */}
       <TreatmentsSpecialtiesSection />
 
-      {/* SECTION 3: CLINICAL SMILE GALLERY */}
-      <TreatmentsGallerySection />
-
-      {/* SECTION 4: REAL PATIENT VIDEO STORIES */}
+      {/* SECTION 3: REAL PATIENT VIDEO STORIES */}
       <TreatmentsVideosSection />
+
+      {/* SECTION 4: CLINICAL SMILE GALLERY */}
+      <TreatmentsGallerySection />
 
       {/* SECTION 5: CONSULTATION ACTION */}
       <TreatmentsClosingSection />
