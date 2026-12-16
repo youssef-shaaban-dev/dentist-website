@@ -1446,6 +1446,27 @@
         ],
         "outro": ""
       }
+    ],
+    "consentText": "Ich habe die Datenschutzerklärung gelesen und willige in die Verarbeitung meiner personenbezogenen Daten zur Bearbeitung meiner Terminanfrage und Kontaktaufnahme ein.",
+    "readPolicyLink": "Datenschutzerklärung lesen",
+    "backToTop": "Nach oben",
+    "pillars": [
+      {
+        "title": "Ärztliche Schweigepflicht",
+        "desc": "Strenge Zugriffskontrolle für Patientenakten & 3D-Scans."
+      },
+      {
+        "title": "Ausdrückliche Medieneinwilligung",
+        "desc": "Keine Veröffentlichung von Fotos oder Videos ohne Zustimmung."
+      },
+      {
+        "title": "Kein Datenverkauf",
+        "desc": "Ihre personenbezogenen Daten werden niemals verkauft."
+      },
+      {
+        "title": "Ägyptisches Datenschutzrecht",
+        "desc": "Verarbeitung gemäß dem ägyptischen Datenschutzgesetz."
+      }
     ]
   }
 }

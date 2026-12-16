@@ -1446,6 +1446,27 @@
         ],
         "outro": ""
       }
+    ],
+    "consentText": "Zapoznałem(-am) się z Polityką prywatności i wyrażam zgodę na przetwarzanie moich danych osobowych w celu obsługi zgłoszenia wizyty oraz kontaktu ze mną.",
+    "readPolicyLink": "Przeczytaj Politykę prywatności",
+    "backToTop": "Powrót na górę",
+    "pillars": [
+      {
+        "title": "Tajemnica medyczna",
+        "desc": "Ścisła kontrola dostępu do dokumentacji i skanów 3D."
+      },
+      {
+        "title": "Wyraźna zgoda na media",
+        "desc": "Zdjęcia i filmy nie są publikowane bez wyraźnej zgody."
+      },
+      {
+        "title": "Zakaz sprzedaży danych",
+        "desc": "Twoje dane osobowe nigdy nie są sprzedawane osobom trzecim."
+      },
+      {
+        "title": "Zgodność z prawem Egiptu",
+        "desc": "Przetwarzanie zgodnie z egipską ustawą o ochronie danych."
+      }
     ]
   }
 }

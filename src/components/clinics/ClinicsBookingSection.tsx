@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, Suspense } from "react";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
@@ -29,12 +30,15 @@ function BookingForm({
   setSelectedTreatment: (val: string) => void;
 }) {
   const t = useTranslations("clinicsPage");
+  const tPrivacy = useTranslations("privacyPolicy");
+  const { locale } = useLanguage();
   const searchParams = useSearchParams();
 
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
   const [dateTime, setDateTime] = useState("");
   const [message, setMessage] = useState("");
+  const [acceptedPrivacy, setAcceptedPrivacy] = useState(false);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
 
   useEffect(() => {
@@ -60,7 +64,7 @@ function BookingForm({
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!fullName.trim() || !phone.trim() || !selectedBranch || !selectedTreatment) {
+    if (!fullName.trim() || !phone.trim() || !selectedBranch || !selectedTreatment || !acceptedPrivacy) {
       setStatus("error");
       return;
     }
@@ -90,6 +94,7 @@ function BookingForm({
     setPhone("");
     setDateTime("");
     setMessage("");
+    setAcceptedPrivacy(false);
   };
 
   return (
@@ -222,6 +227,29 @@ function BookingForm({
             placeholder={t("booking.messagePlaceholder")}
             className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body resize-none"
           />
+        </div>
+
+        {/* Privacy Consent Checkbox */}
+        <div className="pt-1">
+          <label className="flex items-start gap-3 p-3.5 rounded-xl bg-[#FAF8F5] border border-[#C8A232]/35 cursor-pointer hover:border-[#C8A232] transition-colors">
+            <input
+              type="checkbox"
+              required
+              checked={acceptedPrivacy}
+              onChange={(e) => setAcceptedPrivacy(e.target.checked)}
+              className="mt-0.5 w-4 h-4 rounded border-[#C8A232] text-[#012968] focus:ring-[#C8A232] accent-[#012968] shrink-0 cursor-pointer"
+            />
+            <span className="text-xs text-[#2A3B56] font-body leading-relaxed">
+              {tPrivacy("consentText")}{" "}
+              <Link
+                href={`/${locale}/privacy-policy`}
+                className="font-bold text-[#955904] hover:text-[#012968] underline underline-offset-2"
+              >
+                {tPrivacy("readPolicyLink")}
+              </Link>
+              <span className="text-rose-500"> *</span>
+            </span>
+          </label>
         </div>
 
         {/* Submit */}

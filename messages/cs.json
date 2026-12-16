@@ -1446,6 +1446,27 @@
         ],
         "outro": ""
       }
+    ],
+    "consentText": "Přečetl(a) jsem si Zásady ochrany osobních údajů a souhlasím se zpracováním svých osobních údajů za účelem vyřízení žádosti o termín a kontaktování.",
+    "readPolicyLink": "Přečíst Zásady ochrany osobních údajů",
+    "backToTop": "Zpět nahoru",
+    "pillars": [
+      {
+        "title": "Lékařské tajemství",
+        "desc": "Přísná kontrola přístupu ke klinickým záznamům a 3D skenům."
+      },
+      {
+        "title": "Výslovný souhlas s médii",
+        "desc": "Fotografie ani videa nezveřejňujeme bez předchozího souhlasu."
+      },
+      {
+        "title": "Žádný prodej údajů",
+        "desc": "Vaše osobní údaje nikdy neprodáváme třetím stranám."
+      },
+      {
+        "title": "Soulad s egyptským právem",
+        "desc": "Zpracování dle egyptského zákona o ochraně osobních údajů."
+      }
     ]
   }
 }

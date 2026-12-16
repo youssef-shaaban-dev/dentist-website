@@ -1446,6 +1446,27 @@
         ],
         "outro": ""
       }
+    ],
+    "consentText": "J'ai lu la Politique de Confidentialité et je consens au traitement de mes données personnelles pour la gestion de ma demande de rendez-vous et pour me contacter.",
+    "readPolicyLink": "Lire la Politique de Confidentialité",
+    "backToTop": "Haut de page",
+    "pillars": [
+      {
+        "title": "Secret Médical Strict",
+        "desc": "Accès restreint aux dossiers cliniques et scans 3D."
+      },
+      {
+        "title": "Consentement Média Explicite",
+        "desc": "Aucune photo ni vidéo publiée sans accord écrit préalable."
+      },
+      {
+        "title": "Zéro Vente de Données",
+        "desc": "Vos informations personnelles ne sont jamais vendues."
+      },
+      {
+        "title": "Conformité Loi Égyptienne",
+        "desc": "Traitement conforme à la loi égyptienne sur les données."
+      }
     ]
   }
 }

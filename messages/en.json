@@ -1446,6 +1446,27 @@
         ],
         "outro": ""
       }
+    ],
+    "consentText": "I have read the Privacy Policy and consent to the processing of my personal data for managing my appointment request and contacting me.",
+    "readPolicyLink": "Read Privacy Policy",
+    "backToTop": "Back to Top",
+    "pillars": [
+      {
+        "title": "Medical Confidentiality",
+        "desc": "Strict access control for clinical records & 3D scans."
+      },
+      {
+        "title": "Explicit Media Consent",
+        "desc": "Photos and videos are never shared without written approval."
+      },
+      {
+        "title": "Zero Data Selling",
+        "desc": "Your personal information is never sold to third parties."
+      },
+      {
+        "title": "Egyptian Law Compliance",
+        "desc": "Processed under the Egyptian Personal Data Protection Law."
+      }
     ]
   }
 }

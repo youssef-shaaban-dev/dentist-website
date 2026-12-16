@@ -1446,6 +1446,27 @@
         ],
         "outro": ""
       }
+    ],
+    "consentText": "He leído la Política de Privacidad y consiento el tratamiento de mis datos personales para gestionar mi solicitud de cita y ponerse en contacto conmigo.",
+    "readPolicyLink": "Leer Política de Privacidad",
+    "backToTop": "Volver arriba",
+    "pillars": [
+      {
+        "title": "Confidencialidad Médica",
+        "desc": "Control estricto de acceso a historiales clínicos y escaneos 3D."
+      },
+      {
+        "title": "Consentimiento Explícito",
+        "desc": "Nunca publicamos fotos ni vídeos sin autorización previa."
+      },
+      {
+        "title": "Cero Venta de Datos",
+        "desc": "Sus datos personales nunca se venden a terceros."
+      },
+      {
+        "title": "Cumplimiento Legal en Egipto",
+        "desc": "Tratamiento conforme a la ley egipcia de protección de datos."
+      }
     ]
   }
 }
