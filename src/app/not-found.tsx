@@ -27,7 +27,7 @@ export default function NotFound() {
         {/* Brand Logo & Royal Cartouche */}
         <Link href="/en" className="relative h-20 w-24 mb-6 block transition-transform hover:scale-105">
           <Image
-            src="/logo.png"
+            src="/logo.webp"
             alt="Magnificent Smile"
             fill
             sizes="96px"

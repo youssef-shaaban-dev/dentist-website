@@ -37,7 +37,7 @@ export function DivisionsSection() {
       cta: t("clinics.cta"),
       href: `/${locale}/treatments`,
       image:
-        "/images/home/dental-clinics.png",
+        "/images/home/dental-clinics.webp",
       perks: (t.raw("clinics.perks") as string[]) || [],
     },
     {
@@ -50,7 +50,7 @@ export function DivisionsSection() {
       cta: t("aligners.cta"),
       href: `/${locale}/aligners`,
       image:
-        "/clear-aligner.png",
+        "/clear-aligner.webp",
       perks: (t.raw("aligners.perks") as string[]) || [],
     },
     {

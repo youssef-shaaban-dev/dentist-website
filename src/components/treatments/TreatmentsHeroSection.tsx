@@ -63,7 +63,7 @@ export function TreatmentsHeroSection() {
         <div className="w-full max-w-lg rounded-3xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_16px_45px_rgba(1,32,82,0.65)] mx-auto">
           <div className="relative w-full">
             <Image
-              src="/images/treatments/treatments-hero.png"
+              src="/images/treatments/treatments-hero.webp"
               alt="Specialized Dental Care"
               width={1200}
               height={900}

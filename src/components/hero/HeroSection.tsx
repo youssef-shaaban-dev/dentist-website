@@ -226,7 +226,8 @@ export function HeroSection() {
                       loop
                       muted
                       playsInline
-                      poster="/images/hero-video-poster.jpg"
+                      preload="metadata"
+                      poster="/images/hero-video-poster.webp"
                       className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover/vid:scale-105"
                     >
                       <source src="/videos/hero-video.mp4" type="video/mp4" />
@@ -331,7 +332,7 @@ export function HeroSection() {
                   autoPlay
                   controls
                   playsInline
-                  poster="/images/hero-video-poster.jpg"
+                  poster="/images/hero-video-poster.webp"
                   className="w-full h-full object-contain"
                 >
                   <source src="/videos/hero-video.mp4" type="video/mp4" />

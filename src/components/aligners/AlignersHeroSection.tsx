@@ -58,7 +58,7 @@ export function AlignersHeroSection() {
         <div className="w-full max-w-lg rounded-3xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/70 shadow-[0_16px_45px_rgba(1,32,82,0.65)] mx-auto">
           <div className="relative w-full aspect-[3/2] bg-[#0A1128]">
             <Image
-              src="/clear-aligner.png"
+              src="/clear-aligner.webp"
               alt="The Magnificent Aligners"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

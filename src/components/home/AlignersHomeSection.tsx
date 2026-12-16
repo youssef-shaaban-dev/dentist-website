@@ -200,7 +200,7 @@ export function AlignersHomeSection() {
             <div className="rounded-2xl overflow-hidden bg-[#020B1D] border-2 border-[#C8A232]/70 shadow-lg">
               <div className="relative w-full aspect-[3/2] bg-[#0A1128]">
                 <Image
-                  src="/clear-aligner.png"
+                  src="/clear-aligner.webp"
                   alt="The Magnificent Aligners Treatment"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"

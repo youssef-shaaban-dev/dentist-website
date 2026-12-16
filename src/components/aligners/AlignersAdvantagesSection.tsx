@@ -106,6 +106,8 @@ export function AlignersAdvantagesSection() {
                 loop
                 muted
                 playsInline
+                preload="metadata"
+                poster="/clear-aligner.webp"
                 className="w-full h-full object-contain"
               />
 

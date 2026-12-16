@@ -204,7 +204,7 @@ export default function Navbar() {
           >
             <div className="relative h-12 sm:h-14 md:h-16 w-12 sm:w-14 md:w-16 shrink-0 transition-all duration-300 group-hover:scale-105">
               <Image
-                src="/logo.png"
+                src="/logo.webp"
                 alt="Magnificent Smile Dental Clinic"
                 fill
                 sizes="(max-width: 640px) 56px, 64px"
@@ -215,7 +215,7 @@ export default function Navbar() {
               />
 
               <Image
-                src="/logo.png"
+                src="/logo.webp"
                 alt="Magnificent Smile Dental Clinic"
                 fill
                 sizes="(max-width: 640px) 56px, 64px"

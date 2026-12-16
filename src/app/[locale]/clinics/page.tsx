@@ -19,7 +19,7 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
     phone: "01122208262",
     phoneRaw: "+201122208262",
     mapUrl: "https://maps.app.goo.gl/VYLEqzofJDYiYi3F7",
-    images: ["/images/clinics/hurghada/1.png","/images/clinics/hurghada/2.png"],
+    images: ["/images/clinics/hurghada/1.webp","/images/clinics/hurghada/2.webp"],
   },
   {
     id: "sheikh-zayed",
@@ -31,7 +31,7 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
     phone: "01114159449",
     phoneRaw: "+201114159449",
     mapUrl: "https://maps.app.goo.gl/9h2HqRouyZUVGhNS9",
-    image: "/images/clinics/baverly/1.png",
+    image: "/images/clinics/baverly/1.webp",
     featured: true,
   },
   {
@@ -44,7 +44,7 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
     phone: "01124336636",
     phoneRaw: "+201124336636",
     mapUrl: "https://maps.app.goo.gl/LCEE7mHUSBDcFVgq9",
-    image: "/images/clinics/haram/1.png",
+    image: "/images/clinics/haram/1.webp",
   },
 ];
 

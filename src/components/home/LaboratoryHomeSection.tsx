@@ -158,7 +158,6 @@ export function LaboratoryHomeSection() {
               fill
               sizes="(max-width: 768px) 224px, 288px"
               className="object-contain"
-              priority
             />
           </div>
 

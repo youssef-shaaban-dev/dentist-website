@@ -92,8 +92,8 @@ export function SmileTransformations() {
       id: "implants",
       tag: t("sliderCases.0.tag"),
       title: t("sliderCases.0.title"),
-      beforeImage: "/images/cases/case-1-before.jpg",
-      afterImage: "/images/cases/case-1-after.jpg",
+      beforeImage: "/images/cases/case-1-before.webp",
+      afterImage: "/images/cases/case-1-after.webp",
       beforeLabel: t("sliderCases.0.beforeLabel"),
       afterLabel: t("sliderCases.0.afterLabel"),
       specs: (t.raw("sliderCases.0.specs") as string[]) ?? [],
@@ -102,8 +102,8 @@ export function SmileTransformations() {
       id: "veneers",
       tag: t("sliderCases.1.tag"),
       title: t("sliderCases.1.title"),
-      beforeImage: "/images/cases/case-2-before.jpg",
-      afterImage: "/images/cases/case-2-after.jpg",
+      beforeImage: "/images/cases/case-2-before.webp",
+      afterImage: "/images/cases/case-2-after.webp",
       beforeLabel: t("sliderCases.1.beforeLabel"),
       afterLabel: t("sliderCases.1.afterLabel"),
       specs: (t.raw("sliderCases.1.specs") as string[]) ?? [],
@@ -112,8 +112,8 @@ export function SmileTransformations() {
       id: "gingival",
       tag: t("sliderCases.2.tag"),
       title: t("sliderCases.2.title"),
-      beforeImage: "/images/cases/case-7-before.jpg",
-      afterImage: "/images/cases/case-7-after.jpg",
+      beforeImage: "/images/cases/case-7-before.webp",
+      afterImage: "/images/cases/case-7-after.webp",
       beforeLabel: t("sliderCases.2.beforeLabel"),
       afterLabel: t("sliderCases.2.afterLabel"),
       specs: (t.raw("sliderCases.2.specs") as string[]) ?? [],
@@ -122,8 +122,8 @@ export function SmileTransformations() {
       id: "hollywood",
       tag: t("sliderCases.3.tag"),
       title: t("sliderCases.3.title"),
-      beforeImage: "/images/cases/case-8-before.jpg",
-      afterImage: "/images/cases/case-8-after.jpg",
+      beforeImage: "/images/cases/case-8-before.webp",
+      afterImage: "/images/cases/case-8-after.webp",
       beforeLabel: t("sliderCases.3.beforeLabel"),
       afterLabel: t("sliderCases.3.afterLabel"),
       specs: (t.raw("sliderCases.3.specs") as string[]) ?? [],
@@ -330,7 +330,6 @@ export function SmileTransformations() {
                       fill
                       sizes="(max-width: 1024px) 100vw, 440px"
                       className="object-contain"
-                      priority
                     />
 
                     {/* Clean Teeth Badge */}
@@ -353,7 +352,6 @@ export function SmileTransformations() {
                       fill
                       sizes="(max-width: 1024px) 100vw, 440px"
                       className="object-contain"
-                      priority
                     />
 
                     {/* Decayed Teeth Badge */}

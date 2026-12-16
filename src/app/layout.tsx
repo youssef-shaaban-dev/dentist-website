@@ -11,38 +11,52 @@ const zentry = localFont({
   display: "swap",
   weight: "400",
   style: "normal",
+  preload: true,
+  fallback: ["system-ui", "sans-serif"],
 });
 
 // English Body Font
 const montserrat = Montserrat({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-montserrat",
   display: "swap",
+  preload: true,
+  adjustFontFallback: true,
+  fallback: ["system-ui", "sans-serif"],
 });
 
-// Arabic Body Font
+// Arabic Body Font (trimmed to essential weights & preloaded)
 const cairo = Cairo({
-  subsets: ["arabic", "latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
+  subsets: ["arabic"],
+  weight: ["400", "600", "700"],
   variable: "--font-cairo",
   display: "swap",
+  preload: true,
+  adjustFontFallback: true,
+  fallback: ["Segoe UI", "Tahoma", "sans-serif"],
 });
 
 // Arabic Secondary / Modern Display Font
 const tajawal = Tajawal({
   subsets: ["arabic"],
-  weight: ["300", "400", "500", "700", "800", "900"],
+  weight: ["400", "700"],
   variable: "--font-tajawal",
   display: "swap",
+  preload: true,
+  adjustFontFallback: true,
+  fallback: ["Segoe UI", "sans-serif"],
 });
 
 // Arabic Calligraphic Luxury Display Font
 const arefRuqaa = Aref_Ruqaa({
   subsets: ["arabic"],
-  weight: ["400", "700"],
+  weight: ["700"],
   variable: "--font-aref-ruqaa",
   display: "swap",
+  preload: true,
+  adjustFontFallback: true,
+  fallback: ["Traditional Arabic", "serif"],
 });
 
 export const viewport: Viewport = {

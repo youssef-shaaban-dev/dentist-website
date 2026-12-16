@@ -152,7 +152,7 @@ export function HeritageHeroSection() {
               {/* Clinic Hesy-Ra Emblem */}
               <div className="relative w-16 h-16 sm:w-24 sm:h-24 mb-2.5 sm:mb-4">
                 <Image
-                  src="/logo.png"
+                  src="/logo.webp"
                   alt="Hesy-Ra Emblem"
                   fill
                   sizes="96px"

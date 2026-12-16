@@ -32,31 +32,31 @@ export function OurDoctors() {
       id: "amr-khaled",
       name: t("list.0.name"),
       role: t("list.0.role"),
-      image: "/images/doctors/dr.amr-khaled.png",
+      image: "/images/doctors/dr.amr-khaled.webp",
     },
     {
       id: "sally-mosallam",
       name: t("list.1.name"),
       role: t("list.1.role"),
-      image: "/images/doctors/dr.sally-mosallam.png",
+      image: "/images/doctors/dr.sally-mosallam.webp",
     },
     {
       id: "mohamed-hamdy",
       name: t("list.2.name"),
       role: t("list.2.role"),
-      image: "/images/doctors/dr.mohamed-hamdy.png",
+      image: "/images/doctors/dr.mohamed-hamdy.webp",
     },
     {
       id: "ahmed-magdy",
       name: t("list.3.name"),
       role: t("list.3.role"),
-      image: "/images/doctors/dr.ahmed-magdy.png",
+      image: "/images/doctors/dr.ahmed-magdy.webp",
     },
     {
       id: "ahmed-abdel-halim",
       name: t("list.4.name"),
       role: t("list.4.role"),
-      image: "/images/doctors/dr.ahmed-abdel-halim.png",
+      image: "/images/doctors/dr.ahmed-abdel-halim.webp",
     },
   ];
 

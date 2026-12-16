@@ -43,7 +43,7 @@ export function VipExecutiveCard({ isRtl, locale }: VipExecutiveCardProps) {
           <div className="rounded-2xl overflow-hidden bg-[#020B1D] border-2 border-gold-bright/80 shadow-2xl">
             <div className="relative aspect-[16/9] sm:aspect-[21/9] w-full bg-[#0A1128]">
               <Image
-                src="/images/vip-service.png"
+                src="/images/vip-service.webp"
                 alt={t("vipService.title")}
                 fill
                 sizes="(max-width: 1024px) 100vw, 896px"
