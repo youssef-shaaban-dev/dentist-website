@@ -193,8 +193,8 @@ export default function Navbar() {
         }`}
       />
 
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-5 2xl:px-8 py-2">
-        <div className="flex items-center justify-between gap-2 2xl:gap-4 min-w-0">
+      <div className="max-w-380 w-full mx-auto px-3 sm:px-5 2xl:px-6 py-2">
+        <div className="flex items-center justify-between gap-2 2xl:gap-3 min-w-0">
           {/* Brand Logo + Golden Title Beside Logo */}
           <Link
             href={`/${locale}`}
@@ -202,7 +202,7 @@ export default function Navbar() {
             className="flex items-center gap-2 sm:gap-2.5 group focus:outline-none cursor-pointer py-0.5 shrink-0"
             aria-label="Magnificent Smile Group"
           >
-            <div className="relative h-12 sm:h-14 md:h-16 w-12 sm:w-14 md:w-16 shrink-0 transition-all duration-300 group-hover:scale-105">
+            <div className="relative h-12 sm:h-14 md:h-14 2xl:h-16 w-12 sm:w-14 md:w-14 2xl:w-16 shrink-0 transition-all duration-300 group-hover:scale-105">
               <Image
                 src="/logo.webp"
                 alt="Magnificent Smile Dental Clinic"
@@ -233,7 +233,7 @@ export default function Navbar() {
 
             <div className="flex flex-col text-start leading-tight" dir="ltr">
               <span
-                className={`font-serif text-xs sm:text-sm 2xl:text-[17px] font-bold tracking-normal 2xl:tracking-wide bg-gradient-to-r from-[#B68619] via-[#E8C558] to-[#9E6E0B] bg-clip-text text-transparent transition-all duration-300 whitespace-nowrap ${
+                className={`font-serif text-xs sm:text-sm xl:text-[11px] 2xl:text-[15px] font-bold tracking-normal bg-gradient-to-r from-[#B68619] via-[#E8C558] to-[#9E6E0B] bg-clip-text text-transparent transition-all duration-300 whitespace-nowrap ${
                   effectiveScrolled
                     ? "drop-shadow-[0_1px_1px_rgba(149,89,4,0.12)]"
                     : "drop-shadow-[0_2px_10px_rgba(223,191,87,0.35)]"
@@ -253,7 +253,7 @@ export default function Navbar() {
 
           {/* Desktop Navigation Links */}
           <nav
-            className="hidden xl:flex flex-1 min-w-0 items-center justify-center gap-2 2xl:gap-4 px-1"
+            className="hidden xl:flex items-center justify-center gap-2 2xl:gap-3 px-1 shrink-0"
             aria-label="Main Navigation"
           >
             {primaryLinks.map((link) => {
@@ -263,7 +263,7 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={(e) => handleLinkClick(e, link.href)}
-                  className={`relative text-[10.5px] 2xl:text-xs tracking-normal 2xl:tracking-wider uppercase font-semibold transition-colors py-1 group font-body whitespace-nowrap drop-shadow-sm cursor-pointer ${
+                  className={`relative text-[9.5px] 2xl:text-[11px] tracking-tight 2xl:tracking-normal uppercase font-semibold transition-colors py-1 group font-body whitespace-nowrap drop-shadow-sm cursor-pointer ${
                     isActive
                       ? "text-[#955904] font-bold"
                       : effectiveScrolled
@@ -291,7 +291,7 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={() => setLabDropdownOpen((prev) => !prev)}
-                className={`relative flex items-center gap-1 text-[10.5px] 2xl:text-xs tracking-normal 2xl:tracking-wider uppercase font-semibold transition-colors py-1 font-body whitespace-nowrap drop-shadow-sm cursor-pointer ${
+                className={`relative flex items-center gap-1 text-[9.5px] 2xl:text-[11px] tracking-tight 2xl:tracking-normal uppercase font-semibold transition-colors py-1 font-body whitespace-nowrap drop-shadow-sm cursor-pointer ${
                   isLabActive
                     ? "text-[#955904] font-bold"
                     : effectiveScrolled
@@ -344,7 +344,7 @@ export default function Navbar() {
             <Link
               href={heritageLink.href}
               onClick={(e) => handleLinkClick(e, heritageLink.href)}
-              className={`relative text-[10.5px] 2xl:text-xs tracking-normal 2xl:tracking-wider uppercase font-semibold transition-colors py-1 group font-body whitespace-nowrap drop-shadow-sm cursor-pointer ${
+              className={`relative text-[9.5px] 2xl:text-[11px] tracking-tight 2xl:tracking-normal uppercase font-semibold transition-colors py-1 group font-body whitespace-nowrap drop-shadow-sm cursor-pointer ${
                 heritageLink.isCurrent
                   ? "text-[#955904] font-bold"
                   : effectiveScrolled
@@ -412,7 +412,7 @@ export default function Navbar() {
 
             <Link
               href={`/${locale}/clinics#booking`}
-              className="relative group overflow-hidden px-3 py-2 2xl:px-4 2xl:py-2.5 rounded-full border border-[#C8A232]/80 bg-gradient-to-r from-[#955904] via-[#C8A232] to-[#955904] text-white font-bold text-[10.5px] 2xl:text-xs tracking-normal 2xl:tracking-wider uppercase shadow-[0_4px_20px_rgba(200,162,50,0.35)] hover:shadow-[0_8px_30px_rgba(200,162,50,0.55)] transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0"
+              className="relative group overflow-hidden px-2.5 py-1.5 2xl:px-3.5 2xl:py-2 rounded-full border border-[#C8A232]/80 bg-gradient-to-r from-[#955904] via-[#C8A232] to-[#955904] text-white font-bold text-[10px] 2xl:text-[11px] tracking-tight 2xl:tracking-wide uppercase shadow-[0_4px_20px_rgba(200,162,50,0.35)] hover:shadow-[0_8px_30px_rgba(200,162,50,0.55)] transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0"
             >
               <CalendarCheck className="w-3.5 h-3.5 text-white shrink-0" />
               <span>{tNav("bookConsultation")}</span>
