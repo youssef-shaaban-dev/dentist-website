@@ -115,6 +115,7 @@ const HIEROGLYPHIC_LINES: HieroglyphicLine[] = [
 export function HieroglyphicWall() {
   const { isRtl } = useLanguage();
   const t = useTranslations("pharaonicPillar.glyphs");
+  const tCommon = useTranslations("common");
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
   // Flatten glyphs safely for the mobile horizontal stone frieze using Array.from (handles surrogate pairs)
@@ -172,7 +173,7 @@ export function HieroglyphicWall() {
             <div className="flex items-center gap-1 shrink-0 my-0.5">
               <span className="w-2.5 h-[1px] bg-[#C8A232]" />
               <span className="text-[8px] font-mono font-bold text-[#9A5F13] uppercase tracking-wider">
-                {isRtl ? "شفرة سقارة" : "SAQQARA"}
+                {tCommon("saqqaraBadge")}
               </span>
               <span className="w-2.5 h-[1px] bg-[#C8A232]" />
             </div>

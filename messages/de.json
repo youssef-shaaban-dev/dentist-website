@@ -1,0 +1,1243 @@
+{
+  "brand": {
+    "name": "MAGNIFICENT SMILE",
+    "subname": "Verschiedene Fachbereiche. Eine großartige Vision.",
+    "heritage": "Entdecken Sie die Magnificent Smile Zahnklinik, The Magnificent Aligners und das Magnificent Smile Dentallabor.",
+    "badge": "Kliniken · Aligner · Labor"
+  },
+  "nav": {
+    "home": "Startseite",
+    "treatments": "Behandlungen",
+    "clinics": "Unsere Kliniken",
+    "aligners": "Magnificent Aligners",
+    "dentalLab": "Dentallabor",
+    "ourLab": "Unser Labor",
+    "forDentists": "Für Zahnärzte",
+    "bookConsultation": "Beratungstermin buchen",
+    "welcome": "Über uns",
+    "doctors": "Spezialisten",
+    "transformations": "Ergebnisse",
+    "difference": "Warum wir",
+    "reviews": "Patientenstimmen",
+    "labPartners": "Laborpartner",
+    "bookAppointment": "Beratungstermin buchen",
+    "ourHeritage": "Unser Erbe"
+  },
+  "hero": {
+    "badge": "MAGNIFICENT SMILE",
+    "hieroglyphics": "𓃀𓄿𓎛𓂧𓍿 𓄿𓃀𓏏𓎡𓄿𓂋𓄿𓏏 𓄿𓃭𓏏𓎡𓈖𓅱𓃭𓅱𓎼𓇌𓄿",
+    "headline": "Verschiedene Fachbereiche. Eine großartige Vision.",
+    "subheadline": "Wo ägyptische Antike auf moderne klinische Meisterschaft trifft",
+    "tagline": "Entdecken Sie die Magnificent Smile Zahnklinik, The Magnificent Aligners und das Magnificent Smile Dentallabor — für zahnmedizinische Versorgung, transparente Aligner und digitale Handwerkskunst aus einer Hand.",
+    "primaryCta": "Beratungstermin buchen",
+    "secondaryCta": "Leistungen entdecken",
+    "decoding": "KÖNIGLICHE INSCHRIFT WIRD ENTSCHLÜSSELT...",
+    "resolved": "KÖNIGLICHE CHIFFRE DES HESY-RA ENTSCHLÜSSELT",
+    "originalPapyrus": "ORIGINALE PAPYRUS-CHIFFRE:",
+    "decoderHint": "Königliche Hieroglyphen-Inschrift entschlüsseln",
+    "stats": {
+      "clinicsVal": "3 Standorte",
+      "clinicsLabel": "Hurghada · Sheikh Zayed · Gizeh",
+      "digitalVal": "100 % Digital",
+      "digitalLabel": "Kliniken · Aligner · Labor",
+      "patientsVal": "15.000+",
+      "patientsLabel": "Präzise klinische Fälle",
+      "heritageVal": "2600 v. Chr.",
+      "heritageLabel": "Historisches Erbe der Exzellenz"
+    },
+    "scrollPrompt": "Entdecken Sie unsere Philosophie & Patientenreise",
+    "websiteCopy": "Entdecken Sie die Magnificent Smile Zahnklinik, The Magnificent Aligners und das Magnificent Smile Dentallabor — für zahnmedizinische Versorgung, transparente Aligner und digitale Handwerkskunst aus einer Hand.",
+    "bookCta": "Beratungstermin buchen",
+    "exploreCta": "Leistungen entdecken",
+    "kicker": "FORTSCHRITTLICHE ZAHNTECHNOLOGIE & DIGITALE PRÄZISION",
+    "headlineLine1": "Verschiedene Fachbereiche.",
+    "headlineLine2": "Eine großartige Vision.",
+    "clickToEnlarge": "Klicken zum Vergrößern des Videos",
+    "authenticResults": "AUTHENTISCHE ERGEBNISSE",
+    "tapToEnlarge": "Zum Vergrößern tippen",
+    "videoCaption": "Natürliches Smile Design • Verifizierte klinische Fälle",
+    "videoFooterBrand": "MAGNIFICENT SMILE",
+    "videoFooterTag": "Kliniken • Aligner • Labor",
+    "modalTitle": "Rundgang durch die Magnificent Smile Zahnzentren",
+    "statsLabels": {
+      "clinics": "3 moderne Zentren",
+      "digital": "100 % hauseigenes CAD/CAM",
+      "patients": "15.000+ zufriedene Patienten",
+      "precision": "Mikrometer-Präzision"
+    }
+  },
+  "welcome": {
+    "badge": "KLINISCHE LUXUS-PHILOSOPHIE",
+    "title": "Wo ägyptische Antike auf wegweisende Zahnmedizin trifft",
+    "desc1": "In den Magnificent Smile Kliniken ist Zahnmedizin nicht bloß ein klinischer Eingriff — sie ist eine heilige Kunst in der Tradition von Hesy-Ra, dem Vorsteher der Zahnärzte und Schreiber unter Pharao Djoser vor über 4.600 Jahren und dem frühesten namentlich überlieferten Zahnarzt der Menschheitsgeschichte.",
+    "desc2": "Wir verbinden dieses majestätische Erbe mit digitalem Intraoralscan im Mikrometerbereich, schmerzfreier computergestützter Anästhesie und 3D-computernavigierter Implantatchirurgie in schallisolierten Behandlungsräumen für anspruchsvolle Patienten.",
+    "points": {
+      "p1Title": "Historische Tradition",
+      "p1Desc": "Versorgung geleitet von jahrtausendealtem Erbe und internationaler akademischer Forschung.",
+      "p2Title": "Mikrometer-Präzision",
+      "p2Desc": "Digitale 3D-Intraoralabdrücke ohne unangenehme Abdruckmasse und mit sofortiger Simulation.",
+      "p3Title": "Ruhige Wohlfühl-Atmosphäre",
+      "p3Desc": "Schallisolierte Privatsuiten, die jede Anspannung in ruhige Gelassenheit verwandeln."
+    }
+  },
+  "treatments": {
+    "badge": "EVIDENZBASIERTE EXPERTISE",
+    "title": "Unsere Spitzenbehandlungen",
+    "subtitle": "Umfassende zahnmedizinische Restaurationen durch ausgewiesene universitäre Fachärzte und Spezialisten.",
+    "items": {
+      "implants": {
+        "title": "Digital geführte Implantate",
+        "desc": "Dauerhafter Zahnersatz aus Titan und Zirkonoxid, geführt durch 3D-Bohrschablonen ohne Schnitte.",
+        "tag": "Sofortbelastung"
+      },
+      "veneers": {
+        "title": "Maßgefertigte E.max Veneers",
+        "desc": "Mikrodünne, handgefertigte E.max Veneers, exakt abgestimmt auf Gesichtsästhetik und den Goldenen Schnitt.",
+        "tag": "Smile Makeover"
+      },
+      "allon4": {
+        "title": "All-on-4/6 Komplettversorgung",
+        "desc": "Vollständige festsitzende Kieferrehabilitation innerhalb von 48 Stunden bei ausgeprägtem Zahnverlust.",
+        "tag": "Komplettrekonstruktion"
+      },
+      "aligners": {
+        "title": "Magnificent Clear Aligners",
+        "desc": "Diskrete, herausnehmbare kieferorthopädische Zahnschienen, präzisionsgefertigt von unserem eigenen Digitallabor.",
+        "tag": "Unsichtbare Kieferorthopädie"
+      },
+      "whitening": {
+        "title": "Royal Laser-Bleaching",
+        "desc": "Aufhellung des Zahnschmelzes um bis zu 8 Nuancen in einer einzigen Sitzung mit Kaltlaserlicht — ganz ohne Empfindlichkeit.",
+        "tag": "Sofortige Strahlkraft"
+      },
+      "rootCanal": {
+        "title": "Mikroskopische Endodontie",
+        "desc": "Moderne Wurzelkanalbehandlung unter hochauflösender Operationsmikroskopie zum Erhalt der natürlichen Zähne.",
+        "tag": "Einzelsitzung"
+      }
+    },
+    "viewAll": "Alle 11 Behandlungen im Detail entdecken",
+    "bookBtn": "Diese Behandlung buchen"
+  },
+  "doctors": {
+    "badge": "UNSERE ÄRZTE",
+    "title": "Unsere Ärzte",
+    "subtitle": "Außergewöhnliche Versorgung unter der Leitung engagierter Spezialisten.",
+    "cta": "Beratung beim Spezialisten buchen",
+    "list": [
+      {
+        "name": "Dr. Amr Khaled",
+        "role": "Leitender Facharzt für Kieferorthopädie & Ästhetische Zahnmedizin",
+        "experience": "Facharzt / Konsiliar",
+        "credentials": [
+          "Leitender Facharzt für Kieferorthopädie & Ästhetische Zahnmedizin",
+          "Spezialist für transparente Aligner",
+          "Digital Smile Design"
+        ]
+      },
+      {
+        "name": "Dr. Sally Mosallam",
+        "role": "Leitende Fachärztin für Kinderzahnheilkunde",
+        "experience": "Fachärztin / Konsiliarin",
+        "credentials": [
+          "Leitende Fachärztin für Kinderzahnheilkunde",
+          "Spezialistin für Zahngesundheit bei Kindern",
+          "Präventive Zahnmedizin"
+        ]
+      },
+      {
+        "name": "Dr. Mohamed Hamdy",
+        "role": "Facharzt für Zahnärztliche Prothetik",
+        "experience": "Facharzt",
+        "credentials": [
+          "Facharzt für Zahnärztliche Prothetik",
+          "Festsitzender & herausnehmbarer Zahnersatz",
+          "Implantatprothetik"
+        ]
+      },
+      {
+        "name": "Dr. Ahmed Magdy",
+        "role": "Leitender Facharzt für Kieferorthopädie",
+        "experience": "Facharzt / Konsiliar",
+        "credentials": [
+          "Leitender Facharzt für Kieferorthopädie",
+          "Moderne kieferorthopädische Systeme",
+          "Gesichtsästhetik"
+        ]
+      },
+      {
+        "name": "Dr. Ahmed Abdel Halim",
+        "role": "Facharzt für Endodontie",
+        "experience": "Facharzt",
+        "credentials": [
+          "Facharzt für Endodontie",
+          "Mikroskopische Wurzelkanalbehandlung",
+          "Zahnerhaltung"
+        ]
+      }
+    ]
+  },
+  "transformations": {
+    "badge": "DOKUMENTIERTE KLINISCHE ERGEBNISSE",
+    "title": "Sehen Sie den Unterschied.",
+    "subtitle": "Entdecken Sie ausgewählte Vorher-Nachher-Fälle aus unserer klinischen Arbeit.",
+    "before": "Vor der Behandlung",
+    "after": "Nach der Transformation",
+    "sliderHint": "Regler ziehen, um das Ergebnis zu sehen",
+    "cta": "Lächeln-Galerie ansehen",
+    "bookVisit": "Klinik-Beratungstermin buchen",
+    "case1Title": "Komplette Lächeln-Rehabilitation mit 16 handgefertigten E.max Veneers",
+    "case2Title": "Oberkiefer-Rekonstruktion mit All-on-6 Implantaten und Prettau-Zirkonoxid",
+    "case3Title": "Korrektur starker Engstände mit Magnificent Clear Aligners",
+    "cases": [
+      {
+        "id": "veneers",
+        "tag": "Veneers & Ästhetik",
+        "title": "Komplette Lächeln-Rehabilitation mit 16 handgefertigten E.max Veneers",
+        "beforeDiagnosis": "Starke intrinsische Verfärbungen, Schmelzabrieb und ungleichmäßige Zahnlücken",
+        "afterResult": "Diamanthelles BL1-Lächeln in harmonischer Balance nach dem Goldenen Schnitt",
+        "specs": [
+          "Original Schweizer E.max",
+          "Präzision im Mikrometerbereich",
+          "2 Sitzungen in 48 Stunden"
+        ]
+      },
+      {
+        "id": "implants",
+        "tag": "All-on-6 Implantate",
+        "title": "All-on-6 Komplettrekonstruktion des Kiefers mit Prettau-Zirkonoxid",
+        "beforeDiagnosis": "Mehrere fehlende Zähne, ausgedehnte Karies und eingeschränkte Kaufunktion",
+        "afterResult": "Festsitzender monolithischer Zirkonoxid-Zahnbogen auf 6 Titanimplantaten",
+        "specs": [
+          "Prettau-Zirkonoxid",
+          "Sofortbelastung in 48 Stunden",
+          "Lebenslange Garantie"
+        ]
+      },
+      {
+        "id": "aligners",
+        "tag": "Magnificent Aligners",
+        "title": "Korrektur starker Engstände & eines Kreuzbisses mit transparenten Alignern",
+        "beforeDiagnosis": "Ausgeprägter Frontzahn-Engstand, Rotation der Schneidezähne und Kreuzbiss",
+        "afterResult": "Makellose, drahtfreie Ausrichtung und ausgewogene Zahnsymmetrie in 8 Monaten",
+        "specs": [
+          "Unsichtbare Smart-Polymere",
+          "8-Monats-3D-Behandlungsplan",
+          "KI-gestützte Fernüberwachung"
+        ]
+      },
+      {
+        "id": "whitening",
+        "tag": "Royal Laser-Bleaching",
+        "title": "Royal Laser-Zahnaufhellung & Tiefen-Zahnsteinentfernung",
+        "beforeDiagnosis": "Tiefe Tabak- und Kaffeeverfärbungen, Zahnsteinablagerungen und starke Vergilbung (Farbe A4)",
+        "afterResult": "Sofortige Aufhellung um 8 Nuancen mit Schmelzschutz & ohne Empfindlichkeit",
+        "specs": [
+          "Schmerzfreier Kaltlaser",
+          "Ultraschall-Zahnsteinentfernung",
+          "Einzige 45-Minuten-Sitzung"
+        ]
+      }
+    ],
+    "headline": "Sehen Sie den Unterschied.",
+    "websiteCopy": "Entdecken Sie ausgewählte Vorher-Nachher-Fälle aus unserer klinischen Arbeit.",
+    "tabSlider": "Vorher-Nachher-Vergleich",
+    "tabVideos": "Patienten-Videostories",
+    "appliedSpecs": "Angewandte klinische Spezifikationen",
+    "watchVideoStoriesCta": "Patienten-Videostories ansehen ➔",
+    "afterTreatment": "Nach der Behandlung",
+    "beforeTreatment": "Vor der Behandlung",
+    "dragSliderHint": "Regler ziehen, um Vorher & Nachher zu vergleichen",
+    "closingPrompt": "Bereit für Ihre persönliche klinische Beratung?",
+    "closingDesc": "Unsere leitenden Fachärzte erstellen gerne Ihren digitalen 3D-Behandlungsplan.",
+    "bookVisitNow": "Jetzt Termin vereinbaren",
+    "sliderCases": [
+      {
+        "tag": "Kronen",
+        "title": "Vollständige Kieferrehabilitation mit Zirkonoxid-Kronen",
+        "beforeLabel": "Vorher: Starke Karies & fehlende Zähne",
+        "afterLabel": "Nachher: Vollständig wiederhergestellter Zahnbogen",
+        "specs": [
+          "Original Schweizer Zirkonoxid-Kronen",
+          "100 % natürliche Schmelz-Transluzenz",
+          "Lebenslange Garantie & Nachsorge"
+        ]
+      },
+      {
+        "tag": "E.max Veneers",
+        "title": "Lächeln-Wiederherstellung mit handgefertigten E.max Veneers",
+        "beforeLabel": "Vorher: Abgebrochene & abgenutzte Schneidezähne",
+        "afterLabel": "Nachher: Makelloses, strahlendes Lächeln",
+        "specs": [
+          "Original Schweizer E.max Materialien",
+          "Passgenauigkeit im Mikrometerbereich",
+          "Schnelle Umsetzung mit dauerhaften Ergebnissen"
+        ]
+      },
+      {
+        "tag": "Zahnfleischästhetik & Veneers",
+        "title": "Ästhetische Zahnfleischkorrektur & E.max Veneers",
+        "beforeLabel": "Vorher: Zahnfleischlächeln & ungleichmäßige Zahnstellung",
+        "afterLabel": "Nachher: Symmetrisches, kristallklares Lächeln",
+        "specs": [
+          "Schmerzfreie Laser-Zahnfleischkonturierung",
+          "Minimalinvasive Mikrometer-Keramikveneers",
+          "Natürlicher Glanz & kristallklare Transluzenz"
+        ]
+      },
+      {
+        "tag": "Hollywood Smile Redesign",
+        "title": "Komplettes digitales 3D Hollywood Smile Makeover",
+        "beforeLabel": "Vorher: Fehlstellungen & Verfärbungen",
+        "afterLabel": "Nachher: Strahlendes, symmetrisches Lächeln",
+        "specs": [
+          "3D Digital Smile Design (DSD)",
+          "Diamantheller BL1-Farbton",
+          "Perfekte Harmonie mit den Gesichtszügen"
+        ]
+      }
+    ],
+    "videoStory": {
+      "title": "Schweizer E.max Veneers",
+      "description": "Unsere Patientin teilt ihre persönliche Erfahrung bei der Wiederherstellung ihrer vollen Kaufunktion und ihres selbstbewussten Lächelns nach starkem Zahnverschleiß.",
+      "patientTag": "Verifizierte Patientin • Schweizer E.max Veneers",
+      "specs": [
+        "Vollständige, schmerzfreie Kaufunktion wiederhergestellt",
+        "100 % natürlich wirkende E.max Veneers",
+        "Aufmerksame klinische Nachbetreuung"
+      ]
+    }
+  },
+  "difference": {
+    "badge": "UNSER ANSATZ",
+    "title": "Wo Präzision auf Perfektion trifft.",
+    "subtitle": "FORTSCHRITTLICHE TECHNOLOGIE | SANFTE BEHANDLUNG | DAUERHAFTE ERGEBNISSE",
+    "items": [
+      {
+        "title": "Digitale Präzision",
+        "desc": "Modernste digitale Technologie für exakte Diagnostik und Behandlungsplanung."
+      },
+      {
+        "title": "Individuelle Behandlung",
+        "desc": "Maßgeschneiderte Lösungen, abgestimmt auf Ihre persönlichen Bedürfnisse."
+      },
+      {
+        "title": "Natürliche Ästhetik",
+        "desc": "Schöne, funktionelle Ergebnisse, die sich natürlich anfühlen und natürlich aussehen."
+      },
+      {
+        "title": "Angenehmes Behandlungserlebnis",
+        "desc": "Eine ruhige und fürsorgliche Atmosphäre bei jedem Besuch."
+      }
+    ]
+  },
+  "clinics": {
+    "badge": "UNSERE KLINIKEN",
+    "title": "Verschiedene Fachbereiche. Eine großartige Vision.",
+    "subtitle": "AUSSERGEWÖHNLICHE VERSORGUNG, GELEITET VON ENGAGIERTEN SPEZIALISTEN.",
+    "locationsBadge": "UNSERE STANDORTE",
+    "locationsSubtitle": "KLINIKEN • LABORLEISTUNGEN • ALIGNER",
+    "website": "www.magnificentsmilegroup.com",
+    "branch1": {
+      "name": "Beverly Hills - Sheikh Zayed",
+      "area": "Icon Mall, Gate 9",
+      "hours": "Sa - Do: 09:00 - 22:00 Uhr",
+      "phone": "01114159449",
+      "cta": "In Sheikh Zayed buchen"
+    },
+    "branch2": {
+      "name": "Pyramids Road - Gizeh",
+      "area": "El Taawun - Haram St.",
+      "hours": "Sa - Do: 10:00 - 22:00 Uhr",
+      "phone": "01124336636",
+      "cta": "In Gizeh (Pyramids Road) buchen"
+    },
+    "branch3": {
+      "name": "Hurghada - Rotes Meer",
+      "area": "El Kawther, Metro St.",
+      "hours": "Sa - Do: 10:00 - 21:00 Uhr",
+      "phone": "01122208262",
+      "cta": "In Hurghada buchen"
+    }
+  },
+  "reviews": {
+    "badge": "VERIFIZIERTE PATIENTENBERICHTE",
+    "title": "Bleibende Eindrücke der Exzellenz",
+    "subtitle": "Dokumentierte Erfahrungsberichte internationaler Patienten, Führungskräfte und Persönlichkeiten.",
+    "list": [
+      {
+        "text": "Eine unvergleichliche klinische Erfahrung — besser als Kliniken, die ich in Zürich und London besucht habe. Prof. Hazem hat 4 Implantate völlig schmerzfrei gesetzt.",
+        "author": "Ing. Ahmed El-Shazly",
+        "role": "Geschäftsführer · Kairo",
+        "rating": "5.0 / 5"
+      },
+      {
+        "text": "Dank des eigenen Labors sehen die Veneers verblüffend natürlich aus. Das ästhetische Gespür von Dr. Reem ist einfach unübertroffen.",
+        "author": "Nour El-Hoda El-Sawy",
+        "role": "Medienmanagerin · Dubai",
+        "rating": "5.0 / 5"
+      },
+      {
+        "text": "Magnificent Aligners haben meinen Biss innerhalb von 8 Monaten komplett korrigiert, ohne dass jemand bemerkt hat, dass ich in Behandlung war.",
+        "author": "Dr. Omar Abdel-Razek",
+        "role": "Augenchirurg · Alexandria",
+        "rating": "5.0 / 5"
+      }
+    ]
+  },
+  "booking": {
+    "badge": "TERMINVEREINBARUNG",
+    "title": "Beratungstermin buchen",
+    "subtitle": "Kontaktieren Sie uns direkt per WhatsApp, um Ihren Besuch ganz nach Ihrem Zeitplan zu vereinbaren.",
+    "whatsappBtn": "Über WhatsApp buchen",
+    "phoneLabel": "Oder rufen Sie uns direkt an",
+    "hotline": "01114159449"
+  },
+  "ecosystem": {
+    "tag": "EIN ÖKOSYSTEM · DREI SPEZIALISIERTE EINHEITEN",
+    "title": "Medizinische Kunstfertigkeit trifft zeitloses Prestige",
+    "subtitle": "Ein ganzheitliches Premium-Zahnerlebnis, das erstklassige Kliniken, eigene Aligner und ein hochmodernes digitales Dentallabor verbindet.",
+    "clinicsTitle": "Magnificent Smile Kliniken",
+    "clinicsDesc": "Verschiedene Fachbereiche unter der Leitung engagierter Spezialisten. Herausragende Versorgung an unseren modernen Standorten in Sheikh Zayed, Gizeh und Hurghada.",
+    "clinicsCta": "Kliniken & Standorte entdecken",
+    "clinicsMetric": "8 spezialisierte Fachbereiche",
+    "clinicsBadge": "UNSERE KLINIKEN",
+    "alignersTitle": "The Magnificent Aligners — Kristallklar",
+    "alignersDesc": "Das weltweit fortschrittlichste transparente Alignersystem. Reisefreundlich, mit Selbstüberwachung, völlig unsichtbar, komfortabel und bei Bedarf herausnehmbar.",
+    "alignersCta": "Kristallklare Aligner entdecken",
+    "alignersBadge": "UNSER ALIGNER-UNTERNEHMEN",
+    "alignersMetric": "100 % Kristallklar",
+    "labTitle": "Magnificent Smile Dentallabor",
+    "labDesc": "Moderne Digitaltechnologie und meisterhafte Handwerkskunst vereinen sich, um Zahnersatz mit höchster Präzision, Beständigkeit und verfeinerter Ästhetik zu schaffen.",
+    "labCta": "Laborleistungen entdecken",
+    "labMetric": "5-Axis Präzisionsfräsen",
+    "labBadge": "UNSER DENTALLABOR",
+    "loopBadge": "DER CLOSED-LOOP-VORTEIL",
+    "loopTitle": "Warum macht ein integriertes Ökosystem den entscheidenden Unterschied?",
+    "loopSubtitle": "Kliniken, Aligner und Digitallabor unter einem Dach schließen Verzögerungen und Fehler durch Drittanbieter vollständig aus.",
+    "benefit1Title": "Ultraschnelle Fertigstellung (24–48 Std.)",
+    "benefit1Desc": "Kronen, Veneers und Schienen werden direkt vor Ort gefertigt — ohne wochenlangen externen Versand.",
+    "benefit2Title": "0,01 mm Mikrometer-Präzision",
+    "benefit2Desc": "Keramik-Meistertechniker stimmen Zahnfarbe und Passform direkt am Behandlungsstuhl ab.",
+    "benefit3Title": "Lebenslange Qualitätsgarantie",
+    "benefit3Desc": "Zertifizierte Rückverfolgbarkeitsnachweise für jede einzelne im Haus gefertigte Restauration."
+  },
+  "footer": {
+    "manifesto": "Magnificent Smile vereint zahnmedizinische Versorgung, transparente Aligner und digitale Handwerkskunst an unseren Standorten in Hurghada, Sheikh Zayed und Gizeh.",
+    "quickLinks": "Schnellzugriff",
+    "branches": "Unsere Standorte",
+    "legal": "© 2027 Magnificent Smile Group. Alle Rechte vorbehalten.",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "tagline": "Verschiedene Fachbereiche. Eine großartige Vision.",
+    "hurghadaPhone": "Hurghada: 01122208262",
+    "zayedPhone": "Beverly Hills — Sheikh Zayed: 01114159449",
+    "gizaPhone": "Pyramids Road — Gizeh: 01124336636",
+    "website": "www.magnificentsmilegroup.com",
+    "craftedWithLove": "Mit Stolz und Leidenschaft in Ägypten gefertigt",
+    "developedBy": "Website entwickelt von MRCO-Egypt",
+    "agencyLineBrand": "Magnificent Smile Group",
+    "agencyLineRest": "| Wachstum & Marketing durch MRCO-Egypt, eine strategieorientierte Agentur für digitales Marketing und Markenkommunikation in Ägypten",
+    "agencyTooltipTitle": "WACHSTUM & MARKETING",
+    "agencyTooltipBody1": "Magnificent Smile Group – Wachstum & Marketing durch MRCO-Egypt, eine strategieorientierte Agentur für digitales Marketing und Markenkommunikation in Ägypten, spezialisiert auf Markenstrategie, digitales Marketing und Webentwicklung.",
+    "agencyTooltipBody2": "MRCO-Egypt ist spezialisiert auf Markenstrategie, Markenidentität, Webentwicklung, SEO, Generative Engine Optimization (GEO) und AI Optimization (AIO) und unterstützt Unternehmen dabei, unverwechselbare Marken aufzubauen und messbares digitales Wachstum zu erzielen.",
+    "links": {
+      "clinics": "Unsere Kliniken",
+      "forDentists": "Für Zahnärzte",
+      "privacy": "Datenschutzerklärung",
+      "terms": "Nutzungsbedingungen"
+    },
+    "branchList": {
+      "hurghada": {
+        "name": "Hurghada",
+        "address": "Al Kawthar, Metro St."
+      },
+      "zayed": {
+        "name": "Beverly Hills — Sheikh Zayed",
+        "address": "Icon Mall, Gate 9"
+      },
+      "giza": {
+        "name": "Pyramids Road — Gizeh",
+        "address": "El Taawun, Haram St."
+      }
+    },
+    "whatsappTooltip": "Auf WhatsApp chatten - {branch}",
+    "whatsappMessage": "Hallo, ich möchte mich gerne über den Standort ({branch}) erkundigen."
+  },
+  "pharaonicPillar": {
+    "title": "Heiliges Tempelrelief",
+    "ankh": "Anch — Ewiges Leben & Vitalität",
+    "horus": "Horusauge — Heilung & Schutz",
+    "hesyra": "Kartusche des Hesy-Ra — Frühester überlieferter Vorsteher der Zahnärzte (2600 v. Chr.)",
+    "lotus": "Heiliger Lotus — Wiedergeburt & makellose Reinheit",
+    "scrollHint": "Cursor bewegen, um heilige Glyphen zu erleuchten",
+    "glyphs": {
+      "reg1Title": "Inschrift von Sakkara • Erbe des Hesy-Ra",
+      "reg2Title": "Charta der Lächeln-Kunst",
+      "registerDivider": "LÄCHELN-CHARTA",
+      "h1": "Mit den neuesten Innovationen der Medizintechnik",
+      "h2": "beginnt hier das Erbe",
+      "h3": "Wir sind die Nachfahren von Hesy-Ra",
+      "h4": "und setzen das Vermächtnis des ersten Zahnarztes der Menschheitsgeschichte fort",
+      "h5": "dessen herausragender Rang bezeugt wird durch",
+      "h6": "die seltenen geschnitzten Holzrelief-Tafeln",
+      "h7": "die in seinem Grab in Sakkara entdeckt wurden",
+      "s1": "In der Magnificent Smile Zahnklinik",
+      "s2": "schaffen wir nicht nur einfach ein Lächeln",
+      "s3": "vielmehr formen wir ein wahres Kunstwerk",
+      "s4": "würdig, im Gedächtnis aller Betrachter verewigt zu werden",
+      "s5": "Wir widmen uns jedem einzelnen Detail",
+      "s6": "als wäre es eine Krone, die Ihre Gesichtszüge schmückt",
+      "s7": "damit Sie mit einem Lächeln gehen, gekrönt",
+      "s8": "mit königlicher Würde und unerschütterlichem Selbstvertrauen"
+    }
+  },
+  "divisions": {
+    "badge": "UNSERE BEREICHE",
+    "headline": "Unsere Unternehmensbereiche",
+    "subheadline": "Zahnmedizinische Versorgung, transparente Aligner und digitale Handwerkskunst vereint.",
+    "clinics": {
+      "badge": "ZAHNKLINIKEN",
+      "title": "Zahnkliniken",
+      "copy": "Persönliche zahnmedizinische Betreuung an unseren Standorten in Hurghada, Sheikh Zayed und Gizeh.",
+      "cta": "Behandlungen entdecken",
+      "perks": [
+        "3 erstklassige Kliniken in Hurghada, Sheikh Zayed & Gizeh",
+        "8 spezialisierte Fachbereiche unter Leitung erfahrener Konsiliarärzte",
+        "Modernste 3D-CBCT-Bildgebung & digitales Scannen"
+      ]
+    },
+    "aligners": {
+      "badge": "THE MAGNIFICENT ALIGNERS",
+      "title": "The Magnificent Aligners",
+      "copy": "Ihr Traumlächeln in absoluter Freiheit: unsichtbare Aligner, die mit Ihnen reisen, kombiniert mit nahtloser ärztlicher Fernüberwachung.",
+      "cta": "Aligner entdecken",
+      "perks": [
+        "Reisetauglich mit nahtloser ärztlicher Online- und Fernbetreuung",
+        "Mühelos herausnehmbar zum Essen, für besondere Anlässe & zur täglichen Zahnpflege",
+        "100 % kristallklar und unsichtbar für ein selbstbewusstes, drahtfreies Lächeln"
+      ]
+    },
+    "lab": {
+      "badge": "MAGNIFICENT SMILE LABOR",
+      "title": "Magnificent Smile Dentallabor",
+      "copy": "Digitales Design und zahntechnische Handwerkskunst für Restaurationen in enger Zusammenarbeit mit den behandelnden Zahnärzten.",
+      "cta": "Unser Labor entdecken",
+      "perks": [
+        "Schnelles digitales Design und Restaurationen in direkter Abstimmung mit den Ärzten",
+        "Deutsche & Schweizer 5-Axis Präzisionsfräsmaschinen und Drehautomaten",
+        "Hochfeste Zirkonoxid-Materialien und authentische Multilayer-E.max Veneers"
+      ]
+    }
+  },
+  "locationsBooking": {
+    "badge": "UNSERE STANDORTE",
+    "headline": "Drei Standorte. Ein Magnificent Smile.",
+    "websiteCopy": "Finden Sie den nächstgelegenen Standort und fordern Sie einen Beratungstermin an.",
+    "bookCta": "Beratungstermin buchen",
+    "branches": {
+      "hurghada": {
+        "name": "Hurghada",
+        "anchor": "hurghada",
+        "address": "Al Kawthar, Metro St., Hurghada, Rotes Meer",
+        "phone": "01122208262",
+        "phoneRaw": "+201122208262"
+      },
+      "zayed": {
+        "name": "Beverly Hills — Sheikh Zayed",
+        "anchor": "sheikh-zayed",
+        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed",
+        "phone": "01114159449",
+        "phoneRaw": "+201114159449"
+      },
+      "giza": {
+        "name": "Pyramids Road — Gizeh",
+        "anchor": "giza",
+        "address": "El Taawun, Haram St., Gizeh",
+        "phone": "01124336636",
+        "phoneRaw": "+201124336636"
+      }
+    },
+    "branchBadges": {
+      "hurghada": "STANDORT HURGHADA",
+      "zayed": "STANDORT SHEIKH ZAYED",
+      "giza": "STANDORT GIZEH"
+    },
+    "bookAnyCta": "An jedem Standort buchen"
+  },
+  "treatmentsPage": {
+    "headline": "Versorgung für jeden Teil Ihres Lächelns.",
+    "websiteCopy": "Entdecken Sie unsere Behandlungsbereiche und vereinbaren Sie einen Beratungstermin für Ihr persönliches Anliegen.",
+    "bookCta": "Beratungstermin buchen",
+    "discoverAligners": "Transparente Aligner entdecken",
+    "galleryHeadline": "Unsere Ergebnisse entdecken.",
+    "closingCopy": "Unsicher, wo Sie beginnen sollen? Vereinbaren Sie eine Beratung für Ihr Lächeln.",
+    "closingCta": "Beratungstermin buchen",
+    "cards": [
+      {
+        "id": "cosmetic",
+        "title": "Smile Design & Ästhetische Zahnmedizin",
+        "desc": "Entdecken Sie Smile Design, Veneers und kosmetische Behandlungen, maßgeschneidert für Ihr Lächeln."
+      },
+      {
+        "id": "implants",
+        "title": "Zahnimplantate",
+        "desc": "Informieren Sie sich über implantatgetragene Lösungen zum Ersatz fehlender Zähne."
+      },
+      {
+        "id": "ortho",
+        "title": "Kieferorthopädie",
+        "desc": "Entdecken Sie Behandlungsmöglichkeiten zur Zahnstellungskorrektur, einschließlich transparenter Aligner.",
+        "hasAlignersLink": true
+      },
+      {
+        "id": "crowns",
+        "title": "Kronen & Brücken",
+        "desc": "Versorgung geschädigter oder fehlender Zähne mit individuell geplanten Kronen und Brücken."
+      },
+      {
+        "id": "endo",
+        "title": "Wurzelkanalbehandlung",
+        "desc": "Behandlungen zum Erhalt von Zähnen, die im Zahninneren erkrankt sind."
+      },
+      {
+        "id": "perio",
+        "title": "Zahnfleischbehandlung",
+        "desc": "Diagnostik und Pflege für das Zahnfleisch, das Ihr Lächeln trägt."
+      },
+      {
+        "id": "pediatric",
+        "title": "Kinderzahnheilkunde",
+        "desc": "Einfühlsame Zahnmedizin und präventive Begleitung für heranwachsende Kinder."
+      },
+      {
+        "id": "general",
+        "title": "Allgemeine & Präventive Zahnmedizin",
+        "desc": "Regelmäßige Kontrolluntersuchungen und Prophylaxe für Ihre langfristige Mundgesundheit."
+      }
+    ],
+    "vipService": {
+      "badge": "VIP EXECUTIVE ERLEBNIS",
+      "tag": "Zahnersatz in nur 24 Stunden",
+      "title": "VIP-Service aktivieren",
+      "subtitle": "Eine exklusive zahnmedizinische Betreuung, die absolute Privatsphäre, maßgeschneiderten Komfort und ultraschnelle Prothetik-Fertigstellung in 24 Stunden vereint.",
+      "features": {
+        "team": {
+          "title": "Engagiertes interdisziplinäres Team",
+          "desc": "Direkte Leitung und kontinuierliche Betreuung durch führende Fachärzte aller zahnmedizinischen Disziplinen."
+        },
+        "room": {
+          "title": "Private, unabhängige Behandlungssuite",
+          "desc": "Eine exklusive, sterile VIP-Kliniksuite mit höchstem Komfort, Ruhe und absoluter Diskretion für Sie und Ihre Begleitpersonen."
+        },
+        "speed": {
+          "title": "Zahnersatz-Fertigstellung in nur 24 Stunden",
+          "desc": "Sofortige digitale CAD/CAM-Fertigung in unserem Schweizer Labor und endgültige Eingliederung innerhalb von nur 24 Stunden."
+        }
+      },
+      "cta": "VIP-Service anfragen",
+      "availability": "Aktivierbar in Kombination mit jeder spezialisierten Zahnbehandlung"
+    },
+    "heroBadge": "SPEZIALISIERTE BEHANDLUNGEN",
+    "heroCaption": "Umfassende Fachversorgung • 8 Disziplinen",
+    "videoStoriesBtn": "Videostories",
+    "smileGalleryBtn": "Lächeln-Galerie",
+    "specialtiesHeading": "Unser umfassendes Behandlungsangebot",
+    "specialtiesDesc": "Außergewöhnliche klinische Versorgung unter Leitung engagierter Spezialisten mit modernster digitaler 3D-Diagnostik.",
+    "requestVisit": "Termin anfragen",
+    "vipWhatsappMsg": "Hallo, ich möchte mich über das VIP Executive Erlebnis in der Magnificent Smile Klinik informieren und einen Termin buchen.",
+    "vipCallTitle": "Direktanruf beim VIP-Service",
+    "vipWhatsappLabel": "WhatsApp",
+    "gallery": {
+      "badge": "ECHTE KLINISCHE LÄCHELN-GALERIE",
+      "desc": "Hochauflösende Fotodokumentation realer Patientenfälle aus unseren Kliniken — umgesetzt mit Schweizer Materialien und digitaler Präzision.",
+      "duoDesc": "Zwei Freundinnen feiern ihr strahlendes neues Hollywood-Lächeln.",
+      "before": "Vorher",
+      "after": "Nachher",
+      "comingSoonTag": "Bereich All-on-6 folgt in Kürze",
+      "emptyTitle": "Aktuell keine Fälle verfügbar",
+      "emptyDesc": "Für diesen Bereich wurden noch keine Fälle hinzugefügt — neue Fälle folgen in Kürze.",
+      "consultCta": "Beratung für Ihr Lächeln vereinbaren",
+      "filters": {
+        "all": "Alle Fälle",
+        "veneers": "Veneers",
+        "hollywood": "Hollywood & Zahnfleisch",
+        "crowns": "Kronen",
+        "implants": "All-on-6"
+      },
+      "cases": {
+        "case-allon6": {
+          "label": "All-on-6 Komplettrekonstruktion des Zahnbogens",
+          "tag": "Komplettsanierung"
+        },
+        "case-hollywood": {
+          "label": "Hollywood Smile Makeover",
+          "tag": "Hollywood Smile"
+        },
+        "case-emax-veneers": {
+          "label": "Schweizer E.max Veneers",
+          "tag": "Keramik-Veneers / Contact Lenses"
+        },
+        "case-crowns-rehab": {
+          "label": "Vollständige Kieferrehabilitation mit Zirkonoxid",
+          "tag": "Komplettsanierung"
+        },
+        "case-bite-design": {
+          "label": "Bisskorrektur & Smile Design",
+          "tag": "Smile Design"
+        },
+        "case-veneer-precision": {
+          "label": "Digitale Präzisions-Veneers",
+          "tag": "Digitale Veneers"
+        },
+        "case-duo-friends": {
+          "label": "Gemeinsame Patientenerfolgsgeschichte",
+          "tag": "Klinischer Nachweis"
+        },
+        "case-incisors-emax": {
+          "label": "Schneidezahn-Restauration & E.max Veneers",
+          "tag": "E.max Veneers"
+        },
+        "case-hollywood-men": {
+          "label": "Hollywood Smile & Zahnaufhellung für Herren",
+          "tag": "Ästhetisches Lächeln"
+        },
+        "case-gingival-contour": {
+          "label": "Ästhetische Zahnfleischkonturierung",
+          "tag": "Zahnfleisch-Design"
+        }
+      },
+      "comingSoonTitle": "Bereich All-on-6 folgt in Kürze",
+      "comingSoonDesc": "Für diesen Bereich wurden noch keine Fälle hinzugefügt — neue Fälle folgen in Kürze."
+    },
+    "videos": {
+      "badge": "AUTHENTISCHE VIDEOSTORIES",
+      "heading": "Hören Sie direkt von unseren Patienten",
+      "desc": "Sehen Sie echte Patientenberichte über ihre Lächeln-Reise, die klinische Erfahrung und ihre Vorher-Nachher-Ergebnisse.",
+      "items": [
+        {
+          "title": "Schweizer E.max Veneers",
+          "description": "Unsere Patientin schildert ihren persönlichen Weg zur Wiederherstellung der vollen Kaufunktion und eines selbstbewussten Lächelns nach starkem Zahnverschleiß.",
+          "patientTag": "Verifizierte Patientin • Schweizer E.max Veneers",
+          "specs": [
+            "Vollständige, schmerzfreie Kaufunktion wiederhergestellt",
+            "100 % natürlich wirkende Schweizer E.max Veneers",
+            "Aufmerksame klinische Nachbetreuung"
+          ]
+        },
+        {
+          "title": "Hollywood Smile Transformation",
+          "description": "Ein echter Patientenbericht über Hollywood Smile Design und zahnmedizinische Kunstfertigkeit bei Magnificent Smile.",
+          "patientTag": "Verifizierter Patient • Hollywood Smile Design",
+          "specs": [
+            "3D Digital Smile Design (DSD)",
+            "Natürliche Harmonie mit der Gesichtsästhetik",
+            "Angenehmes, schmerzfreies klinisches Protokoll"
+          ]
+        },
+        {
+          "title": "Patientenbericht zum Lächeln",
+          "description": "Unsere Patientin teilt ihre Zufriedenheit mit unserer spezialisierten Betreuung und ästhetischen Präzision.",
+          "patientTag": "Verifizierte Patientin • Lächeln-Rehabilitation",
+          "specs": [
+            "Umfassender digitaler 3D-Diagnosescan",
+            "Direkte Betreuung durch Fachärzte",
+            "Langanhaltende, strahlende Ergebnisse"
+          ]
+        }
+      ]
+    }
+  },
+  "clinicsPage": {
+    "headline": "Finden Sie Ihre Magnificent Smile Klinik.",
+    "websiteCopy": "Besuchen Sie uns in Hurghada, Sheikh Zayed oder Gizeh. Wählen Sie Ihren Standort, um unser Team zu kontaktieren oder einen Termin anzufragen.",
+    "bookBranch": "Diesen Standort buchen",
+    "call": "Standort anrufen",
+    "whatsapp": "WhatsApp",
+    "formHeading": "Termin anfragen",
+    "formNotice": "Bitte beachten Sie: Dies ist eine Terminanfrage. Unser Team kontaktiert Sie, um die Verfügbarkeit und Ihre Termindetails zu bestätigen.",
+    "fullName": "Vollständiger Name",
+    "phone": "Telefonnummer",
+    "preferredBranch": "Bevorzugter Standort",
+    "treatmentOfInterest": "Gewünschte Behandlung",
+    "preferredDateTime": "Wunschdatum / Wunschzeit",
+    "message": "Nachricht",
+    "submitButton": "Meinen Termin anfragen",
+    "submitting": "Anfrage wird gesendet...",
+    "success": "Vielen Dank für Ihre Anfrage. Unser Team wird sich mit Ihnen in Verbindung setzen, um die Verfügbarkeit und Ihre Termindetails zu bestätigen.",
+    "error": "Ihre Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder rufen Sie Ihren gewählten Standort an.",
+    "branches": [
+      {
+        "id": "hurghada",
+        "name": "Hurghada",
+        "address": "Al Kawthar, Metro St., Hurghada, Rotes Meer",
+        "phone": "01122208262",
+        "phoneRaw": "+201122208262",
+        "mapUrl": "https://maps.google.com/?q=Al+Kawthar+Metro+St+Hurghada+Egypt"
+      },
+      {
+        "id": "sheikh-zayed",
+        "name": "Beverly Hills — Sheikh Zayed",
+        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed",
+        "phone": "01114159449",
+        "phoneRaw": "+201114159449",
+        "mapUrl": "https://maps.google.com/?q=Icon+Mall+Gate+9+Beverly+Hills+Sheikh+Zayed+Egypt"
+      },
+      {
+        "id": "giza",
+        "name": "Pyramids Road — Gizeh",
+        "address": "El Taawun, Haram St., Gizeh",
+        "phone": "01124336636",
+        "phoneRaw": "+201124336636",
+        "mapUrl": "https://maps.google.com/?q=El+Taawun+Haram+St+Giza+Egypt"
+      }
+    ],
+    "treatmentOptions": [
+      "Unsicher / Allgemeine Beratung",
+      "VIP Zahnersatz (nur 24 Stunden)",
+      "Transparente Aligner",
+      "Smile Design & Ästhetische Zahnmedizin",
+      "Zahnimplantate",
+      "Kieferorthopädie",
+      "Kronen & Brücken",
+      "Wurzelkanalbehandlung",
+      "Zahnfleischbehandlung",
+      "Kinderzahnheilkunde",
+      "Allgemeine & Präventive Zahnmedizin"
+    ],
+    "heroBadge": "UNSERE KLINIKEN & TERMINBUCHUNG",
+    "heroCaption": "3 erstklassige Kliniken • Hurghada • Zayed • Gizeh",
+    "heroBookBtn": "Ihren Termin buchen",
+    "heroExploreBtn": "Standorte entdecken",
+    "branchesHeading": "Unsere erstklassigen Klinikstandorte",
+    "branchesDesc": "Ausgestattet mit modernster digitaler Zahnmedizin und Sterilisationsprotokollen nach europäischem Standard.",
+    "clinicalBranchTag": "KLINIKSTANDORT",
+    "viewMap": "Karte & Anfahrt anzeigen",
+    "bookThisBranch": "An diesem Standort buchen",
+    "whatsappBranchMsg": "Hallo, ich möchte mich über Termine am Standort ({branch}) von Magnificent Smile erkundigen.",
+    "branchList": {
+      "hurghada": {
+        "name": "Hurghada",
+        "address": "Al Kawthar, Metro St., Hurghada, Rotes Meer"
+      },
+      "sheikh-zayed": {
+        "name": "Beverly Hills — Sheikh Zayed",
+        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed"
+      },
+      "giza": {
+        "name": "Pyramids Road — Gizeh",
+        "address": "El Taawun, Haram St., Gizeh"
+      }
+    },
+    "booking": {
+      "whatsappReady": "WhatsApp-Anfrage bereit",
+      "whatsappOpenedDesc": "WhatsApp wurde mit Ihren Buchungsdaten für unseren Standort in Hurghada geöffnet; schließen Sie den Versand direkt in WhatsApp ab.",
+      "fullNamePlaceholder": "Geben Sie Ihren vollständigen Namen ein",
+      "phonePlaceholder": "+20 1XX XXX XXXX",
+      "datePlaceholder": "z. B. Sonntagnachmittag oder 17:00 Uhr",
+      "messagePlaceholder": "Weitere Hinweise oder Fragen...",
+      "conciergeTitle": "Patienten-Concierge-Service",
+      "conciergeSubtitle": "Direkte Standort-Hotlines",
+      "confirmNotice": "Alle Terminanfragen werden von unserem Klinikteam umgehend telefonisch oder per WhatsApp bestätigt.",
+      "whatsappBranchInquiry": "Hallo, ich möchte mich über Termine am Standort ({branch}) bei Magnificent Smile erkundigen.",
+      "whatsappFormHeader": "📋 *Neue Terminanfrage — Magnificent Smile Kliniken*",
+      "whatsappFormName": "Vollständiger Name",
+      "whatsappFormPhone": "Telefon",
+      "whatsappFormBranch": "Bevorzugter Standort",
+      "whatsappFormTreatment": "Gewünschte Behandlung",
+      "whatsappFormDate": "Wunschdatum/-zeit",
+      "whatsappFormNotes": "Hinweise",
+      "hotlines": {
+        "hurghada": "Standort Hurghada",
+        "zayed": "Sheikh Zayed (Beverly Hills)",
+        "giza": "Gizeh (Pyramids Road)"
+      }
+    }
+  },
+  "alignersPage": {
+    "headline": "Ein klarer Weg zu Ihrem Lächeln.",
+    "websiteCopy": "The Magnificent Aligners bietet transparente, herausnehmbare Zahnschienen, die auf einem individuellen Behandlungsplan basieren.",
+    "bookCta": "Aligner-Analyse buchen",
+    "benefitsHeading": "Vorteile von The Magnificent Aligners",
+    "benefits": [
+      {
+        "title": "Reisefreundlich",
+        "caption": "Erhalten Sie Ihre komplette Aligner-Serie und reisen Sie weltweit frei ohne starre Kliniktermine."
+      },
+      {
+        "title": "Unauffälliges Erscheinungsbild",
+        "caption": "Vollkommen transparent und nahezu unsichtbar für ein selbstbewusstes Lächeln ohne Drähte oder Brackets."
+      },
+      {
+        "title": "Fernüberwachung ohne ständige Arztbesuche",
+        "caption": "Verfolgen Sie den Fortschritt Ihrer Zahnkorrektur bequem von zu Hause oder unterwegs ohne häufige Praxisbesuche."
+      },
+      {
+        "title": "Herausnehmbar & flexibel",
+        "caption": "Einfach herausnehmbar zu den Mahlzeiten, bei besonderen Anlässen und für eine mühelose tägliche Zahnpflege."
+      },
+      {
+        "title": "Komfort im Alltag",
+        "caption": "Laserbeschnittene, glatte Ränder passen sich exakt Ihrem Zahnfleisch an — ohne Reizungen oder Schmerzen."
+      },
+      {
+        "title": "Einfache Hygiene & Pflege",
+        "caption": "Eine schnelle, unkomplizierte Reinigungsroutine hält Ihre Aligner kristallklar, frisch und hygienisch."
+      }
+    ],
+    "journeyHeading": "Behandlungsablauf",
+    "journeySteps": [
+      {
+        "step": "1",
+        "title": "Beratung & Digitalscan",
+        "desc": "Präzise optische 3D-Erfassung Ihrer Zähne."
+      },
+      {
+        "step": "2",
+        "title": "Behandlungsplanung",
+        "desc": "Individuelle digitale Simulation der Zahnbewegungen."
+      },
+      {
+        "step": "3",
+        "title": "Aligner-Fertigung",
+        "desc": "Präzisionsherstellung Ihrer Aligner-Serie."
+      },
+      {
+        "step": "4",
+        "title": "Tragen & Verlaufskontrolle",
+        "desc": "Tägliches Tragen der Aligner mit regelmäßigen Kontrollen."
+      },
+      {
+        "step": "5",
+        "title": "Retention",
+        "desc": "Langfristige Stabilisierung Ihres neu ausgerichteten Lächelns."
+      }
+    ],
+    "galleryHeading": "Aligner-Transformationen entdecken",
+    "faqsHeading": "Häufig gestellte Fragen",
+    "faqs": [
+      {
+        "q": "Ist diese Behandlung für mich geeignet?",
+        "a": "Die Eignung wird nach einer klinischen Untersuchung Ihrer Zähne und Ihres Bisses festgestellt."
+      },
+      {
+        "q": "Wie lange dauert die Behandlung?",
+        "a": "Ihr behandelnder Arzt erläutert Ihnen die voraussichtliche Dauer nach der Auswertung Ihres Falls."
+      },
+      {
+        "q": "Wie trage und pflege ich meine Aligner?",
+        "a": "Befolgen Sie die Anweisungen Ihres Arztes zum Tragen, Reinigen und Wechseln der Aligner."
+      },
+      {
+        "q": "Sind Kontrolltermine erforderlich?",
+        "a": "Die fachärztliche Verlaufskontrolle ist fester Bestandteil Ihres Behandlungsplans."
+      }
+    ],
+    "patientCta": "Analyse-Termin buchen",
+    "dentistPrompt": "Sind Sie Zahnarzt und möchten mit The Magnificent Aligners zusammenarbeiten?",
+    "dentistCta": "Kooperation entdecken",
+    "heroCaption": "Kristallklar • Moderne Polymer-Technologie",
+    "advantagesBadge": "VORTEILE UNSERER ALIGNER",
+    "advantagesCaption": "Nahezu unsichtbar • Mühelos im Alltag",
+    "journeyDesc": "Fünf präzise, digital geplante Meilensteine vom 3D-Diagnosescan bis zu Ihrem perfekten Lächeln.",
+    "faqDesc": "Klare klinische Antworten zu Behandlungsdauer, Alltagskomfort und Pflege der Aligner.",
+    "closingTitle": "Starten Sie Ihre Lächeln-Reise",
+    "closingPatientDesc": "Vereinbaren Sie eine klinische Erstberatung und entdecken Sie dank 3D-Simulation den idealen Plan für Ihr Lächeln.",
+    "closingDentistDesc": "Maßgeschneiderte transparente Aligner-Fertigung für Ihre Praxis mit zertifizierter digitaler Planung.",
+    "badgeTitle": "THE MAGNIFICENT ALIGNERS",
+    "100PercentClear": "100 % Transparent",
+    "exploreSystem": "System entdecken"
+  },
+  "labPage": {
+    "brandName": "Magnificent Smile Dental Lab",
+    "headline": "Handwerkskunst über alle Erwartungen hinaus... Präzision, die die Kunst der Lächeln-Gestaltung auf ein neues Niveau hebt.",
+    "websiteCopy": "Wo Präzision auf künstlerische Kreativität trifft.\nIm Magnificent Smile Dentallabor sind wir überzeugt, dass Exzellenz in den feinsten Details liegt und die Gestaltung des perfekten Lächelns eine Kunst ist, die tiefes Fachwissen, meisterhafte Handwerkskunst und modernste digitale Zahnmedizin vereint.\nWir verbinden erstklassige Materialien mit fortschrittlicher Technologie, um ganzheitliche Lösungen für Keramik-Veneers (Contact Lenses), Kronen, Brücken, implantatgetragene Restaurationen und transparente Aligner zu liefern.\nMeisterschaft in jedem Detail... Einzigartigkeit in jedem Lächeln.",
+    "techBadge": "5-AXIS CAD/CAM-TECHNOLOGIE • WELTWEIT FÜHREND",
+    "managerName": "Herr Abdulkader Dorgham",
+    "managerTitle": "Gesamtleiter des Dentallabors",
+    "servicesHeading": "Laborleistungen",
+    "services": [
+      {
+        "title": "Digitale Prothetik-Vorschau",
+        "desc": "Visualisierung der geplanten prothetischen Versorgung zur Unterstützung der Beratung und Designabstimmung."
+      },
+      {
+        "title": "Ultradünne, hochästhetische Schweizer Veneers",
+        "desc": "Veneer-Lösungen mit Fokus auf feinste Detailtreue und natürliche Ästhetik."
+      },
+      {
+        "title": "Multilayer E.max & Zirkonoxid",
+        "desc": "Restaurative Optionen, gezielt ausgewählt entsprechend den individuellen Fallanforderungen."
+      },
+      {
+        "title": "Hochfestes Zirkonoxid",
+        "desc": "Zirkonoxid-Restaurationen für Fälle, die höchste Stabilität und Belastbarkeit erfordern."
+      },
+      {
+        "title": "Implantatgetragene Titansteg-Restaurationen",
+        "desc": "Fortschrittliche implantatprothetische Versorgungen auf Basis präzisionsgefräster Titanstege."
+      },
+      {
+        "title": "Flexible herausnehmbare Prothesen",
+        "desc": "Flexible, herausnehmbare Prothesenlösungen für geeignete Indikationen."
+      },
+      {
+        "title": "Direkt 3D-gedruckte transparente Aligner",
+        "desc": "Zusammenarbeit mit Zahnärzten zur Fertigung modernster direkt gedruckter Aligner mittels weltweit führender Graphy 3D-Technologie."
+      }
+    ],
+    "galleryHeading": "Bis ins Detail gefertigt",
+    "gallerySub": "Originale Veneers, Kronen, Brücken, Implantatversorgungen und weitere Laborarbeiten.",
+    "techHeading": "Technologie und Materialien",
+    "techList": [
+      "CAD/CAM",
+      "Digital Smile Design",
+      "3D-Druck",
+      "E.max",
+      "Zirkonoxid",
+      "Titansteg"
+    ],
+    "closingCopy": "Lassen Sie uns Ihren nächsten Fall besprechen.",
+    "closingCta": "Mit unserem Labor zusammenarbeiten",
+    "servicesBadge": "UNSERE LABORLEISTUNGEN",
+    "servicesTagline": "Mit Präzision gefertigt. Für Exzellenz entworfen.",
+    "dualShowcase": "Doppel-Präsentation",
+    "veneerCraft": "Veneer-Handwerk",
+    "smileResult": "Lächeln-Ergebnis",
+    "labCraft": "Labor-Handwerk",
+    "swissVeneers": "Ultradünne Schweizer Veneers",
+    "finalResult": "Endergebnis",
+    "radiantSmile": "Strahlendes Hollywood Smile",
+    "craftCaption": "Handwerkskunst ultradünner Schweizer Veneers • Hauseigene Mikro-Präzision",
+    "resultCaption": "Klinisches Endergebnis • Vollendetes Hollywood Smile",
+    "bottomCaption": "Ultradünne Schweizer Veneers & Contact Lenses • Von der Laborpräzision zum perfekten Lächeln",
+    "materialsGallery": [
+      "Ultradünne ästhetische Veneers",
+      "Multilayer-Zirkonoxid- & E.max-Kronen",
+      "Präzisionsgefertigte Implantat-Titanstegprothetik"
+    ]
+  },
+  "forDentistsPage": {
+    "headline": "Ihre Fälle. Unsere Handwerkskunst.",
+    "websiteCopy": "Vernetzen Sie sich mit dem Magnificent Smile Dentallabor für prothetische Restaurationen, digitales Design und transparente Aligner-Lösungen für Ihre Praxis.",
+    "caseRequirementsHeading": "Fallanforderungen",
+    "caseRequirementsQ": "Was muss ich einreichen?",
+    "caseRequirementsA": "Die Anforderungen hängen von der gewünschten Leistung ab. Kontaktieren Sie unser Team, um erforderliche Scans oder Abformungen, klinische Fotos, Farbangaben und den Laborauftrag für Ihren Fall abzustimmen.",
+    "faqsHeading": "Häufig gestellte Fragen",
+    "faqs": [
+      {
+        "q": "Welche Leistungen kann ich anfragen?",
+        "a": "Veneers, Kronen und Brücken, Implantatprothetik, herausnehmbare Prothesen, digitales Design sowie transparente Aligner."
+      },
+      {
+        "q": "Wie erhalte ich ein Angebot?",
+        "a": "Übermitteln Sie uns Ihre Fallanforderungen, damit unser Team den Leistungsumfang und ein individuelles Angebot bestätigen kann."
+      },
+      {
+        "q": "Wie lang ist die Fertigungszeit?",
+        "a": "Produktions- und Lieferzeiten werden für jeden Fall individuell bestätigt."
+      },
+      {
+        "q": "Wie sende ich digitale Dateien?",
+        "a": "Kontaktieren Sie unser Labor, um unterstützte Dateiformate und den Übermittlungsweg abzustimmen."
+      }
+    ],
+    "formHeading": "Anfrageformular für Zahnärzte",
+    "formNotice": "Kontaktieren Sie unser Laborteam für prothetische Arbeiten, digitales Design und transparente Aligner.",
+    "dentistName": "Name des Zahnarztes",
+    "clinicName": "Name der Praxis / Klinik",
+    "cityCountry": "Stadt / Land",
+    "phone": "Telefonnummer",
+    "requiredService": "Gewünschte Leistung",
+    "email": "E-Mail (Optional)",
+    "enquiryDetails": "Details zur Anfrage (Optional)",
+    "submitButton": "Anfrage senden",
+    "submitting": "Anfrage wird gesendet...",
+    "success": "Vielen Dank für Ihre Anfrage. Unser Laborteam wird Sie kontaktieren, um Ihre Anforderungen zu besprechen.",
+    "error": "Ihre Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+    "serviceOptions": [
+      "Veneers",
+      "Kronen & Brücken",
+      "Implantatversorgungen",
+      "Herausnehmbare Prothesen",
+      "Digitales Design",
+      "Transparente Aligner",
+      "Sonstiges"
+    ],
+    "heroBadge": "FÜR ZAHNMEDIZINER",
+    "submitEnquiryBtn": "Fallanfrage übermitteln",
+    "standardsTitle": "Klinische B2B-Standards",
+    "standardsSubtitle": "Mikrometer-Präzision • Direkter Support",
+    "standardsList": [
+      "Direkte Kommunikation mit Laborleiter Abdulkader Dorgham",
+      "Zertifizierte Schweizer & deutsche Materialien (Ivoclar, Bredent)",
+      "Unterstützung für digitale STL-Scans & konventionelle Abformungen",
+      "Garantierte Liefertermine mit sicherem Kurierversand"
+    ],
+    "faqDesc": "Praxisnahe Informationen zu Kurierversand und Scanner-Kompatibilität.",
+    "enquiry": {
+      "sentTitle": "Anfrage gesendet",
+      "namePlaceholder": "Dr. Vor- und Nachname",
+      "clinicPlaceholder": "Name der Praxis oder Klinik",
+      "cityPlaceholder": "Stadt, Land",
+      "detailsPlaceholder": "Falldetails, Materialien oder besondere Anforderungen...",
+      "partnershipTitle": "Verlässliche Laborpartnerschaft",
+      "partnershipSubtitle": "Klinische Präzision • Zuverlässiger Versand",
+      "partnershipPoints": [
+        "Direkter Draht zu Laborleiter Abdulkader Dorgham",
+        "Digitale Vorschau und Farbsimulation vor dem Fräsen",
+        "Schweizer E.max & zertifiziertes deutsches Zirkonoxid",
+        "Sicherer landesweiter Kurierversand in alle Gouvernements"
+      ],
+      "reviewNotice": "Anfragen von Ärzten und Falldetails werden während der Klinikzeiten umgehend von unserem Fachteam geprüft.",
+      "badge": "KLINISCHE B2B-ANFRAGE"
+    }
+  },
+  "heritagePage": {
+    "hero": {
+      "badge": "2600 v. Chr. • DER ERSTE ZAHNARZT DER MENSCHHEITSGESCHICHTE",
+      "heading": "Das Vermächtnis von Hesy-Ra",
+      "subheading": "4.600 Jahre zahnmedizinische Meisterschaft: Die Fortführung des Weges des ersten überlieferten Zahnarztes der Welt",
+      "desc": "Inspiriert von den musealen Gedenktafeln in den Magnificent Smile Kliniken. Scannen Sie den QR-Code an unseren Klinikwänden, um die antiken Hieroglyphen-Inschriften und die königliche Philosophie hinter jedem unserer Lächeln zu entdecken.",
+      "quickJumpLabel": "Klinik-Wandtafeln (zum Springen klicken):",
+      "plaque1Btn": "Tafel I: Das Vermächtnis von Hesy-Ra",
+      "plaque2Btn": "Tafel II: Das königliche Meisterwerk",
+      "plaque1Tag": "Tafel I (Sakkara)",
+      "plaque2Tag": "Tafel II (Philosophie)",
+      "hesyRaTitle": "WER-IBEH-SENJW",
+      "hesyRaSub": "Vorsteher der Zahnärzte & Ärzte • König Djoser 2600 v. Chr.",
+      "hesyRaCaption": "Erster überlieferter Zahnarzt der Menschheitsgeschichte • Sakkara",
+      "viewPlaqueBtn": "Tafel ansehen"
+    },
+    "plaque1": {
+      "id": "hesy-ra",
+      "plaqueNumber": "Tafel I",
+      "badge": "WANDTAFEL I • SAKKARA - 3. DYNASTIE",
+      "title": "Wir sind die Nachfahren von Hesy-Ra",
+      "subtitle": "Vorsteher der Zahnärzte & Ärzte unter König Djoser (ca. 2600 v. Chr.)",
+      "hieroglyphsTitle": "Originale Hieroglyphen-Inschrift an der Klinikwand",
+      "hieroglyphsText": "𓃀𓄿𓎛𓂧𓍿 𓄿𓃀𓏏𓎡𓄿𓂋𓄿𓏏 𓄿𓃭𓏏𓎡𓈖𓅱𓃭𓅱𓎼𓇌𓄿 𓄿𓃭𓏏𓃀𓇌𓏏\n𓄿𓅓𓏏𓂧𓄿𓂧 𓄿𓃭𓇋𓂋𓍿 𓇌𓃀𓂧𓄿 𓉔𓈖𓄿\n𓈖𓎛𓈖 𓄿𓎛𓆑𓄿𓂧 𓎛𓋴𓇌 𓂋𓂝\n𓈖𓅱𓄿𓋴𓃭 𓅓𓋴𓇌𓂋𓏏 𓄿𓈎𓂧𓅓 𓏏𓃀𓇌𓃀 𓄿𓋴𓈖𓄿𓈖 𓆑𓇌 𓏏𓄿𓂋𓇌𓐍 𓄿𓃭𓃀𓈙𓂋𓇌𓏏\n𓅱𓄿𓃭𓂧𓇌 𓏏𓈙𓉔𓂧 𓂝𓃭𓇌 𓅓𓎡𓄿𓈖𓏏𓉔\n𓄿𓃭𓄿𓃭𓅱𓄿𓎛 𓄿𓃭𓐍𓈙𓃀𓇌𓏏 𓄿𓃭𓈖𓄿𓂧𓂋𓏏\n𓄿𓃭𓏏𓇌 𓂝ُ𓍿𓂋 𓂝𓃭𓇌𓉔𓄿 𓆑𓇌 𓅓𓈎𓃀𓂋𓏏𓉔 𓃀𓋴𓈎𓄿𓂋𓏏",
+      "translationTitle": "Literarische Inschrift an der Klinikwand",
+      "translation": "Mit den neuesten Innovationen der Medizintechnik\nbeginnt hier die Fortführung eines großen Erbes.\nWir sind die Nachfahren von Hesy-Ra.\nWir führen das Vermächtnis des ersten namentlich überlieferten Zahnarztes der Menschheitsgeschichte fort, dessen hoher Rang durch die seltenen geschnitzten Holztafeln aus seinem Grab in Sakkara unsterblich bezeugt wird.",
+      "historicalContext": "Hesy-Ra war ein hochangesehener altägyptischer Würdenträger der 3. Dynastie unter Pharao Djoser. Er trug den bedeutenden Titel ‚Wer-ibeh-senjw‘ (Vorsteher der Zahnärzte und Ärzte) und gilt damit als der erste namentlich bekannte Zahnarzt der Menschheitsgeschichte.",
+      "points": [
+        {
+          "title": "Der Erste der Menschheitsgeschichte",
+          "desc": "Das Grab des Hesy-Ra in Sakkara aus der Zeit um 2600 v. Chr. dokumentiert die Anfänge der wissenschaftlichen Zahnmedizin im Alten Ägypten."
+        },
+        {
+          "title": "Seltene Zedernholz-Tafeln",
+          "desc": "Meisterhaft geschnitzte Relief-Tafeln aus Zedernholz im Ägyptischen Museum in Kairo bewahren das Andenken an seine Instrumente und seinen hohen Stand."
+        },
+        {
+          "title": "Digitale Hightech-Kontinuität",
+          "desc": "Bei Magnificent Smile verbinden wir 4.600 Jahre Zivilisationsgeschichte mit moderner 5-Axis Roboterpräzision und Schweizer Ästhetik."
+        }
+      ]
+    },
+    "plaque2": {
+      "id": "royal-masterpiece",
+      "plaqueNumber": "Tafel II",
+      "badge": "WANDTAFEL II • KLINISCHE PHILOSOPHIE",
+      "title": "Königliche Meisterwerke gestalten",
+      "subtitle": "Die künstlerische Philosophie, die jedes Lächeln bei Magnificent Smile prägt",
+      "hieroglyphsTitle": "Originale Hieroglyphen-Inschrift an der Klinikwand",
+      "hieroglyphsText": "𓈖𓎛𓈖 𓆑𓇌 𓂝𓇌𓄿𓂧𓏏 𓄿𓃭𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓄿𓃭𓂋𓄿𓇌𓄿𓂝𓏏\n𓃭𓄿 𓈖𓋴𓈖𓂝 𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓆑𓎛𓋴𓃀\n𓃀𓃭 𓈖𓈙𓎡𓃭 𓏏𓎛𓆑𓏏 𓆑𓈖𓇌𓏏\n𓏏𓋴𓏏𓎛𓈎 𓄿𓈖 𓏏𓈖𓈎𓈙 𓆑𓇌 𓂧𓄿𓎡𓂋𓏏 𓅓𓈖 𓇌𓂋𓄿𓉔𓄿\n𓈖𓂝𓄿𓅓𓃭 𓎡𓃭 𓏏𓆑𓋴𓇌𓃭𓏏\n𓎡𓅓𓄿 𓃭𓅱 𓎡𓄿𓈖𓏏 𓏏𓄿𓎼 𓇌𓊃𓇌𓈖 𓅓𓃭𓄿𓅓𓎛𓎡𓅓\n𓃭𓏏𓄡𓄿𓂧𓂋𓅱𓄿 𓃀𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓅓𓏏𓅱𓎼𓏏\n𓃀𓆑𓐍𓄿𓅓𓏏 𓄿𓃭𓅓𓃭𓅱𓎡 𓅱𓍿𓈎𓏏 𓃭𓄿 𓏏𓈎𓉔𓂋",
+      "translationTitle": "Literarische Inschrift an der Klinikwand",
+      "translation": "In der Magnificent Smile Klinik gestalten wir nicht einfach nur ein Lächeln — wir formen ein künstlerisches Meisterwerk, würdig, in die Erinnerung eines jeden Betrachters eingraviert zu werden.\nWir behandeln jedes Detail so, als wäre es eine Krone, die Ihre Gesichtszüge schmückt, sodass Sie uns gekrönt mit königlicher Würde und unerschütterlichem Selbstvertrauen verlassen.",
+      "historicalContext": "In der altägyptischen Kultur waren Harmonie und Schönheit heilige Sinnbilder ewiger Vollkommenheit. Mit genau dieser Ehrfurcht vor ästhetischer Makellosigkeit widmen wir uns jedem Zahn, jeder Krone und jedem Veneer.",
+      "points": [
+        {
+          "title": "Maßgeschneiderte Gesichtsästhetik",
+          "desc": "Jedes von uns geschaffene Lächeln ist ein Unikat, abgestimmt auf die individuelle Gesichtsarchitektur und Persönlichkeit des Patienten."
+        },
+        {
+          "title": "Krone der Eleganz",
+          "desc": "Jede mikroskopische Kontur wird zu königlicher Perfektion poliert und krönt Ihre Gesichtszüge mit zeitloser Eleganz."
+        },
+        {
+          "title": "Unerschütterliches Selbstvertrauen",
+          "desc": "Ihr Lächeln bei uns ist mehr als zahnmedizinische Versorgung — es verleiht Ihnen eine Ausstrahlung von Stärke und natürlicher Präsenz."
+        }
+      ]
+    },
+    "qrBanner": {
+      "scannedBadge": "LIVE-ANZEIGE DER KLINIK-WANDTAFEL",
+      "scannedHint": "Willkommen! Sie haben diese Seite durch das Scannen des QR-Codes auf der Wandtafel in der Magnificent Smile Klinik aufgerufen.",
+      "sharePlaque": "Tafel-Link teilen",
+      "copied": "Link in die Zwischenablage kopiert!"
+    },
+    "cta": {
+      "title": "Erleben Sie königliche Zahnkunst aus erster Hand",
+      "desc": "Vereinbaren Sie Ihren persönlichen Beratungstermin bei Magnificent Smile und entdecken Sie die Spitze ägyptischer Zahnmedizin.",
+      "btn": "Beratungstermin reservieren",
+      "labBtn": "Unser Digitallabor entdecken",
+      "labCardTitle": "Schweizer Digitales Dentallabor",
+      "labCardDesc": "Die moderne Fortführung von Hesy-Ra mit weltweit führender 5-Axis Roboterpräzision.",
+      "vipWhatsappMsg": "Hallo, ich möchte mich über das Erbe von Hesy-Ra informieren und einen Beratungstermin bei Magnificent Smile vereinbaren."
+    },
+    "nextPlaqueBtn": "Tafel II entdecken (Königliches Meisterwerk)",
+    "prevPlaqueBtn": "Zurück zu Tafel I (Hesy-Ra)",
+    "viewPlaqueBtn": "Tafel ansehen",
+    "plaqueUi": {
+      "cncBadge": "CNC-gefräste Wandtafel in der Klinik",
+      "dualView": "Doppelansicht",
+      "hieroglyphsTab": "Hieroglyphen",
+      "inscriptionTab": "Inschrift",
+      "langLabel": "Sprache:",
+      "qrCodeBtn": "QR-Code",
+      "copied": "Kopiert!",
+      "copyLink": "Link kopieren",
+      "sacredGlyphsBadge": "Heilige CNC-Glyphen",
+      "ancientInscription": "Altägyptische Inschrift",
+      "historicalContextLabel": "Historischer Kontext:",
+      "precisionCncHeader": "Präzisions-CNC-Wandinschrift",
+      "glyphsToggle": "Glyphen",
+      "textToggle": "Text",
+      "sacredPharaonic": "Heilige Pharaonische Glyphen",
+      "qrModalTitle": "QR-Code: {plaqueNumber}",
+      "qrModalDesc": "Drucken oder gravieren Sie diesen QR-Code neben der Wandtafel in der Klinik, um Besucher direkt zu diesem Abschnitt zu leiten.",
+      "qrCopied": "Link kopiert!",
+      "copyQrLink": "QR-Link kopieren"
+    },
+    "ui": {
+      "historicalContextLabel": "Historischer Kontext:",
+      "langLabel": "Sprache:",
+      "viewQrTitle": "QR-Code für Klinikwand anzeigen",
+      "qrCodeBtn": "QR-Code",
+      "copyLinkTitle": "Direkten Link zu dieser Tafel kopieren",
+      "copied": "Kopiert!",
+      "copyLink": "Link kopieren",
+      "precisionCncHeader": "Präzisions-CNC-Wandinschrift",
+      "glyphsToggle": "Glyphen",
+      "textToggle": "Text",
+      "sacredGlyphsCaption": "Heilige Pharaonische Glyphen",
+      "qrModalTitle": "QR-Code: {plaqueNumber}",
+      "qrModalDesc": "Drucken oder gravieren Sie diesen QR-Code neben der Wandtafel in der Klinik, um Besucher direkt zu diesem Abschnitt zu leiten.",
+      "qrCopied": "Link kopiert!",
+      "copyQrLink": "QR-Link kopieren"
+    }
+  },
+  "common": {
+    "expandVideo": "Video vergrößern",
+    "expand": "Vergrößern",
+    "minimizeVideo": "Video minimieren",
+    "minimize": "Minimieren",
+    "closeVideo": "Video schließen",
+    "close": "Schließen",
+    "tapMinimizeOrOutside": "Zum Zurückkehren auf Minimieren oder daneben tippen",
+    "whatsapp": "WhatsApp",
+    "previousImage": "Vorheriges Bild",
+    "nextImage": "Nächstes Bild",
+    "bookConsultation": "Beratungstermin buchen",
+    "forDoctors": "Für Ärzte",
+    "saqqara": "SAQQARA",
+    "saqqaraBadge": "SAQQARA"
+  },
+  "laboratoryHome": {
+    "directSupervision": "DIREKTE TECHNISCHE LEITUNG",
+    "expertOversight": "Direkte fachliche Leitung garantiert 0,01 mm Mikropräzision beim CAD/CAM-Fräsen und eine natürliche, vitale Ästhetik.",
+    "exploreLabCta": "Dentallabor entdecken",
+    "forDentistsCta": "Für Zahnärzte & Mediziner"
+  }
+}

@@ -134,7 +134,7 @@ export function AlignersHomeSection() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#DFBF57]/50 bg-[#012052]/90 backdrop-blur-md shadow-md">
               <Layers className="w-3.5 h-3.5 text-[#DFBF57]" />
               <span className="text-xs font-bold text-[#DFBF57] uppercase tracking-wider font-mono">
-                {isRtl ? "منظومة التقويم الشفاف • ماغنيفيسنت" : "THE MAGNIFICENT ALIGNERS"}
+                {t("badgeTitle")}
               </span>
             </div>
             <span className="h-[1px] w-8 sm:w-12 bg-[#DFBF57]/60" />
@@ -209,7 +209,7 @@ export function AlignersHomeSection() {
               </div>
               <div className="p-3 bg-[#011438] border-t border-[#DFBF57]/40 text-center">
                 <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
-                  {isRtl ? "شفافية كريستالية ١٠٠٪ بدون أسلاك" : "100% CRYSTAL CLEAR & WIRELESS"}
+                  {t("100PercentClear") || "100% CRYSTAL CLEAR & WIRELESS"}
                 </span>
               </div>
             </div>
@@ -262,7 +262,7 @@ export function AlignersHomeSection() {
                 href={`/${locale}/aligners`}
                 className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white border border-[#C8A232]/60 text-[#0F266A] font-bold text-xs sm:text-sm uppercase tracking-wider hover:bg-[#FAF1DC]/60 transition-all font-body"
               >
-                <span>{isRtl ? "اكتشف منظومة التقويم بالكامل" : "Explore Full Aligners System"}</span>
+                <span>{t("exploreSystem")}</span>
               </Link>
             </div>
           </div>

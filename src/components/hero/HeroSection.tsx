@@ -23,6 +23,7 @@ import {
 export function HeroSection() {
   const { isRtl, locale } = useLanguage();
   const t = useTranslations("hero");
+  const tCommon = useTranslations("common");
   const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
 
   const heroRef = useRef<HTMLElement>(null);
@@ -93,22 +94,22 @@ export function HeroSection() {
   const statsList = [
     {
       val: t("stats.clinicsVal"),
-      label: isRtl ? "٣ مراكز طبية متطورة" : "3 Advanced Centers",
+      label: t("statsLabels.clinics"),
       icon: Building2,
     },
     {
       val: t("stats.digitalVal"),
-      label: isRtl ? "١٠٠٪ رقمي بالكامل" : "100% In-House CAD/CAM",
+      label: t("statsLabels.digital"),
       icon: ShieldCheck,
     },
     {
       val: t("stats.patientsVal"),
-      label: isRtl ? "+١٥,٠٠٠ حالة ناجحة" : "15,000+ Happy Patients",
+      label: t("statsLabels.patients"),
       icon: Users,
     },
     {
       val: "0.01 mm",
-      label: isRtl ? "دقة مسح ميكرونية" : "Micron Precision",
+      label: t("statsLabels.precision"),
       icon: Crown,
     },
   ];
@@ -139,9 +140,7 @@ export function HeroSection() {
                 <div className="flex items-center justify-center gap-1.5 sm:gap-3 mb-2 sm:mb-4 lg:mb-5 max-w-full min-w-0">
                   <span className="h-[1px] w-4 sm:w-8 lg:w-12 bg-[#9A5F13]/60 shrink-0" />
                   <span className="text-[9px] sm:text-[11px] lg:text-xs font-mono font-bold tracking-wider uppercase text-[#9A5F13] truncate">
-                    {isRtl
-                      ? "أحدث ابتكارات التكنولوجيا الطبية في طب وتجميل الأسنان"
-                      : "ADVANCED DENTAL TECHNOLOGY & DIGITAL PRECISION"}
+                    {t("kicker")}
                   </span>
                   <span className="h-[1px] w-4 sm:w-8 lg:w-12 bg-[#9A5F13]/60 shrink-0" />
                 </div>
@@ -149,10 +148,10 @@ export function HeroSection() {
                 {/* Two-Tone Luxury Headline */}
                 <h1 className="w-full max-w-full break-words text-xl sm:text-2xl md:text-4xl lg:text-[48px] xl:text-[52px] font-bold font-display leading-[1.2] mb-3 sm:mb-4 lg:mb-5 tracking-tight text-center">
                   <span className="block text-[#0F266A]">
-                    {isRtl ? "تخصصات مختلفة." : "Different Specialties."}
+                    {t("headlineLine1")}
                   </span>
                   <span className="block text-[#9A5F13] font-display italic mt-0.5 sm:mt-1">
-                    {isRtl ? "رؤية واحدة متميزة." : "One Magnificent Vision."}
+                    {t("headlineLine2")}
                   </span>
                 </h1>
 
@@ -220,7 +219,7 @@ export function HeroSection() {
                   <div
                     onClick={() => setIsVideoModalOpen(true)}
                     className="relative w-full aspect-[3/4] overflow-hidden bg-[#020B1D] cursor-pointer group/vid select-none"
-                    title={isRtl ? "اضغط لتكبير الفيديو" : "Click to enlarge video"}
+                    title={t("clickToEnlarge")}
                   >
                     <video
                       autoPlay
@@ -239,14 +238,14 @@ export function HeroSection() {
                     <div className="absolute top-2 sm:top-3.5 right-2 sm:right-3.5 px-2 sm:px-3 py-0.5 sm:py-1 rounded-full bg-[#011438]/90 border border-[#DFBF57]/70 backdrop-blur-md flex items-center gap-1.5 shadow-md pointer-events-none max-w-[46%]">
                       <ShieldCheck className="w-3 h-3 text-[#DFBF57] shrink-0" />
                       <span className="text-[8px] sm:text-[10px] font-mono font-bold text-[#DFBF57] tracking-wider uppercase truncate">
-                        {isRtl ? "نتائج سريرية حقيقية" : "AUTHENTIC RESULTS"}
+                        {t("authenticResults")}
                       </span>
                     </div>
 
                     {/* Tap to Enlarge Play Button Badge */}
                     <div className="absolute top-2 sm:top-3.5 left-2 sm:left-3.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full bg-[#011438]/95 hover:bg-[#012052] border border-[#DFBF57] backdrop-blur-md flex items-center gap-1.5 shadow-lg text-[#DFBF57] text-[9px] sm:text-[11px] font-mono font-bold transition-all z-10 hover:scale-105 active:scale-95 max-w-[46%]">
                       <Maximize2 className="w-3 h-3 text-[#DFBF57] shrink-0" />
-                      <span className="truncate">{isRtl ? "اضغط للتكبير" : "Tap to Enlarge"}</span>
+                      <span className="truncate">{t("tapToEnlarge")}</span>
                     </div>
 
                     {/* Center Floating Play Button */}
@@ -259,16 +258,16 @@ export function HeroSection() {
                     {/* Bottom Caption Pill */}
                     <div className="absolute bottom-2 sm:bottom-3.5 left-2 sm:left-3.5 right-2 sm:right-3.5 p-2 sm:p-2.5 rounded-xl bg-[#011438]/90 border border-[#DFBF57]/50 backdrop-blur-md shadow-lg text-center">
                       <span className="text-[9px] sm:text-[11px] lg:text-xs font-bold text-white block truncate">
-                        {isRtl ? "ابتسامة طبيعية متناسقة • حالات واقعية" : "Natural Smile Design • Verified Clinical Cases"}
+                        {t("videoCaption")}
                       </span>
                     </div>
                   </div>
 
                   {/* Footer Bar */}
                   <div className="px-2.5 sm:px-4 py-1.5 sm:py-2.5 bg-[#010F28] border-t border-[#DFBF57]/30 flex items-center justify-between gap-2 text-[#DFBF57] text-[8.5px] sm:text-[11px] font-mono">
-                    <span className="truncate">MAGNIFICENT SMILE</span>
+                    <span className="truncate">{t("videoFooterBrand")}</span>
                     <span className="text-white/60 truncate">
-                      {isRtl ? "عيادات · تقويم · معمل" : "Clinics • Aligners • Lab"}
+                      {t("videoFooterTag")}
                     </span>
                   </div>
                 </div>
@@ -300,7 +299,7 @@ export function HeroSection() {
                 <div className="flex items-center gap-2 text-white min-w-0">
                   <Crown className="w-4 h-4 text-[#DFBF57] shrink-0" />
                   <span className="text-xs sm:text-sm font-bold font-display truncate">
-                    {isRtl ? "جولة في مراكز ماغنيفيسنت سمايل الطبية" : "Magnificent Smile Dental Centers Tour"}
+                    {t("modalTitle")}
                   </span>
                 </div>
 
@@ -309,10 +308,10 @@ export function HeroSection() {
                     type="button"
                     onClick={() => setIsVideoModalOpen(false)}
                     className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 active:scale-95 text-white text-xs font-bold border border-[#DFBF57]/40 transition-all cursor-pointer"
-                    title={isRtl ? "تصغير الفيديو" : "Minimize Video"}
+                    title={tCommon("minimizeVideo")}
                   >
                     <Minimize2 className="w-3.5 h-3.5 text-[#DFBF57]" />
-                    <span>{isRtl ? "تصغير" : "Minimize"}</span>
+                    <span>{tCommon("minimize")}</span>
                   </button>
 
                   <button
@@ -343,7 +342,7 @@ export function HeroSection() {
               <div className="px-4 py-2 bg-[#010E24] border-t border-[#DFBF57]/20 flex items-center justify-between text-[11px] text-[#CBD5E1] shrink-0">
                 <span className="font-mono text-[#DFBF57]">MAGNIFICENT SMILE CLINIC</span>
                 <span className="text-white/60">
-                  {isRtl ? "اضغط على تصغير أو خارج الفيديو للرجوع" : "Tap minimize or outside to return"}
+                  {tCommon("tapMinimizeOrOutside")}
                 </span>
               </div>
             </div>

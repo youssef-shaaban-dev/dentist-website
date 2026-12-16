@@ -12,6 +12,7 @@ import {
   Crown,
   CheckCircle2,
 } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 
 export interface PatientVideoCardProps {
@@ -34,6 +35,7 @@ export function PatientVideoCard({
   className = "",
 }: PatientVideoCardProps) {
   const { isRtl } = useLanguage();
+  const tCommon = useTranslations("common");
   const videoRef = useRef<HTMLVideoElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -211,10 +213,10 @@ export function PatientVideoCard({
             type="button"
             onClick={openExpanded}
             className="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1 rounded-full bg-[#011438]/95 hover:bg-[#012052] active:scale-95 border border-[#DFBF57] text-[#DFBF57] text-[10px] sm:text-xs font-bold shadow-lg backdrop-blur-md pointer-events-auto cursor-pointer transition-all hover:scale-105 whitespace-nowrap shrink-0"
-            title={isRtl ? "تكبير الفيديو" : "Expand Video"}
+            title={tCommon("expandVideo")}
           >
             <Maximize2 className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#DFBF57] shrink-0" />
-            <span>{isRtl ? "تكبير" : "Expand"}</span>
+            <span>{tCommon("expand")}</span>
           </button>
         </div>
 
@@ -296,12 +298,12 @@ export function PatientVideoCard({
               <button
                 type="button"
                 onClick={openExpanded}
-                aria-label={isRtl ? "تكبير الفيديو" : "Expand Video"}
-                title={isRtl ? "تكبير الفيديو" : "Expand Video"}
+                aria-label={tCommon("expandVideo")}
+                title={tCommon("expandVideo")}
                 className="p-1 sm:px-2.5 sm:py-1 rounded-lg bg-white/10 hover:bg-white/20 text-white/90 hover:text-[#DFBF57] transition-all cursor-pointer flex items-center gap-1 text-[11px] font-mono"
               >
                 <Maximize2 className="w-3.5 h-3.5 text-[#DFBF57]" />
-                <span className="hidden sm:inline">{isRtl ? "تكبير" : "Expand"}</span>
+                <span className="hidden sm:inline">{tCommon("expand")}</span>
               </button>
             </div>
           </div>
@@ -369,10 +371,10 @@ export function PatientVideoCard({
                   type="button"
                   onClick={closeExpanded}
                   className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 active:scale-95 text-white text-xs font-bold border border-[#DFBF57]/40 transition-all cursor-pointer"
-                  title={isRtl ? "تصغير الفيديو" : "Minimize Video"}
+                  title={tCommon("minimizeVideo")}
                 >
                   <Minimize2 className="w-3.5 h-3.5 text-[#DFBF57]" />
-                  <span>{isRtl ? "تصغير" : "Minimize"}</span>
+                  <span>{tCommon("minimize")}</span>
                 </button>
 
                 <button
@@ -406,9 +408,7 @@ export function PatientVideoCard({
                 )}
               </div>
               <span className="text-white/50 text-[11px]">
-                {isRtl
-                  ? "اضغط على تصغير أو خارج الفيديو للرجوع"
-                  : "Tap minimize or outside to return"}
+                {tCommon("tapMinimizeOrOutside")}
               </span>
             </div>
           </div>

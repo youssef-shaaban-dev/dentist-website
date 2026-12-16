@@ -1,0 +1,1243 @@
+{
+  "brand": {
+    "name": "MAGNIFICENT SMILE",
+    "subname": "Různé specializace. Jedna velkolepá vize.",
+    "heritage": "Objevte zubní kliniku Magnificent Smile, průhledná rovnátka The Magnificent Aligners a zubní laboratoř Magnificent Smile.",
+    "badge": "Kliniky · Rovnátka · Laboratoř"
+  },
+  "nav": {
+    "home": "Domů",
+    "treatments": "Ošetření",
+    "clinics": "Naše kliniky",
+    "aligners": "Magnificent Aligners",
+    "dentalLab": "Zubní laboratoř",
+    "ourLab": "Naše laboratoř",
+    "forDentists": "Pro lékaře",
+    "bookConsultation": "Objednat konzultaci",
+    "welcome": "O nás",
+    "doctors": "Specialisté",
+    "transformations": "Proměny",
+    "difference": "Proč my",
+    "reviews": "Reference",
+    "labPartners": "Partneři laboratoře",
+    "bookAppointment": "Objednat konzultaci",
+    "ourHeritage": "Naše dědictví"
+  },
+  "hero": {
+    "badge": "MAGNIFICENT SMILE",
+    "hieroglyphics": "𓃀𓄿𓎛𓂧𓍿 𓄿𓃀𓏏𓎡𓄿𓂋𓄿𓏏 𓄿𓃭𓏏𓎡𓈖𓅱𓃭𓅱𓎼𓇌𓄿",
+    "headline": "Různé specializace. Jedna velkolepá vize.",
+    "subheadline": "Kde se staroegyptská tradice setkává s moderním klinickým mistrovstvím",
+    "tagline": "Objevte zubní kliniku Magnificent Smile, The Magnificent Aligners a zubní laboratoř Magnificent Smile — spojení špičkové stomatologické péče, průhledných rovnátek a digitálního řemesla.",
+    "primaryCta": "Objednat konzultaci",
+    "secondaryCta": "Prozkoumat naše služby",
+    "decoding": "DEŠIFROVÁNÍ KRÁLOVSKÉHO NÁPISU...",
+    "resolved": "KRÁLOVSKÁ ŠIFRA HESY-RA ROZLUŠTĚNA",
+    "originalPapyrus": "PŮVODNÍ PAPYROVÁ ŠIFRA:",
+    "decoderHint": "Rozluštit královský hieroglyfický nápis",
+    "stats": {
+      "clinicsVal": "3 pobočky",
+      "clinicsLabel": "Hurghada · Sheikh Zayed · Gíza",
+      "digitalVal": "100% digitální",
+      "digitalLabel": "Kliniky · Rovnátka · Laboratoř",
+      "patientsVal": "15 000+",
+      "patientsLabel": "Precizních klinických případů",
+      "heritageVal": "2600 př. n. l.",
+      "heritageLabel": "Historické dědictví dokonalosti"
+    },
+    "scrollPrompt": "Objevte naši filozofii a cestu pacienta",
+    "websiteCopy": "Objevte zubní kliniku Magnificent Smile, The Magnificent Aligners a zubní laboratoř Magnificent Smile — spojení špičkové stomatologické péče, průhledných rovnátek a digitálního řemesla.",
+    "bookCta": "Objednat konzultaci",
+    "exploreCta": "Prozkoumat naše služby",
+    "kicker": "POKROČILÁ ZUBNÍ TECHNOLOGIE A DIGITÁLNÍ PRECIZNOST",
+    "headlineLine1": "Různé specializace.",
+    "headlineLine2": "Jedna velkolepá vize.",
+    "clickToEnlarge": "Kliknutím zvětšíte video",
+    "authenticResults": "AUTENTICKÉ VÝSLEDKY",
+    "tapToEnlarge": "Klepnutím zvětšíte",
+    "videoCaption": "Přirozený design úsměvu • Ověřené klinické případy",
+    "videoFooterBrand": "MAGNIFICENT SMILE",
+    "videoFooterTag": "Kliniky • Rovnátka • Laboratoř",
+    "modalTitle": "Prohlídka zubních center Magnificent Smile",
+    "statsLabels": {
+      "clinics": "3 špičková centra",
+      "digital": "100% vlastní CAD/CAM",
+      "patients": "15 000+ spokojených pacientů",
+      "precision": "Mikronová přesnost"
+    }
+  },
+  "welcome": {
+    "badge": "FILOZOFIE KLINICKÉHO LUXUSU",
+    "title": "Kde se staroegyptská tradice setkává s avantgardní zubní vědou",
+    "desc1": "Na klinikách Magnificent Smile není stomatologie pouhým klinickým zákrokem — je to posvátné řemeslo navazující na odkaz Hesy-Ra, vrchního zubního lékaře a písaře faraona Džosera před více než 4 600 lety a prvního zaznamenaného zubního lékaře v dějinách lidstva.",
+    "desc2": "Spojujeme toto vznešené dědictví s digitálním intraorálním skenováním na úrovni mikronů, bezbolestnou počítačem řízenou anestezií a 3D počítačově navigovanou implantologií v akusticky izolovaných soukromých ordinacích navržených pro náročné pacienty.",
+    "points": {
+      "p1Title": "Historická linie",
+      "p1Desc": "Péče vycházející z tisíciletého dědictví a mezinárodního akademického výzkumu.",
+      "p2Title": "Mikronová přesnost",
+      "p2Desc": "Digitální 3D intraorální otisky bez nepříjemných otiskovacích hmot s okamžitou simulací.",
+      "p3Title": "Komfort soukromého útočiště",
+      "p3Desc": "Zvukotěsné soukromé ordinace, které promění veškeré obavy v klidnou pohodu."
+    }
+  },
+  "treatments": {
+    "badge": "ODBORNÁ PÉČE PODLOŽENÁ DŮKAZY",
+    "title": "Klíčová ošetření",
+    "subtitle": "Komplexní zubní rekonstrukce prováděné uznávanými univerzitními konzultanty a specialisty.",
+    "items": {
+      "implants": {
+        "title": "Digitálně navigované implantáty",
+        "desc": "Trvalé titanové a zirkonové náhrady zubů zaváděné pomocí 3D chirurgických šablon bez řezů.",
+        "tag": "Okamžité zatížení"
+      },
+      "veneers": {
+        "title": "Zakázkové fazety E.max",
+        "desc": "Ultratenké ručně zhotovené fazety E.max navržené na míru estetice obličeje a zlatému řezu.",
+        "tag": "Proměna úsměvu"
+      },
+      "allon4": {
+        "title": "Celková rekonstrukce All-on-4/6",
+        "desc": "Kompletní fixní rehabilitace zubního oblouku do 48 hodin při rozsáhlé ztrátě chrupu.",
+        "tag": "Totální rekonstrukce"
+      },
+      "aligners": {
+        "title": "Průhledná rovnátka Magnificent",
+        "desc": "Diskrétní snímatelná ortodontická rovnátka precizně vyrobená naší sesterskou digitální laboratoří.",
+        "tag": "Neviditelná ortodoncie"
+      },
+      "whitening": {
+        "title": "Královské laserové bělení",
+        "desc": "Zesvětlení skloviny až o 8 odstínů během jediného sezení studeným laserem s nulovou citlivostí.",
+        "tag": "Okamžitý jas"
+      },
+      "rootCanal": {
+        "title": "Mikroskopická endodoncie",
+        "desc": "Pokročilé ošetření kořenových kanálků pod chirurgickým mikroskopem s vysokým zvětšením pro záchranu vlastního zubu.",
+        "tag": "Jedna návštěva"
+      }
+    },
+    "viewAll": "Prozkoumat všech 11 ošetření podrobně",
+    "bookBtn": "Objednat toto ošetření"
+  },
+  "doctors": {
+    "badge": "NAŠI LÉKAŘI",
+    "title": "Naši lékaři",
+    "subtitle": "Výjimečná péče pod vedením oddaných specialistů.",
+    "cta": "Objednat konzultaci u specialisty",
+    "list": [
+      {
+        "name": "Dr. Amr Khaled",
+        "role": "Konzultant ortodoncie a estetické stomatologie",
+        "experience": "Konzultant",
+        "credentials": [
+          "Konzultant ortodoncie a estetické stomatologie",
+          "Specialista na průhledná rovnátka",
+          "Digitální design úsměvu"
+        ]
+      },
+      {
+        "name": "Dr. Sally Mosallam",
+        "role": "Konzultantka dětské stomatologie",
+        "experience": "Konzultantka",
+        "credentials": [
+          "Konzultantka dětské stomatologie",
+          "Specialistka na zubní zdraví dětí",
+          "Preventivní stomatologie"
+        ]
+      },
+      {
+        "name": "Dr. Mohamed Hamdy",
+        "role": "Specialista protetické stomatologie",
+        "experience": "Specialista",
+        "credentials": [
+          "Specialista protetické stomatologie",
+          "Fixní a snímatelné zubní náhrady",
+          "Implantologická protetika"
+        ]
+      },
+      {
+        "name": "Dr. Ahmed Magdy",
+        "role": "Konzultant ortodoncie",
+        "experience": "Konzultant",
+        "credentials": [
+          "Konzultant ortodoncie",
+          "Pokročilé ortodontické systémy",
+          "Estetika obličeje"
+        ]
+      },
+      {
+        "name": "Dr. Ahmed Abdel Halim",
+        "role": "Specialista endodoncie",
+        "experience": "Specialista",
+        "credentials": [
+          "Specialista endodoncie",
+          "Mikroskopické ošetření kořenových kanálků",
+          "Záchovná stomatologie"
+        ]
+      }
+    ]
+  },
+  "transformations": {
+    "badge": "DOKUMENTOVANÉ KLINICKÉ VÝSLEDKY",
+    "title": "Poznejte rozdíl.",
+    "subtitle": "Prohlédněte si vybrané případy před a po z naší klinické praxe.",
+    "before": "Před ošetřením",
+    "after": "Po královské proměně",
+    "sliderHint": "Tažením posuvníku zobrazíte proměnu",
+    "cta": "Zobrazit galerii úsměvů",
+    "bookVisit": "Objednat osobní konzultaci",
+    "case1Title": "Kompletní rehabilitace úsměvu pomocí 16 ručně zhotovených fazet E.max",
+    "case2Title": "Rekonstrukce horního oblouku All-on-6 pomocí zirkonu Prettau",
+    "case3Title": "Korekce výrazného stěsnání pomocí průhledných rovnátek Magnificent",
+    "cases": [
+      {
+        "id": "veneers",
+        "tag": "Fazety a estetika",
+        "title": "Kompletní rehabilitace úsměvu pomocí 16 ručně zhotovených fazet E.max",
+        "beforeDiagnosis": "Výrazné vnitřní zabarvení, abraze skloviny a nepravidelné mezery mezi zuby",
+        "afterResult": "Diamantově zářivý úsměv v odstínu BL1 s harmonickými proporcemi podle zlatého řezu",
+        "specs": [
+          "Pravý švýcarský E.max",
+          "Mikronová přesnost",
+          "2 návštěvy během 48 hodin"
+        ]
+      },
+      {
+        "id": "implants",
+        "tag": "Implantáty All-on-6",
+        "title": "Rekonstrukce celého zubního oblouku All-on-6 ze zirkonu Prettau",
+        "beforeDiagnosis": "Mnohočetná ztráta zubů, rozsáhlý kaz a narušená žvýkací funkce",
+        "afterResult": "Fixní monolitický zirkonový oblouk na 6 titanových implantátech",
+        "specs": [
+          "Zirkon Prettau",
+          "Okamžité zatížení do 48 hodin",
+          "Doživotní záruka"
+        ]
+      },
+      {
+        "id": "aligners",
+        "tag": "Magnificent Aligners",
+        "title": "Korekce výrazného stěsnání a zkříženého skusu pomocí průhledných rovnátek",
+        "beforeDiagnosis": "Výrazné překrývání předních zubů, rotace řezáků a zkřížený skus",
+        "afterResult": "Dokonalé vyrovnání bez drátků a vyvážená symetrie chrupu za 8 měsíců",
+        "specs": [
+          "Neviditelné chytré polymery",
+          "8měsíční 3D léčebný plán",
+          "Vzdálený monitoring pomocí AI"
+        ]
+      },
+      {
+        "id": "whitening",
+        "tag": "Královské laserové bělení",
+        "title": "Královské laserové bělení zubů a hloubkové odstranění zubního kamene",
+        "beforeDiagnosis": "Hluboké pigmentace od tabáku a kávy, nánosy zubního kamene a výrazné zažloutnutí (odstín A4)",
+        "afterResult": "Okamžité zesvětlení o 8 odstínů s ochranou skloviny a nulovou citlivostí",
+        "specs": [
+          "Studený laser bez citlivosti",
+          "Ultrazvukové odstranění zubního kamene",
+          "Jediné 45minutové sezení"
+        ]
+      }
+    ],
+    "headline": "Poznejte rozdíl.",
+    "websiteCopy": "Prohlédněte si vybrané případy před a po z naší klinické praxe.",
+    "tabSlider": "Porovnání před a po",
+    "tabVideos": "Videopříběhy pacientů",
+    "appliedSpecs": "Použité klinické parametry",
+    "watchVideoStoriesCta": "Sledovat videopříběhy pacientů ➔",
+    "afterTreatment": "Po ošetření",
+    "beforeTreatment": "Před ošetřením",
+    "dragSliderHint": "Tažením posuvníku porovnejte stav před a po",
+    "closingPrompt": "Jste připraveni na individuální klinickou konzultaci?",
+    "closingDesc": "Naši vedoucí konzultanti jsou připraveni navrhnout váš digitální 3D léčebný plán.",
+    "bookVisitNow": "Objednat návštěvu nyní",
+    "sliderCases": [
+      {
+        "tag": "Korunky",
+        "title": "Celková rehabilitace oblouku zirkonovými korunkami",
+        "beforeLabel": "Před: Rozsáhlý kaz a chybějící zuby",
+        "afterLabel": "Po: Plně rekonstruovaný zubní oblouk",
+        "specs": [
+          "Pravé švýcarské zirkonové korunky",
+          "100% přirozená translucence skloviny",
+          "Doživotní záruka a následná péče"
+        ]
+      },
+      {
+        "tag": "Fazety E.max",
+        "title": "Obnova úsměvu ručně zhotovenými fazetami E.max",
+        "beforeLabel": "Před: Ulomené a opotřebované řezáky",
+        "afterLabel": "Po: Bezchybný královský úsměv",
+        "specs": [
+          "Pravé švýcarské materiály E.max",
+          "Přesné dosednutí na úrovni mikronů",
+          "Rychlé zhotovení s trvalými výsledky"
+        ]
+      },
+      {
+        "tag": "Estetika dásní a fazety",
+        "title": "Úprava linie dásní a fazety E.max",
+        "beforeLabel": "Před: Dásňový úsměv a nerovnoměrné postavení",
+        "afterLabel": "Po: Symetrický křišťálový úsměv",
+        "specs": [
+          "Bezbolestná laserová modelace dásní",
+          "Minimálně preparované mikronové keramické fazety",
+          "Přirozený lesk a křišťálová translucence"
+        ]
+      },
+      {
+        "tag": "Redesign Hollywood Smile",
+        "title": "Kompletní digitální 3D proměna Hollywood Smile",
+        "beforeLabel": "Před: Nerovné a zabarvené zuby",
+        "afterLabel": "Po: Zářivý symetrický úsměv",
+        "specs": [
+          "3D Digitální design úsměvu (DSD)",
+          "Diamantově zářivý královský odstín BL1",
+          "Dokonalá harmonie s rysy obličeje"
+        ]
+      }
+    ],
+    "videoStory": {
+      "title": "Švýcarské fazety Emax",
+      "description": "Naše pacientka sdílí svou osobní cestu k obnovení plné žvýkací funkce a sebevědomého úsměvu po výrazném opotřebení zubů.",
+      "patientTag": "Ověřená pacientka • Švýcarské fazety Emax",
+      "specs": [
+        "Obnovení plné a bezbolestné žvýkací schopnosti",
+        "100% přirozeně vypadající fazety Emax",
+        "Pečlivá pooperační klinická péče"
+      ]
+    }
+  },
+  "difference": {
+    "badge": "NÁŠ PŘÍSTUP",
+    "title": "Kde se preciznost setkává s dokonalostí.",
+    "subtitle": "POKROČILÁ TECHNOLOGIE | ŠETRNÁ PÉČE | TRVALÉ VÝSLEDKY",
+    "items": [
+      {
+        "title": "Digitální preciznost",
+        "desc": "Pokročilá digitální technologie pro přesnou diagnostiku a plánování."
+      },
+      {
+        "title": "Individuální léčba",
+        "desc": "Řešení na míru navržená přesně pro vaše jedinečné potřeby."
+      },
+      {
+        "title": "Přirozená estetika",
+        "desc": "Krásné a funkční výsledky, které vypadají i působí přirozeně."
+      },
+      {
+        "title": "Komfortní zážitek",
+        "desc": "Klidné a pečující prostředí při každé návštěvě."
+      }
+    ]
+  },
+  "clinics": {
+    "badge": "NAŠE KLINIKY",
+    "title": "Různé specializace. Jedna velkolepá vize.",
+    "subtitle": "VÝJIMEČNÁ PÉČE POD VEDENÍM ODDANÝCH SPECIALISTŮ.",
+    "locationsBadge": "NAŠE POBOČKY",
+    "locationsSubtitle": "KLINIKY • SLUŽBY LABORATOŘE • ROVNÁTKA",
+    "website": "www.magnificentsmilegroup.com",
+    "branch1": {
+      "name": "Beverly Hills - Sheikh Zayed",
+      "area": "Icon Mall, Gate 9",
+      "hours": "So – Čt: 9:00 – 22:00",
+      "phone": "01114159449",
+      "cta": "Objednat v Sheikh Zayed"
+    },
+    "branch2": {
+      "name": "Pyramids Road - Gíza",
+      "area": "El Taawun - Haram St.",
+      "hours": "So – Čt: 10:00 – 22:00",
+      "phone": "01124336636",
+      "cta": "Objednat na Pyramids Road"
+    },
+    "branch3": {
+      "name": "Hurghada - Rudé moře",
+      "area": "El Kawther, Metro St.",
+      "hours": "So – Čt: 10:00 – 21:00",
+      "phone": "01122208262",
+      "cta": "Objednat v Hurghadě"
+    }
+  },
+  "reviews": {
+    "badge": "OVĚŘENÉ PŘÍBĚHY PACIENTŮ",
+    "title": "Trvalé dojmy dokonalosti",
+    "subtitle": "Dokumentované reference mezinárodních pacientů, vedoucích pracovníků a osobností.",
+    "list": [
+      {
+        "text": "Bezkonkurenční klinická zkušenost převyšující kliniky, které jsem navštívil v Curychu a Londýně. Prof. Hazem zavedl 4 implantáty naprosto bez bolesti.",
+        "author": "Ing. Ahmed El-Shazly",
+        "role": "Výkonný ředitel · Káhira",
+        "rating": "5.0 / 5"
+      },
+      {
+        "text": "Díky vlastní laboratoři vypadají fazety ohromujícím způsobem přirozeně. Estetické cítění Dr. Reem nemá konkurenci.",
+        "author": "Nour El-Hoda El-Sawy",
+        "role": "Mediální manažerka · Dubaj",
+        "rating": "5.0 / 5"
+      },
+      {
+        "text": "Magnificent Aligners mi za 8 měsíců kompletně upravily skus, aniž by si kdokoli všiml, že podstupuji léčbu.",
+        "author": "Dr. Omar Abdel-Razek",
+        "role": "Oční chirurg · Alexandrie",
+        "rating": "5.0 / 5"
+      }
+    ]
+  },
+  "booking": {
+    "badge": "OBJEDNÁNÍ",
+    "title": "Objednejte si konzultaci",
+    "subtitle": "Kontaktujte nás přímo přes WhatsApp a domluvte si termín návštěvy podle svých možností.",
+    "whatsappBtn": "Objednat přes WhatsApp",
+    "phoneLabel": "Nebo nám zavolejte přímo",
+    "hotline": "01114159449"
+  },
+  "ecosystem": {
+    "tag": "JEDEN EKOSYSTÉM · TŘI SPECIALIZOVANÉ DIVIZE",
+    "title": "Lékařské umění se snoubí s nadčasovou prestiží",
+    "subtitle": "Jednotný luxusní stomatologický zážitek propojující špičkové kliniky, vlastní rovnátka a pokročilou interní digitální laboratoř.",
+    "clinicsTitle": "Kliniky Magnificent Smile",
+    "clinicsDesc": "Různé specializace pod vedením oddaných specialistů. Poskytujeme výjimečnou péči na našich moderních klinikách v Sheikh Zayed, Gíze a Hurghadě.",
+    "clinicsCta": "Prozkoumat kliniky a pobočky",
+    "clinicsMetric": "8 specializovaných oborů",
+    "clinicsBadge": "NAŠE KLINIKY",
+    "alignersTitle": "The Magnificent Aligners — Křišťálově čisté",
+    "alignersDesc": "Nejpokročilejší systém průhledných rovnátek na světě. Ideální na cesty, se vzdáleným sledováním, zcela neviditelný, pohodlný a kdykoli snímatelný.",
+    "alignersCta": "Objevit křišťálově čistá rovnátka",
+    "alignersBadge": "NAŠE DIVIZE ROVNÁTEK",
+    "alignersMetric": "100% křišťálově čisté",
+    "labTitle": "Zubní laboratoř Magnificent Smile",
+    "labDesc": "Pokročilá digitální technologie a mistrovské řemeslo se spojují při tvorbě náhrad s přesností, konzistencí a vytříbenou estetikou.",
+    "labCta": "Prozkoumat služby laboratoře",
+    "labMetric": "Precizní 5-Axis frézování",
+    "labBadge": "NAŠE ZUBNÍ LABORATOŘ",
+    "loopBadge": "VÝHODA UZAVŘENÉHO KRUHU",
+    "loopTitle": "Proč integrovaný ekosystém znamená tak zásadní rozdíl?",
+    "loopSubtitle": "Kliniky, rovnátka a digitální laboratoř pod jednou střechou zcela eliminují prodlevy a chyby externích dodavatelů.",
+    "benefit1Title": "Ultrarychlé zhotovení (24–48 h)",
+    "benefit1Desc": "Korunky, fazety a dlahy vyráběné přímo na místě bez týdnů čekání na externí dopravu.",
+    "benefit2Title": "Mikronová přesnost 0,01 mm",
+    "benefit2Desc": "Mistři zubní keramiky kalibrují odstín a dosednutí přímo u křesla pacienta.",
+    "benefit3Title": "Doživotní záruka kvality",
+    "benefit3Desc": "Certifikáty sledovatelnosti původu pro každou jednotlivou náhradu vyrobenou u nás."
+  },
+  "footer": {
+    "manifesto": "Magnificent Smile spojuje zubní péči, průhledná rovnátka a digitální řemeslo na pobočkách v Hurghadě, Sheikh Zayed a Gíze.",
+    "quickLinks": "Rychlé odkazy",
+    "branches": "Naše pobočky",
+    "legal": "© 2027 Magnificent Smile Group. Všechna práva vyhrazena.",
+    "privacy": "Zásady ochrany osobních údajů",
+    "terms": "Obchodní podmínky",
+    "tagline": "Různé specializace. Jedna velkolepá vize.",
+    "hurghadaPhone": "Hurghada: 01122208262",
+    "zayedPhone": "Beverly Hills — Sheikh Zayed: 01114159449",
+    "gizaPhone": "Pyramids Road — Gíza: 01124336636",
+    "website": "www.magnificentsmilegroup.com",
+    "craftedWithLove": "Hrdě vytvořeno v Egyptě s láskou",
+    "developedBy": "Webové stránky vyvinula agentura MRCO-Egypt",
+    "agencyLineBrand": "Magnificent Smile Group",
+    "agencyLineRest": "| Růst a marketing zajišťuje MRCO-Egypt, strategická agentura pro digitální marketing a komunikaci značky v Egyptě",
+    "agencyTooltipTitle": "RŮST A MARKETING",
+    "agencyTooltipBody1": "Magnificent Smile Group - Růst a marketing od MRCO-Egypt, strategicky zaměřené agentury pro digitální marketing a komunikaci značky v Egyptě, v oblasti brandové strategie, digitálního marketingu a vývoje webu.",
+    "agencyTooltipBody2": "MRCO-Egypt se specializuje na strategii značky, brandovou identitu, vývoj webů, SEO, Generative Engine Optimization (GEO) a AI Optimization (AIO) a pomáhá firmám budovat výrazné značky a dosahovat měřitelného digitálního růstu.",
+    "links": {
+      "clinics": "Naše kliniky",
+      "forDentists": "Pro lékaře",
+      "privacy": "Ochrana osobních údajů",
+      "terms": "Podmínky používání"
+    },
+    "branchList": {
+      "hurghada": {
+        "name": "Hurghada",
+        "address": "Al Kawthar, Metro St."
+      },
+      "zayed": {
+        "name": "Beverly Hills — Sheikh Zayed",
+        "address": "Icon Mall, Gate 9"
+      },
+      "giza": {
+        "name": "Pyramids Road — Gíza",
+        "address": "El Taawun, Haram St."
+      }
+    },
+    "whatsappTooltip": "Chat na WhatsApp - {branch}",
+    "whatsappMessage": "Dobrý den, rád(a) bych se informoval(a) ohledně pobočky ({branch})."
+  },
+  "pharaonicPillar": {
+    "title": "Posvátný chrámový reliéf",
+    "ankh": "Ankh — Věčný život a vitalita",
+    "horus": "Horovo oko — Léčení a ochrana",
+    "hesyra": "Kartuš Hesy-Ra — První zaznamenaný vrchní zubní lékař (2600 př. n. l.)",
+    "lotus": "Posvátný lotos — Znovuzrození a čistota",
+    "scrollHint": "Pohybem kurzoru rozzáříte posvátné znaky",
+    "glyphs": {
+      "reg1Title": "Nápis ze Sakkáry • Odkaz Hesy-Ra",
+      "reg2Title": "Charta umění úsměvu",
+      "registerDivider": "CHARTA ÚSMĚVU",
+      "h1": "S nejnovějšími inovacemi v lékařské technologii",
+      "h2": "Zde začíná pokračování dědictví",
+      "h3": "Jsme potomky Hesy-Ra",
+      "h4": "Navazujeme na odkaz prvního zubního lékaře v dějinách lidstva",
+      "h5": "Jehož význačné postavení dokládají",
+      "h6": "Vzácné vyřezávané dřevěné reliéfní desky",
+      "h7": "Objevené v jeho hrobce v Sakkáře",
+      "s1": "Na zubní klinice Magnificent Smile",
+      "s2": "Nevytváříme pouhý úsměv",
+      "s3": "Naopak, socháme skutečné umělecké dílo",
+      "s4": "Hodné vrytí do paměti všech, kdo jej spatří",
+      "s5": "Věnujeme pozornost každému jednotlivému detailu",
+      "s6": "Jako by šlo o korunu zdobící vaše rysy",
+      "s7": "Abyste odcházeli s úsměvem korunovaným",
+      "s8": "Královskou vznešeností a neotřesitelným sebevědomím"
+    }
+  },
+  "divisions": {
+    "badge": "NAŠE DIVIZE",
+    "headline": "Naše divize",
+    "subheadline": "Spojení zubní péče, průhledných rovnátek a digitálního řemesla.",
+    "clinics": {
+      "badge": "ZUBNÍ KLINIKY",
+      "title": "Zubní kliniky",
+      "copy": "Personalizovaná zubní péče na našich pobočkách v Hurghadě, Sheikh Zayed a Gíze.",
+      "cta": "Prozkoumat ošetření",
+      "perks": [
+        "3 špičkové kliniky v Hurghadě, Sheikh Zayed a Gíze",
+        "8 specializovaných zubních oborů pod vedením předních konzultantů",
+        "Nejmodernější 3D CBCT diagnostické zobrazování a digitální skenování"
+      ]
+    },
+    "aligners": {
+      "badge": "THE MAGNIFICENT ALIGNERS",
+      "title": "The Magnificent Aligners",
+      "copy": "Váš vysněný úsměv s naprostou svobodou; neviditelná rovnátka, která cestují s vámi, doplněná plynulým vzdáleným dohledem lékaře.",
+      "cta": "Objevit rovnátka",
+      "perks": [
+        "Vhodná na cesty s plynulou vzdálenou a online kontrolou lékařem",
+        "Snadno snímatelná při jídle, výjimečných příležitostech a každodenní ústní hygieně",
+        "100% křišťálově čistá a neviditelná pro sebevědomý úsměv bez drátků"
+      ]
+    },
+    "lab": {
+      "badge": "LABORATOŘ MAGNIFICENT SMILE",
+      "title": "Zubní laboratoř Magnificent Smile",
+      "copy": "Digitální design a zubní řemeslo pro náhrady vytvářené v přímé spolupráci s klinickými lékaři.",
+      "cta": "Prozkoumat naši laboratoř",
+      "perks": [
+        "Rychlý digitální design a zhotovení náhrad v přímé součinnosti s lékaři",
+        "Německé a švýcarské 5-Axis přesné frézovací stroje a soustruhy",
+        "Extrémně odolné zirkonové materiály a autentické vícevrstvé fazety E.max"
+      ]
+    }
+  },
+  "locationsBooking": {
+    "badge": "NAŠE POBOČKY",
+    "headline": "Tři lokality. Jeden velkolepý úsměv.",
+    "websiteCopy": "Najděte si nejbližší pobočku a požádejte o konzultaci.",
+    "bookCta": "Objednat konzultaci",
+    "branches": {
+      "hurghada": {
+        "name": "Hurghada",
+        "anchor": "hurghada",
+        "address": "Al Kawthar, Metro St., Hurghada, Rudé moře",
+        "phone": "01122208262",
+        "phoneRaw": "+201122208262"
+      },
+      "zayed": {
+        "name": "Beverly Hills — Sheikh Zayed",
+        "anchor": "sheikh-zayed",
+        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed",
+        "phone": "01114159449",
+        "phoneRaw": "+201114159449"
+      },
+      "giza": {
+        "name": "Pyramids Road — Gíza",
+        "anchor": "giza",
+        "address": "El Taawun, Haram St., Gíza",
+        "phone": "01124336636",
+        "phoneRaw": "+201124336636"
+      }
+    },
+    "branchBadges": {
+      "hurghada": "POBOČKA HURGHADA",
+      "zayed": "POBOČKA SHEIKH ZAYED",
+      "giza": "POBOČKA GÍZA"
+    },
+    "bookAnyCta": "Objednat na kterékoli pobočce"
+  },
+  "treatmentsPage": {
+    "headline": "Péče o každý detail vašeho úsměvu.",
+    "websiteCopy": "Prozkoumejte naše oblasti ošetření a objednejte si konzultaci, kde probereme vaše potřeby.",
+    "bookCta": "Objednat konzultaci",
+    "discoverAligners": "Objevit průhledná rovnátka",
+    "galleryHeadline": "Prohlédněte si naše výsledky.",
+    "closingCopy": "Nejste si jisti, kde začít? Objednejte si konzultaci a prodiskutujte svůj úsměv.",
+    "closingCta": "Objednat konzultaci",
+    "cards": [
+      {
+        "id": "cosmetic",
+        "title": "Design úsměvu a estetická stomatologie",
+        "desc": "Objevte design úsměvu, fazety a estetická ošetření přizpůsobená vašemu úsměvu."
+      },
+      {
+        "id": "implants",
+        "title": "Zubní implantáty",
+        "desc": "Proberte možnosti náhrady chybějících zubů pomocí zubních implantátů."
+      },
+      {
+        "id": "ortho",
+        "title": "Ortodoncie",
+        "desc": "Prozkoumejte možnosti úpravy postavení zubů, včetně průhledných rovnátek.",
+        "hasAlignersLink": true
+      },
+      {
+        "id": "crowns",
+        "title": "Korunky a můstky",
+        "desc": "Obnovte poškozené nebo chybějící zuby individuálně navrženými korunkami a můstky."
+      },
+      {
+        "id": "endo",
+        "title": "Ošetření kořenových kanálků",
+        "desc": "Péče zaměřená na záchranu zubů postižených onemocněním zubní dřeně a kořenového systému."
+      },
+      {
+        "id": "perio",
+        "title": "Péče o dásně",
+        "desc": "Vyšetření a odborná péče o dásně, které tvoří oporu vašemu úsměvu."
+      },
+      {
+        "id": "pediatric",
+        "title": "Dětská stomatologie",
+        "desc": "Zubní péče a preventivní vedení pro zdravý růst dětského chrupu."
+      },
+      {
+        "id": "general",
+        "title": "Praktická a preventivní stomatologie",
+        "desc": "Pravidelné prohlídky a preventivní péče na podporu zdraví vaší ústní dutiny."
+      }
+    ],
+    "vipService": {
+      "badge": "VIP EXKLUZIVNÍ ZÁŽITEK",
+      "tag": "Protetika za pouhých 24 hodin",
+      "title": "Aktivace VIP služby",
+      "subtitle": "Elitní stomatologická cesta spojující naprosté soukromí, zakázkový komfort a ultrarychlé dodání protetiky do 24 hodin.",
+      "features": {
+        "team": {
+          "title": "Vyhrazený multidisciplinární tým",
+          "desc": "Přímý dohled a nepřetržitá péče předních konzultantů napříč všemi stomatologickými obory."
+        },
+        "room": {
+          "title": "Soukromý samostatný apartmán",
+          "desc": "Exkluzivní sterilní VIP klinické zázemí poskytující maximální pohodlí, klid a naprostou diskrétnost pro vás i váš doprovod."
+        },
+        "speed": {
+          "title": "Dodání protetiky za pouhých 24 hodin",
+          "desc": "Okamžitá digitální výroba CAD/CAM v naší švýcarské laboratoři a finální nasazení do pouhých 24 hodin."
+        }
+      },
+      "cta": "Vyžádat VIP službu",
+      "availability": "Dostupné k aktivaci ke kterémukoli specializovanému zubnímu ošetření"
+    },
+    "heroBadge": "SPECIALIZOVANÁ OŠETŘENÍ",
+    "heroCaption": "Komplexní odborná péče • 8 oborů",
+    "videoStoriesBtn": "Videopříběhy",
+    "smileGalleryBtn": "Galerie úsměvů",
+    "specialtiesHeading": "Naše komplexní nabídka ošetření",
+    "specialtiesDesc": "Výjimečná klinická péče vedená oddanými specialisty s pokročilou 3D digitální diagnostikou.",
+    "requestVisit": "Požádat o návštěvu",
+    "vipWhatsappMsg": "Dobrý den, rád(a) bych se informoval(a) o VIP exkluzivní službě na klinice Magnificent Smile a objednal(a) si ji.",
+    "vipCallTitle": "Přímé volání na VIP službu",
+    "vipWhatsappLabel": "WhatsApp",
+    "gallery": {
+      "badge": "REÁLNÁ KLINICKÁ GALERIE ÚSMĚVŮ",
+      "desc": "Fotodokumentace reálných případů pacientů ve vysokém rozlišení provedených na našich klinikách s využitím švýcarských materiálů a digitální přesnosti.",
+      "duoDesc": "Dvě přítelkyně oslavující své nové zářivé úsměvy Hollywood Smile.",
+      "before": "Před",
+      "after": "Po",
+      "comingSoonTag": "Sekce All-on-6 již brzy",
+      "emptyTitle": "Momentálně nejsou k dispozici žádné případy",
+      "emptyDesc": "Do této sekce zatím nebyly přidány žádné položky — nové případy budou doplněny v budoucnu.",
+      "consultCta": "Naplánovat konzultaci úsměvu",
+      "filters": {
+        "all": "Všechny případy",
+        "veneers": "Fazety",
+        "hollywood": "Hollywood a dásně",
+        "crowns": "Korunky",
+        "implants": "All-on-6"
+      },
+      "cases": {
+        "case-allon6": {
+          "label": "Rekonstrukce celého oblouku All-on-6",
+          "tag": "Kompletní rehabilitace chrupu"
+        },
+        "case-hollywood": {
+          "label": "Proměna Hollywood Smile",
+          "tag": "Hollywood Smile"
+        },
+        "case-emax-veneers": {
+          "label": "Švýcarské fazety Emax",
+          "tag": "Keramické fazety / Kontaktní čočky na zuby"
+        },
+        "case-crowns-rehab": {
+          "label": "Zirkonová rehabilitace celého oblouku",
+          "tag": "Kompletní rehabilitace chrupu"
+        },
+        "case-bite-design": {
+          "label": "Korekce skusu a design úsměvu",
+          "tag": "Design úsměvu"
+        },
+        "case-veneer-precision": {
+          "label": "Precizní digitální fazety",
+          "tag": "Digitální fazety"
+        },
+        "case-duo-friends": {
+          "label": "Sdílený úspěšný příběh pacientek",
+          "tag": "Klinický důkaz"
+        },
+        "case-incisors-emax": {
+          "label": "Obnova řezáků a fazety E.max",
+          "tag": "Fazety E.max"
+        },
+        "case-hollywood-men": {
+          "label": "Pánský Hollywood Smile a bělení",
+          "tag": "Estetický úsměv"
+        },
+        "case-gingival-contour": {
+          "label": "Úprava linie dásní",
+          "tag": "Design dásní"
+        }
+      },
+      "comingSoonTitle": "Sekce All-on-6 již brzy",
+      "comingSoonDesc": "Do této sekce zatím nebyly přidány žádné položky — nové případy budou doplněny v budoucnu."
+    },
+    "videos": {
+      "badge": "AUTENTICKÉ VIDEOPŘÍBĚHY",
+      "heading": "Poslechněte si přímo naše pacienty",
+      "desc": "Podívejte se na autentické výpovědi pacientů o jejich cestě za novým úsměvem, klinické zkušenosti a výsledcích před a po.",
+      "items": [
+        {
+          "title": "Švýcarské fazety Emax",
+          "description": "Naše pacientka sdílí svou osobní cestu k obnovení plné žvýkací funkce a sebevědomého úsměvu po výrazném opotřebení zubů.",
+          "patientTag": "Ověřená pacientka • Švýcarské fazety Emax",
+          "specs": [
+            "Obnovení plné a bezbolestné žvýkací schopnosti",
+            "100% přirozeně vypadající švýcarské fazety Emax",
+            "Pečlivá pooperační klinická péče"
+          ]
+        },
+        {
+          "title": "Proměna Hollywood Smile",
+          "description": "Skutečná zkušenost pacienta s návrhem Hollywood Smile a zubním uměním v Magnificent Smile.",
+          "patientTag": "Ověřený pacient • Návrh Hollywood Smile",
+          "specs": [
+            "3D Digitální design úsměvu (DSD)",
+            "Přirozená harmonie s estetikou obličeje",
+            "Pohodlný, bezbolestný klinický protokol"
+          ]
+        },
+        {
+          "title": "Reference úsměvu pacientky",
+          "description": "Naše pacientka sdílí svou spokojenost se specializovanou péčí a estetickou precizností.",
+          "patientTag": "Ověřená pacientka • Rehabilitace úsměvu",
+          "specs": [
+            "Komplexní 3D diagnostický sken",
+            "Přímý dohled konzultanta",
+            "Trvalé výsledky zářivého úsměvu"
+          ]
+        }
+      ]
+    }
+  },
+  "clinicsPage": {
+    "headline": "Najděte svou kliniku Magnificent Smile.",
+    "websiteCopy": "Navštivte nás v Hurghadě, Sheikh Zayed nebo Gíze. Vyberte si pobočku a kontaktujte náš tým nebo požádejte o termín.",
+    "bookBranch": "Objednat na tuto pobočku",
+    "call": "Zavolat na pobočku",
+    "whatsapp": "WhatsApp",
+    "formHeading": "Požádat o termín",
+    "formNotice": "Upozornění: Jedná se o žádost o termín. Náš tým vás bude kontaktovat za účelem potvrzení dostupnosti a podrobností návštěvy.",
+    "fullName": "Celé jméno",
+    "phone": "Telefonní číslo",
+    "preferredBranch": "Preferovaná pobočka",
+    "treatmentOfInterest": "Požadované ošetření",
+    "preferredDateTime": "Preferované datum / čas",
+    "message": "Zpráva",
+    "submitButton": "Odeslat žádost o termín",
+    "submitting": "Odesílání žádosti...",
+    "success": "Děkujeme za vaši žádost. Náš tým vás bude kontaktovat, aby potvrdil dostupnost a podrobnosti vašeho termínu.",
+    "error": "Vaši žádost se nepodařilo odeslat. Zkuste to prosím znovu nebo zavolejte přímo na vybranou pobočku.",
+    "branches": [
+      {
+        "id": "hurghada",
+        "name": "Hurghada",
+        "address": "Al Kawthar, Metro St., Hurghada, Rudé moře",
+        "phone": "01122208262",
+        "phoneRaw": "+201122208262",
+        "mapUrl": "https://maps.google.com/?q=Al+Kawthar+Metro+St+Hurghada+Egypt"
+      },
+      {
+        "id": "sheikh-zayed",
+        "name": "Beverly Hills — Sheikh Zayed",
+        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed",
+        "phone": "01114159449",
+        "phoneRaw": "+201114159449",
+        "mapUrl": "https://maps.google.com/?q=Icon+Mall+Gate+9+Beverly+Hills+Sheikh+Zayed+Egypt"
+      },
+      {
+        "id": "giza",
+        "name": "Pyramids Road — Gíza",
+        "address": "El Taawun, Haram St., Gíza",
+        "phone": "01124336636",
+        "phoneRaw": "+201124336636",
+        "mapUrl": "https://maps.google.com/?q=El+Taawun+Haram+St+Giza+Egypt"
+      }
+    ],
+    "treatmentOptions": [
+      "Nejsem si jistý/á / Obecná konzultace",
+      "VIP protetika (pouze 24 hodin)",
+      "Průhledná rovnátka",
+      "Design úsměvu a estetická stomatologie",
+      "Zubní implantáty",
+      "Ortodoncie",
+      "Korunky a můstky",
+      "Ošetření kořenových kanálků",
+      "Péče o dásně",
+      "Dětská stomatologie",
+      "Praktická a preventivní stomatologie"
+    ],
+    "heroBadge": "NAŠE KLINIKY A OBJEDNÁVÁNÍ",
+    "heroCaption": "3 špičkové kliniky • Hurghada • Zayed • Gíza",
+    "heroBookBtn": "Objednat termín",
+    "heroExploreBtn": "Prozkoumat pobočky",
+    "branchesHeading": "Naše špičkové klinické pobočky",
+    "branchesDesc": "Vybavené nejmodernější digitální stomatologií a sterilizačními protokoly evropského standardu.",
+    "clinicalBranchTag": "KLINICKÁ POBOČKA",
+    "viewMap": "Zobrazit mapu a trasu",
+    "bookThisBranch": "Objednat na této pobočce",
+    "whatsappBranchMsg": "Dobrý den, rád(a) bych se informoval(a) o termínech na pobočce ({branch}) kliniky Magnificent Smile.",
+    "branchList": {
+      "hurghada": {
+        "name": "Hurghada",
+        "address": "Al Kawthar, Metro St., Hurghada, Rudé moře"
+      },
+      "sheikh-zayed": {
+        "name": "Beverly Hills — Sheikh Zayed",
+        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed"
+      },
+      "giza": {
+        "name": "Pyramids Road — Gíza",
+        "address": "El Taawun, Haram St., Gíza"
+      }
+    },
+    "booking": {
+      "whatsappReady": "Žádost pro WhatsApp je připravena",
+      "whatsappOpenedDesc": "WhatsApp se otevřel s údaji vaší rezervace pro pobočku v Hurghadě; dokončete odeslání přímo v aplikaci WhatsApp.",
+      "fullNamePlaceholder": "Zadejte své celé jméno",
+      "phonePlaceholder": "+20 1XX XXX XXXX",
+      "datePlaceholder": "např. neděle odpoledne nebo 17:00",
+      "messagePlaceholder": "Jakékoli další poznámky nebo dotazy...",
+      "conciergeTitle": "Recepce péče o pacienty",
+      "conciergeSubtitle": "Přímé linky poboček",
+      "confirmNotice": "Všechny žádosti o termín jsou obratem ověřovány telefonicky nebo přes WhatsApp naším klinickým týmem.",
+      "whatsappBranchInquiry": "Dobrý den, rád(a) bych se informoval(a) o termínech na pobočce ({branch}) v Magnificent Smile.",
+      "whatsappFormHeader": "📋 *Nová žádost o objednání — Kliniky Magnificent Smile*",
+      "whatsappFormName": "Celé jméno",
+      "whatsappFormPhone": "Telefon",
+      "whatsappFormBranch": "Preferovaná pobočka",
+      "whatsappFormTreatment": "Požadované ošetření",
+      "whatsappFormDate": "Preferované datum/čas",
+      "whatsappFormNotes": "Poznámky",
+      "hotlines": {
+        "hurghada": "Pobočka Hurghada",
+        "zayed": "Sheikh Zayed (Beverly Hills)",
+        "giza": "Gíza (Pyramids Road)"
+      }
+    }
+  },
+  "alignersPage": {
+    "headline": "Čistý přístup k vašemu úsměvu.",
+    "websiteCopy": "The Magnificent Aligners nabízí průhledná, snímatelná rovnátka navržená podle individuálního léčebného plánu.",
+    "bookCta": "Objednat posouzení rovnátek",
+    "benefitsHeading": "Výhody The Magnificent Aligners",
+    "benefits": [
+      {
+        "title": "Ideální na cestování",
+        "caption": "Obdržíte kompletní sadu rovnátek a můžete svobodně cestovat po celém světě bez pevných termínů návštěv na klinice."
+      },
+      {
+        "title": "Diskrétní vzhled",
+        "caption": "Zcela čirá a prakticky neviditelná pro sebevědomý úsměv bez drátků a zámečků."
+      },
+      {
+        "title": "Vzdálený dohled bez častých kontrol",
+        "caption": "Sledujte postup vyrovnávání zubů z domova či z cest bez opakovaných návštěv kliniky."
+      },
+      {
+        "title": "Snímatelná a flexibilní",
+        "caption": "Snadno snímatelná při jídle, výjimečných událostech i bezproblémovém každodenním čištění zubů."
+      },
+      {
+        "title": "Každodenní pohodlí",
+        "caption": "Laserem začištěné hladké okraje přesně kopírující linii dásní bez podráždění a bolesti."
+      },
+      {
+        "title": "Snadná hygiena a péče",
+        "caption": "Rychlá a jednoduchá rutina čištění udržující vaše rovnátka křišťálově čistá, svěží a hygienická."
+      }
+    ],
+    "journeyHeading": "Průběh léčby",
+    "journeySteps": [
+      {
+        "step": "1",
+        "title": "Konzultace a digitální sken",
+        "desc": "Precizní 3D optické snímání vašich zubů."
+      },
+      {
+        "step": "2",
+        "title": "Plánování léčby",
+        "desc": "Individuální digitální simulace pohybu zubů."
+      },
+      {
+        "step": "3",
+        "title": "Výroba rovnátek",
+        "desc": "Precizní výroba vaší sady rovnátek."
+      },
+      {
+        "step": "4",
+        "title": "Nošení a kontroly",
+        "desc": "Každodenní nošení rovnátek s pravidelnými kontrolami."
+      },
+      {
+        "step": "5",
+        "title": "Retence",
+        "desc": "Dlouhodobé udržení vašeho nově srovnaného úsměvu."
+      }
+    ],
+    "galleryHeading": "Objevte proměny s rovnátky",
+    "faqsHeading": "Často kladené otázky",
+    "faqs": [
+      {
+        "q": "Jsou pro mě tato rovnátka vhodná?",
+        "a": "Vhodnost léčby se určuje po klinickém posouzení vašich zubů a skusu."
+      },
+      {
+        "q": "Jak dlouho bude léčba trvat?",
+        "a": "Váš lékař vám vysvětlí předpokládanou délku léčby po posouzení vašeho případu."
+      },
+      {
+        "q": "Jak mám rovnátka nosit a pečovat o ně?",
+        "a": "Řiďte se pokyny svého lékaře ohledně nošení, čištění a výměny jednotlivých dlah."
+      },
+      {
+        "q": "Budu potřebovat následné kontroly?",
+        "a": "Odborné následné kontroly jsou součástí vašeho léčebného plánu."
+      }
+    ],
+    "patientCta": "Objednat vyšetření",
+    "dentistPrompt": "Jste zubní lékař a máte zájem o spolupráci se systémem The Magnificent Aligners?",
+    "dentistCta": "Prozkoumat spolupráci",
+    "heroCaption": "Křišťálově čisté • Pokročilá polymerová technologie",
+    "advantagesBadge": "VÝHODY NAŠICH ROVNÁTEK",
+    "advantagesCaption": "Prakticky neviditelné • Snadný každodenní život",
+    "journeyDesc": "Pět přesných, digitálně naplánovaných milníků od 3D diagnostického skenu až po váš dokonalý úsměv.",
+    "faqDesc": "Jasné klinické odpovědi ohledně délky léčby, každodenního pohodlí a péče o rovnátka.",
+    "closingTitle": "Začněte svou cestu za novým úsměvem",
+    "closingPatientDesc": "Objednejte si konzultaci s klinickým posouzením a objevte ideální plán pro svůj úsměv pomocí 3D simulace.",
+    "closingDentistDesc": "Zakázková výroba průhledných rovnátek navržená pro vaši ordinaci s certifikovaným digitálním plánováním.",
+    "badgeTitle": "THE MAGNIFICENT ALIGNERS",
+    "100PercentClear": "100% průhledné",
+    "exploreSystem": "Prozkoumat systém"
+  },
+  "labPage": {
+    "brandName": "Zubní laboratoř Magnificent Smile",
+    "headline": "Řemeslné mistrovství nad očekávání... Preciznost, která povyšuje umění tvorby úsměvu.",
+    "websiteCopy": "Kde se preciznost setkává s uměleckou kreativitou.\nV zubní laboratoři Magnificent Smile věříme, že dokonalost spočívá v těch nejjemnějších detailech a že vytvoření perfektního úsměvu je umění spojující hlubokou odbornost, mistrovské řemeslo a nejmodernější digitální stomatologii.\nSpojujeme prémiové materiály s pokročilou technologií a poskytujeme komplexní řešení v oblasti zubních kontaktních čoček (fazet), korunek, můstků, náhrad nesených implantáty a průhledných rovnátek.\nMistrovství v každém detailu... výjimečnost v každém úsměvu.",
+    "techBadge": "TECHNOLOGIE 5-Axis CAD/CAM • NEJPOKROČILEJŠÍ NA SVĚTĚ",
+    "managerName": "Pan Abdulkader Dorgham",
+    "managerTitle": "Generální manažer zubní laboratoře",
+    "servicesHeading": "Služby laboratoře",
+    "services": [
+      {
+        "title": "Digitální protetický náhled",
+        "desc": "Náhled plánované protetické náhrady pro podporu konzultace a posouzení designu."
+      },
+      {
+        "title": "Ultratenké vysoce estetické švýcarské fazety",
+        "desc": "Řešení pomocí fazet s důrazem na jemné detaily a špičkovou estetiku."
+      },
+      {
+        "title": "Vícevrstvý E.max a zirkon",
+        "desc": "Výběr protetických materiálů přesně podle požadavků konkrétního případu."
+      },
+      {
+        "title": "Vysokopevnostní zirkon",
+        "desc": "Zirkonové náhrady pro případy vyžadující maximální pevnost a funkčnost."
+      },
+      {
+        "title": "Implantátové náhrady na titanovém třmenu",
+        "desc": "Pokročilá protetická řešení na implantátech s využitím precizně frézovaných titanových třmenů."
+      },
+      {
+        "title": "Flexibilní snímatelné náhrady",
+        "desc": "Pružné snímatelné protetické varianty pro vhodné klinické případy."
+      },
+      {
+        "title": "Přímý 3D tisk průhledných rovnátek",
+        "desc": "Spolupráce s lékaři na dodávkách nejmodernějších přímo tištěných průhledných rovnátek prostřednictvím špičkové 3D technologie Graphy."
+      }
+    ],
+    "galleryHeading": "Vytvořeno do posledního detailu",
+    "gallerySub": "Pravé fazety, korunky, můstky, implantátové náhrady a další laboratorní práce.",
+    "techHeading": "Technologie a materiály",
+    "techList": [
+      "CAD/CAM",
+      "Digitální design úsměvu",
+      "3D tisk",
+      "E.max",
+      "Zirkon",
+      "Titanový třmen"
+    ],
+    "closingCopy": "Proberme váš další případ.",
+    "closingCta": "Spolupracovat s naší laboratoří",
+    "servicesBadge": "SLUŽBY NAŠÍ LABORATOŘE",
+    "servicesTagline": "Vytvořeno s precizností. Navrženo pro dokonalost.",
+    "dualShowcase": "Duální prezentace",
+    "veneerCraft": "Řemeslo fazet",
+    "smileResult": "Výsledný úsměv",
+    "labCraft": "Laboratorní mistrovství",
+    "swissVeneers": "Švýcarské ultratenké fazety",
+    "finalResult": "Finální výsledek",
+    "radiantSmile": "Zářivý Hollywood Smile",
+    "craftCaption": "Mistrovství švýcarských ultratenkých fazet • Vlastní mikropřesnost",
+    "resultCaption": "Finální klinická proměna • Dokonalost královského Hollywood Smile",
+    "bottomCaption": "Švýcarské ultratenké fazety a zubní kontaktní čočky • Od laboratorní preciznosti k dokonalému úsměvu",
+    "materialsGallery": [
+      "Ultratenké estetické fazety",
+      "Vícevrstvé zirkonové a E.max korunky",
+      "Precizní implantátová protetika na titanovém třmenu"
+    ]
+  },
+  "forDentistsPage": {
+    "headline": "Vaše případy. Naše řemeslo.",
+    "websiteCopy": "Spojte se se zubní laboratoří Magnificent Smile a prodiskutujte protetické práce, digitální design a služby průhledných rovnátek pro vaši praxi.",
+    "caseRequirementsHeading": "Požadavky na případ",
+    "caseRequirementsQ": "Co je potřeba zaslat?",
+    "caseRequirementsA": "Požadavky závisí na požadované službě. Kontaktujte náš tým pro potvrzení potřebných skenů či otisků, klinických fotografií, údajů o odstínu a laboratorního zadání pro váš případ.",
+    "faqsHeading": "Často kladené otázky",
+    "faqs": [
+      {
+        "q": "Které služby mohu poptat?",
+        "a": "Fazety, korunky a můstky, implantátovou protetiku, snímatelné náhrady, digitální design a průhledná rovnátka."
+      },
+      {
+        "q": "Jak získám cenovou nabídku?",
+        "a": "Zašlete nám specifikaci svého případu, aby náš tým mohl potvrdit rozsah práce a cenovou kalkulaci."
+      },
+      {
+        "q": "Jaká je doba zhotovení?",
+        "a": "Termín výroby a doručení bude potvrzen individuálně pro každý případ."
+      },
+      {
+        "q": "Jak mohu zaslat digitální soubory?",
+        "a": "Kontaktujte laboratoř pro potvrzení podporovaných formátů a způsobu odeslání."
+      }
+    ],
+    "formHeading": "Odborný poptávkový formulář",
+    "formNotice": "Spojte se s naším laboratorním týmem ohledně protetických prací, digitálního designu a průhledných rovnátek.",
+    "dentistName": "Jméno lékaře",
+    "clinicName": "Název kliniky",
+    "cityCountry": "Město / Země",
+    "phone": "Telefonní číslo",
+    "requiredService": "Požadovaná služba",
+    "email": "E-mail (volitelně)",
+    "enquiryDetails": "Podrobnosti poptávky (volitelně)",
+    "submitButton": "Odeslat poptávku",
+    "submitting": "Odesílání poptávky...",
+    "success": "Děkujeme za vaši poptávku. Náš laboratorní tým vás bude kontaktovat za účelem projednání vašich požadavků.",
+    "error": "Vaši poptávku se nepodařilo odeslat. Zkuste to prosím znovu.",
+    "serviceOptions": [
+      "Fazety",
+      "Korunky a můstky",
+      "Implantátové náhrady",
+      "Snímatelné náhrady",
+      "Digitální design",
+      "Průhledná rovnátka",
+      "Jiné"
+    ],
+    "heroBadge": "PRO ZUBNÍ LÉKAŘE",
+    "submitEnquiryBtn": "Odeslat poptávku případu",
+    "standardsTitle": "Klinické B2B standardy",
+    "standardsSubtitle": "Mikronová přesnost • Přímá podpora",
+    "standardsList": [
+      "Přímá komunikace s manažerem laboratoře Abdulkaderem Dorghamem",
+      "Certifikované švýcarské a německé materiály (Ivoclar, Bredent)",
+      "Podpora digitálních STL skenů i konvenčních otisků",
+      "Garantované termíny dodání se zabezpečenou kurýrní přepravou"
+    ],
+    "faqDesc": "Provozní informace o kurýrním doručování a kompatibilitě skenerů.",
+    "enquiry": {
+      "sentTitle": "Poptávka odeslána",
+      "namePlaceholder": "MUDr. / Dr. Celé jméno",
+      "clinicPlaceholder": "Název kliniky nebo centra",
+      "cityPlaceholder": "Město, Země",
+      "detailsPlaceholder": "Podrobnosti případu, materiály nebo specifické požadavky...",
+      "partnershipTitle": "Spolehlivé laboratorní partnerství",
+      "partnershipSubtitle": "Klinická preciznost • Spolehlivé doručení",
+      "partnershipPoints": [
+        "Přímá linka na manažera laboratoře Abdulkadera Dorghama",
+        "Digitální náhled a simulace odstínu před frézováním",
+        "Švýcarský E.max a německé certifikované zirkonové materiály",
+        "Zabezpečené celostátní kurýrní doručení do všech guvernorátů"
+      ],
+      "reviewNotice": "Poptávky lékařů a podrobnosti případů jsou naším technickým týmem posuzovány obratem během ordinačních hodin.",
+      "badge": "B2B KLINICKÁ POPTÁVKA"
+    }
+  },
+  "heritagePage": {
+    "hero": {
+      "badge": "2600 př. n. l. • PRVNÍ ZUBNÍ LÉKAŘ V ZAZNAMENANÝCH DĚJINÁCH",
+      "heading": "Odkaz Hesy-Ra",
+      "subheading": "4 600 let zubního mistrovství: Pokračování cesty prvního zaznamenaného zubního lékaře na světě",
+      "desc": "Inspirováno pamětními nástěnnými deskami muzejní úrovně na klinikách Magnificent Smile. Naskenujte QR kód na stěnách našich klinik a objevte starověké hieroglyfické nápisy a královskou filozofii, která utváří každý úsměv, jenž tvoříme.",
+      "quickJumpLabel": "Nástěnné desky na klinice (kliknutím přejdete):",
+      "plaque1Btn": "Deska I: Odkaz Hesy-Ra",
+      "plaque2Btn": "Deska II: Královské mistrovské dílo",
+      "plaque1Tag": "Deska I (Sakkára)",
+      "plaque2Tag": "Deska II (Filozofie)",
+      "hesyRaTitle": "WER-IBEH-SENJW",
+      "hesyRaSub": "Vrchní zubní lékař a lékař krále Džosera • 2600 př. n. l.",
+      "hesyRaCaption": "První zaznamenaný zubní lékař v dějinách lidstva • Sakkára",
+      "viewPlaqueBtn": "Zobrazit desku"
+    },
+    "plaque1": {
+      "id": "hesy-ra",
+      "plaqueNumber": "Deska I",
+      "badge": "NÁSTĚNNÁ DESKA I • SAKKÁRA – 3. DYNASTIE",
+      "title": "Jsme potomky Hesy-Ra",
+      "subtitle": "Vrchního zubního lékaře a lékaře krále Džosera (kolem roku 2600 př. n. l.)",
+      "hieroglyphsTitle": "Původní hieroglyfický nápis na stěně kliniky",
+      "hieroglyphsText": "𓃀𓄿𓎛𓂧𓍿 𓄿𓃀𓏏𓎡𓄿𓂋𓄿𓏏 𓄿𓃭𓏏𓎡𓈖𓅱𓃭𓅱𓎼𓇌𓄿 𓄿𓃭𓏏𓃀𓇌𓏏\n𓄿𓅓𓏏𓂧𓄿𓂧 𓄿𓃭𓇋𓂋𓍿 𓇌𓃀𓂧𓄿 𓉔𓈖𓄿\n𓈖𓎛𓈖 𓄿𓎛𓆑𓄿𓂧 𓎛𓋴𓇌 𓂋𓂝\n𓈖𓅱𓄿𓋴𓃭 𓅓𓋴𓇌𓂋𓏏 𓄿𓈎𓂧𓅓 𓏏𓃀𓇌𓃀 𓄿𓋴𓈖𓄿𓈖 𓆑𓇌 𓏏𓄿𓂋𓇌𓐍 𓄿𓃭𓃀𓈙𓂋𓇌𓏏\n𓅱𓄿𓃭𓂧𓇌 𓏏𓈙𓉔𓂧 𓂝𓃭𓇌 𓅓𓎡𓄿𓈖𓏏𓉔\n𓄿𓃭𓄿𓃭𓅱𓄿𓎛 𓄿𓃭𓐍𓈙𓃀𓇌𓏏 𓄿𓃭𓈖𓄿𓂧𓂋𓏏\n𓄿𓃭𓏏𓇌 𓂝ُ𓍿𓂋 𓂝𓃭𓇌𓉔𓄿 𓆑𓇌 𓅓𓈎𓃀𓂋𓏏𓉔 𓃀𓋴𓈎𓄿𓂋𓏏",
+      "translationTitle": "Literární nápis vyrytý na klinice",
+      "translation": "S nejnovějšími inovacemi lékařských technologií,\nZde začíná pokračování dědictví.\nJsme potomky Hesy-Ra.\nNeseme dál odkaz prvního zaznamenaného zubního lékaře v dějinách lidstva, jehož vážené postavení zvěčňují vzácné vyřezávané dřevěné desky objevené v jeho hrobce v Sakkáře.",
+      "historicalContext": "Hesy-Ra byl váženým staroegyptským vysokým hodnostářem za 3. dynastie za vlády faraona Džosera. Nesl vznešený titul ‚Wer-ibeh-senjw‘ (Vrchní ze zubních lékařů a lékařů), čímž se stal prvním odborníkem zubního lékařství známým jménem v psané historii lidstva.",
+      "points": [
+        {
+          "title": "První v dějinách lidstva",
+          "desc": "Hrobka Hesy-Ra v Sakkáře z roku 2600 př. n. l. doložila úsvit vědeckého zubního lékařství ve starověkém Egyptě."
+        },
+        {
+          "title": "Vzácné desky z cedrového dřeva",
+          "desc": "Mistrovsky vyřezávané reliéfní desky z cedrového dřeva uchovávané v Egyptském muzeu v Káhiře zvěčňují jeho nástroje a aristokratické postavení."
+        },
+        {
+          "title": "Digitální špičková kontinuita",
+          "desc": "V Magnificent Smile spojujeme 4 600 let civilizace s moderní robotickou přesností 5-Axis a švýcarskou estetikou."
+        }
+      ]
+    },
+    "plaque2": {
+      "id": "royal-masterpiece",
+      "plaqueNumber": "Deska II",
+      "badge": "NÁSTĚNNÁ DESKA II • KLINICKÁ FILOZOFIE",
+      "title": "Tvorba královských mistrovských děl",
+      "subtitle": "Umělecká filozofie, která utváří každý úsměv v Magnificent Smile",
+      "hieroglyphsTitle": "Původní hieroglyfický nápis na stěně kliniky",
+      "hieroglyphsText": "𓈖𓎛𓈖 𓆑𓇌 𓂝𓇌𓄿𓂧𓏏 𓄿𓃭𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓄿𓃭𓂋𓄿𓇌𓄿𓂝𓏏\n𓃭𓄿 𓈖𓋴𓈖𓂝 𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓆑𓎛𓋴𓃀\n𓃀𓃭 𓈖𓈙𓎡𓃭 𓏏𓎛𓆑𓏏 𓆑𓈖𓇌𓏏\n𓏏𓋴𓏏𓎛𓈎 𓄿𓈖 𓏏𓈖𓈎𓈙 𓆑𓇌 𓂧𓄿𓎡𓂋𓏏 𓅓𓈖 𓇌𓂋𓄿𓉔𓄿\n𓈖𓂝𓄿𓅓𓃭 𓎡𓃭 𓏏𓆑𓋴𓇌𓃭𓏏\n𓎡𓅓𓄿 𓃭𓅱 𓎡𓄿𓈖𓏏 𓏏𓄿𓎼 𓇌𓊃𓇌𓈖 𓅓𓃭𓄿𓅓𓎛𓎡𓅓\n𓃭𓏏𓄡𓄿𓂧𓂋𓅱𓄿 𓃀𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓅓𓏏𓅱𓎼𓏏\n𓃀𓆑𓐍𓄿𓅓𓏏 𓄿𓃭𓅓𓃭𓅱𓎡 𓅱𓍿𓈎𓏏 𓃭𓄿 𓏏𓈎𓉔𓂋",
+      "translationTitle": "Literární nápis vyrytý na klinice",
+      "translation": "Na klinice Magnificent Smile nevytváříme pouhý úsměv — socháme umělecké dílo hodné vrytí do paměti všech, kdo jej spatří.\nKe každému detailu přistupujeme, jako by šlo o korunu zdobící vaše rysy, abyste odcházeli korunováni královskou vznešeností a nepřemožitelným sebevědomím.",
+      "historicalContext": "Ve staroegyptské civilizaci byly harmonie a krása posvátnými symboly věčné dokonalosti. Ke každému zubu, korunce a fazetě přistupujeme se stejnou posvátnou úctou k estetické bezchybnosti.",
+      "points": [
+        {
+          "title": "Umění obličeje na míru",
+          "desc": "Každý úsměv, který vytvoříme, je jedinečné umělecké dílo navržené tak, aby ladilo s architekturou obličeje a osobností každého pacienta."
+        },
+        {
+          "title": "Koruna elegance",
+          "desc": "Každá mikroskopická křivka je vyleštěna k královské dokonalosti a korunuje rysy vašeho obličeje nadčasovým aristokratickým půvabem."
+        },
+        {
+          "title": "Nepřemožitelné sebevědomí",
+          "desc": "Váš úsměv u nás není jen zubní péčí; je to aura královské síly a magnetické přítomnosti, která budí respekt."
+        }
+      ]
+    },
+    "qrBanner": {
+      "scannedBadge": "ŽIVÉ ZOBRAZENÍ NÁSTĚNNÉ DESKY KLINIKY",
+      "scannedHint": "Vítejte! Na tuto stránku jste se dostali naskenováním QR kódu na nástěnné desce na klinice Magnificent Smile.",
+      "sharePlaque": "Sdílet odkaz na desku",
+      "copied": "Odkaz zkopírován do schránky!"
+    },
+    "cta": {
+      "title": "Zažijte královské zubní umění na vlastní kůži",
+      "desc": "Rezervujte si individuální konzultaci v Magnificent Smile a objevte vrchol egyptské stomatologické dokonalosti.",
+      "btn": "Rezervovat konzultaci",
+      "labBtn": "Prozkoumat naši digitální laboratoř",
+      "labCardTitle": "Švýcarská digitální zubní laboratoř",
+      "labCardDesc": "Moderní pokračování odkazu Hesy-Ra se světovou robotickou přesností 5-Axis.",
+      "vipWhatsappMsg": "Dobrý den, rád(a) bych se informoval(a) o odkazu Hesy-Ra a objednal(a) si konzultaci v Magnificent Smile."
+    },
+    "nextPlaqueBtn": "Prozkoumat Desku II (Královské mistrovské dílo)",
+    "prevPlaqueBtn": "Zpět na Desku I (Hesy-Ra)",
+    "viewPlaqueBtn": "Zobrazit desku",
+    "plaqueUi": {
+      "cncBadge": "CNC vyřezávaná nástěnná deska na klinice",
+      "dualView": "Duální zobrazení",
+      "hieroglyphsTab": "Hieroglyfy",
+      "inscriptionTab": "Nápis",
+      "langLabel": "Jazyk:",
+      "qrCodeBtn": "QR kód",
+      "copied": "Zkopírováno!",
+      "copyLink": "Kopírovat odkaz",
+      "sacredGlyphsBadge": "Posvátné CNC znaky",
+      "ancientInscription": "Staroegyptský nápis",
+      "historicalContextLabel": "Historický kontext:",
+      "precisionCncHeader": "Precizní CNC nástěnný nápis",
+      "glyphsToggle": "Znaky",
+      "textToggle": "Text",
+      "sacredPharaonic": "Posvátné faraonské znaky",
+      "qrModalTitle": "QR kód: {plaqueNumber}",
+      "qrModalDesc": "Vytiskněte nebo vyryjte tento QR kód vedle nástěnné desky na klinice a nasměrujte návštěvníky přímo do této sekce.",
+      "qrCopied": "Odkaz zkopírován!",
+      "copyQrLink": "Kopírovat odkaz QR"
+    },
+    "ui": {
+      "historicalContextLabel": "Historický kontext:",
+      "langLabel": "Jazyk:",
+      "viewQrTitle": "Zobrazit QR kód pro stěnu kliniky",
+      "qrCodeBtn": "QR kód",
+      "copyLinkTitle": "Kopírovat přímý odkaz na tuto desku",
+      "copied": "Zkopírováno!",
+      "copyLink": "Kopírovat odkaz",
+      "precisionCncHeader": "Precizní CNC nástěnný nápis",
+      "glyphsToggle": "Znaky",
+      "textToggle": "Text",
+      "sacredGlyphsCaption": "Posvátné faraonské znaky",
+      "qrModalTitle": "QR kód: {plaqueNumber}",
+      "qrModalDesc": "Vytiskněte nebo vyryjte tento QR kód vedle nástěnné desky na klinice a nasměrujte návštěvníky přímo do této sekce.",
+      "qrCopied": "Odkaz zkopírován!",
+      "copyQrLink": "Kopírovat odkaz QR"
+    }
+  },
+  "common": {
+    "expandVideo": "Zvětšit video",
+    "expand": "Zvětšit",
+    "minimizeVideo": "Minimalizovat video",
+    "minimize": "Minimalizovat",
+    "closeVideo": "Zavřít video",
+    "close": "Zavřít",
+    "tapMinimizeOrOutside": "Klepnutím na minimalizaci nebo mimo okno se vrátíte",
+    "whatsapp": "WhatsApp",
+    "previousImage": "Předchozí obrázek",
+    "nextImage": "Další obrázek",
+    "bookConsultation": "Objednat konzultaci",
+    "forDoctors": "Pro lékaře",
+    "saqqara": "SAQQARA",
+    "saqqaraBadge": "SAQQARA"
+  },
+  "laboratoryHome": {
+    "directSupervision": "PŘÍMÝ TECHNICKÝ DOHLED",
+    "expertOversight": "Přímý odborný dohled zajišťující mikropřesné frézování 0,01 mm CAD/CAM a přirozenou vitální estetiku.",
+    "exploreLabCta": "Prozkoumat zubní laboratoř",
+    "forDentistsCta": "Pro zubní lékaře a doktory"
+  }
+}

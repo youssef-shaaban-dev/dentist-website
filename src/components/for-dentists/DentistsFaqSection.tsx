@@ -25,9 +25,7 @@ export function DentistsFaqSection() {
             {t("faqsHeading")}
           </h2>
           <p className="text-xs sm:text-sm text-[#2A3B56] font-body leading-relaxed">
-            {isRtl
-              ? "إجابات عملية حول بروتوكولات الشحن، والتوافق الرقمي مع ماسحات العيادات المختلفة."
-              : "Operational insights on courier dispatch and scanner compatibility."}
+            {t("faqDesc")}
           </p>
         </div>
 

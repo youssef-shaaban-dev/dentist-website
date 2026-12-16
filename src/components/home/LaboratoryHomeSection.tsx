@@ -26,6 +26,7 @@ interface LabService {
 
 export function LaboratoryHomeSection() {
   const t = useTranslations("labPage");
+  const tHome = useTranslations("laboratoryHome");
   const { isRtl, locale } = useLanguage();
   const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
 
@@ -165,7 +166,7 @@ export function LaboratoryHomeSection() {
           <div className="flex-1 text-center md:text-start flex flex-col justify-center">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/90 border border-[#DFBF57]/50 text-[#DFBF57] text-xs font-mono font-bold mb-2.5 w-fit mx-auto md:mx-0 shadow-xs">
               <ShieldCheck className="w-3.5 h-3.5 text-[#DFBF57]" />
-              <span>{isRtl ? "القيادة والإشراف الفني المباشر" : "DIRECT TECHNICAL SUPERVISION"}</span>
+              <span>{tHome("directSupervision")}</span>
             </div>
 
             <h3 className="text-xl sm:text-2xl lg:text-[28px] font-bold font-display text-white mb-1 leading-snug">
@@ -177,9 +178,7 @@ export function LaboratoryHomeSection() {
             </p>
 
             <p className="text-xs sm:text-sm text-[#FAF1DD]/85 font-body leading-relaxed mb-4 max-w-xl">
-              {isRtl
-                ? "إشراف هندسي وفني دقيق على تفريز الزيركونيا والفينير السويسري بنظام CAD/CAM لضمان مطابقة ميكرونية 0.01 ملم وتطابق لوني حيوي طبيعي."
-                : "Direct expert oversight ensuring 0.01mm micro-precision CAD/CAM milling and natural vital aesthetics."}
+              {tHome("expertOversight")}
             </p>
 
             {/* Integrated Materials & Tech Chips */}
@@ -239,7 +238,7 @@ export function LaboratoryHomeSection() {
             href={`/${locale}/laboratory`}
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white font-bold text-xs sm:text-sm uppercase tracking-wider shadow-md hover:shadow-lg transition-all font-body cursor-pointer"
           >
-            <span>{isRtl ? "استكشف خدمات المعمل بالكامل" : "Explore Dental Laboratory"}</span>
+            <span>{tHome("exploreLabCta")}</span>
             <ArrowIcon className="w-4 h-4 text-white" />
           </Link>
 
@@ -248,7 +247,7 @@ export function LaboratoryHomeSection() {
             className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white border border-[#C8A232]/60 text-[#0F266A] font-bold text-xs sm:text-sm uppercase tracking-wider hover:bg-[#FAF1DC]/60 transition-all font-body"
           >
             <Stethoscope className="w-4 h-4 text-[#9A5F13]" />
-            <span>{isRtl ? "بوابة الأطباء والتعاون" : "For Dentists & Doctors"}</span>
+            <span>{tHome("forDentistsCta")}</span>
           </Link>
         </div>
       </div>

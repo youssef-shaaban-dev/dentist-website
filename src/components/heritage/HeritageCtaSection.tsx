@@ -69,13 +69,11 @@ export function HeritageCtaSection() {
             </div>
 
             <h3 className="text-lg sm:text-xl font-bold font-display text-white mb-2">
-              {isRtl ? "المعمل الرقمي السويسري" : "Swiss Digital Dental Lab"}
+              {t("labCardTitle")}
             </h3>
 
             <p className="text-xs text-[#FAF1DD]/80 font-body max-w-xs mb-5 leading-relaxed">
-              {isRtl
-                ? "امتداد لإرث حسي رع بتقنيات الروبوتات خماسية المحاور 5-Axis الأحدث عالمياً."
-                : "The modern continuation of Hesy-Ra with world-leading 5-Axis robotic precision."}
+              {t("labCardDesc")}
             </p>
 
             <Link

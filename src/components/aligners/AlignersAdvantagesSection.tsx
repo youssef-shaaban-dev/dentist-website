@@ -18,7 +18,7 @@ import {
 
 export function AlignersAdvantagesSection() {
   const t = useTranslations("alignersPage");
-  const { isRtl } = useLanguage();
+  const tCommon = useTranslations("common");
   const [isExpanded, setIsExpanded] = useState(false);
 
   const benefitIcons = [
@@ -52,7 +52,7 @@ export function AlignersAdvantagesSection() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#C8A232]/60 bg-white/90 shadow-xs mb-4 w-fit">
               <ShieldCheck className="w-3.5 h-3.5 text-[#955904]" />
               <span className="text-[11px] font-bold tracking-widest uppercase text-[#955904] font-mono">
-                {isRtl ? "مميزات التقويم الشفاف" : "OUR ALIGNERS ADVANTAGES"}
+                {t("advantagesBadge")}
               </span>
             </div>
 
@@ -97,7 +97,7 @@ export function AlignersAdvantagesSection() {
                   setIsExpanded(true);
                 }
               }}
-              aria-label={isRtl ? "تكبير الفيديو" : "Expand video"}
+              aria-label={tCommon("expandVideo")}
               className="group relative w-full aspect-video bg-[#0A1128] cursor-pointer"
             >
               <video
@@ -118,15 +118,13 @@ export function AlignersAdvantagesSection() {
                 className="absolute bottom-3 end-3 flex items-center gap-1.5 rounded-xl bg-[#020B1D]/90 hover:bg-[#020B1D] text-[#DFBF57] border border-[#C8A232]/60 px-3 py-1.5 text-xs font-mono font-bold shadow-lg transition group-hover:scale-105 cursor-pointer"
               >
                 <Maximize2 className="w-3.5 h-3.5" />
-                <span>{isRtl ? "تكبير" : "Expand"}</span>
+                <span>{tCommon("expand")}</span>
               </button>
             </div>
 
             <div className="p-3.5 bg-[#020B1D] border-t border-[#C8A232]/40 text-center">
               <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase">
-                {isRtl
-                  ? "تقويم غير مرئي بالكامل • حرية وراحة يومية"
-                  : "Virtually Invisible • Effortless Daily Living"}
+                {t("advantagesCaption")}
               </span>
             </div>
           </div>
@@ -144,19 +142,17 @@ export function AlignersAdvantagesSection() {
           >
             <div className="flex items-center justify-between px-4 py-3 bg-[#020B1D] border-b border-[#C8A232]/40">
               <span className="text-xs sm:text-sm font-mono font-bold text-[#DFBF57]">
-                {isRtl
-                  ? "تقويم غير مرئي بالكامل • حرية وراحة يومية"
-                  : "Virtually Invisible • Effortless Daily Living"}
+                {t("advantagesCaption")}
               </span>
 
               <button
                 type="button"
                 onClick={() => setIsExpanded(false)}
-                aria-label={isRtl ? "إغلاق الفيديو" : "Close video"}
+                aria-label={tCommon("closeVideo")}
                 className="inline-flex items-center gap-1 rounded-lg bg-[#0A1128] hover:bg-[#C8A232] text-[#DFBF57] hover:text-[#020B1D] border border-[#C8A232]/60 px-3 py-1 text-xs font-bold transition cursor-pointer"
               >
                 <X className="w-3.5 h-3.5" />
-                <span>{isRtl ? "إغلاق" : "Close"}</span>
+                <span>{tCommon("close")}</span>
               </button>
             </div>
 

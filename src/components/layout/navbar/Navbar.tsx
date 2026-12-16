@@ -16,8 +16,12 @@ import MobileNavbar, { NavItem } from "./MobileNavbar";
 const LANGUAGES: { code: Locale; label: string }[] = [
   { code: "en", label: "English" },
   { code: "ar", label: "العربية" },
-  { code: "fr", label: "Français" },
+  { code: "de", label: "Deutsch" },
   { code: "ru", label: "Русский" },
+  { code: "pl", label: "Polski" },
+  { code: "fr", label: "Français" },
+  { code: "es", label: "Español" },
+  { code: "cs", label: "Čeština" },
 ];
 
 export default function Navbar() {

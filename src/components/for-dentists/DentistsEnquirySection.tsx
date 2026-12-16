@@ -9,14 +9,14 @@ import { Stethoscope, CheckCircle2, AlertCircle, Send, Cpu } from "lucide-react"
 
 function DentistEnquiryForm() {
   const t = useTranslations("forDentistsPage");
-  const { isRtl } = useLanguage();
   const searchParams = useSearchParams();
 
+  const serviceOptions = (t.raw("serviceOptions") as string[] | undefined) ?? [];
   const serviceParam = searchParams.get("service");
   const isAligner = Boolean(serviceParam && serviceParam.toLowerCase().includes("aligner"));
   const defaultService = isAligner
-    ? (isRtl ? "تقويم شفاف" : "Clear Aligners")
-    : (isRtl ? "فينير وعدسات إيماكس (E.max)" : "E.max Veneers");
+    ? serviceOptions[1] ?? "Clear Aligners"
+    : serviceOptions[0] ?? "E.max Veneers";
 
   const [dentistName, setDentistName] = useState("");
   const [clinicName, setClinicName] = useState("");
@@ -54,7 +54,7 @@ function DentistEnquiryForm() {
       <div className="text-center mb-8">
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF6EE] text-[10px] font-mono font-bold text-[#955904] mb-2 border border-[#C8A232]/30">
           <Stethoscope className="w-3.5 h-3.5" />
-          <span>B2B CLINICAL ENQUIRY</span>
+          <span>{t("enquiry.badge")}</span>
         </div>
         <h2 className="text-2xl sm:text-3xl font-bold font-display text-[#012968] mb-2">
           {t("formHeading")}
@@ -68,7 +68,7 @@ function DentistEnquiryForm() {
         <div className="mb-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-800 text-xs sm:text-sm flex items-start gap-3">
           <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
           <div>
-            <p className="font-bold mb-1">{isRtl ? "تم إرسال الاستفسار بنجاح" : "Enquiry Sent"}</p>
+            <p className="font-bold mb-1">{t("enquiry.sentTitle")}</p>
             <p>{t("success")}</p>
           </div>
         </div>
@@ -93,7 +93,7 @@ function DentistEnquiryForm() {
               required
               value={dentistName}
               onChange={(e) => setDentistName(e.target.value)}
-              placeholder={isRtl ? "د. فلان الفلاني" : "Dr. Full Name"}
+              placeholder={t("enquiry.namePlaceholder")}
               className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body"
             />
           </div>
@@ -107,7 +107,7 @@ function DentistEnquiryForm() {
               required
               value={clinicName}
               onChange={(e) => setClinicName(e.target.value)}
-              placeholder={isRtl ? "اسم العيادة / المركز" : "Clinic or Center Name"}
+              placeholder={t("enquiry.clinicPlaceholder")}
               className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body"
             />
           </div>
@@ -124,7 +124,7 @@ function DentistEnquiryForm() {
               required
               value={cityCountry}
               onChange={(e) => setCityCountry(e.target.value)}
-              placeholder={isRtl ? "القاهرة، مصر" : "City, Country"}
+              placeholder={t("enquiry.cityPlaceholder")}
               className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body"
             />
           </div>
@@ -189,7 +189,7 @@ function DentistEnquiryForm() {
             rows={3}
             value={details}
             onChange={(e) => setDetails(e.target.value)}
-            placeholder={isRtl ? "تفاصيل الحالة أو المتطلبات الخاصة..." : "Case details, materials, or specific requirements..."}
+            placeholder={t("enquiry.detailsPlaceholder")}
             className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body resize-none"
           />
         </div>
@@ -211,7 +211,9 @@ function DentistEnquiryForm() {
 }
 
 export function DentistsEnquirySection() {
+  const t = useTranslations("forDentistsPage");
   const { isRtl } = useLanguage();
+  const partnershipPoints = (t.raw("enquiry.partnershipPoints") as string[] | undefined) ?? [];
 
   return (
     <section id="enquiry" className="relative w-full py-20 sm:py-28 px-0 overflow-hidden z-20 shadow-2xl">
@@ -237,21 +239,16 @@ export function DentistsEnquirySection() {
                 </div>
                 <div>
                   <h3 className="text-base font-bold font-display text-white">
-                    {isRtl ? "شراكة مهنية موثوقة" : "Trusted Laboratory Partnership"}
+                    {t("enquiry.partnershipTitle")}
                   </h3>
                   <span className="text-[11px] font-mono text-[#DFBF57]">
-                    {isRtl ? "دقة سريرية • تسليم دقيق" : "Clinical Precision • Reliable Dispatch"}
+                    {t("enquiry.partnershipSubtitle")}
                   </span>
                 </div>
               </div>
 
               <div className="space-y-4 mb-6">
-                {[
-                  isRtl ? "تواصل مباشر مع مدير المعمل أ. عبد القادر درغام" : "Direct line to Lab Manager Abdulkader Dorgham",
-                  isRtl ? "معاينة ومحاكاة رقمية قبل التصنيع النهائي" : "Digital preview and shade simulation prior to milling",
-                  isRtl ? "خامات Swiss E.max وخزف زركونيا معتمد دولياً" : "Swiss E.max & German certified zirconia materials",
-                  isRtl ? "توصيل سريع لكافة المحافظات مع شحن آمن" : "Secure nationwide courier dispatch across all governates",
-                ].map((item, idx) => (
+                {partnershipPoints.map((item, idx) => (
                   <div key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-[#E2E8F0]">
                     <div className="w-4 h-4 rounded-full bg-[#DFBF57]/20 border border-[#DFBF57] text-[#DFBF57] flex items-center justify-center shrink-0 mt-0.5">
                       <CheckCircle2 className="w-3 h-3" />
@@ -262,9 +259,7 @@ export function DentistsEnquirySection() {
               </div>
 
               <div className="p-3.5 rounded-xl bg-[#DFBF57]/10 border border-[#DFBF57]/30 text-[11px] text-[#E2E8F0] leading-relaxed">
-                {isRtl
-                  ? "يتم الرد على استفسارات الأطباء ومناقشة تفاصيل الحالات خلال ساعات العمل عبر الإدارة الفنية للمعمل."
-                  : "Doctor enquiries and case details are reviewed promptly during clinic hours by our technical team."}
+                {t("enquiry.reviewNotice")}
               </div>
             </div>
           </div>

@@ -2,6 +2,7 @@
 
 import React, { useState, useCallback } from "react";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { ImageLightbox } from "@/components/ui/ImageLightbox";
 
@@ -26,6 +27,7 @@ export function BranchImageSlider({
   showArrows = true,
   isRtl = false,
 }: BranchImageSliderProps) {
+  const tCommon = useTranslations("common");
   const normalizedImages = Array.isArray(images) ? images : images ? [images] : [];
   const validImages = normalizedImages.filter(Boolean);
 
@@ -146,7 +148,7 @@ export function BranchImageSlider({
           <button
             type="button"
             onClick={isRtl ? handleNext : handlePrev}
-            aria-label={isRtl ? "Next image" : "Previous image"}
+            aria-label={isRtl ? tCommon("nextImage") : tCommon("previousImage")}
             className="absolute left-2 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-black/55 hover:bg-black/75 text-white flex items-center justify-center backdrop-blur-xs transition-colors cursor-pointer"
           >
             <ChevronLeft className="w-4 h-4" />
@@ -154,7 +156,7 @@ export function BranchImageSlider({
           <button
             type="button"
             onClick={isRtl ? handlePrev : handleNext}
-            aria-label={isRtl ? "Previous image" : "Next image"}
+            aria-label={isRtl ? tCommon("previousImage") : tCommon("nextImage")}
             className="absolute right-2 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-black/55 hover:bg-black/75 text-white flex items-center justify-center backdrop-blur-xs transition-colors cursor-pointer"
           >
             <ChevronRight className="w-4 h-4" />

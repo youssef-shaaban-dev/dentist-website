@@ -26,9 +26,7 @@ export function AlignersFaqSection() {
             {t("faqsHeading")}
           </h2>
           <p className="text-xs sm:text-sm text-[#2A3B56] font-body leading-relaxed">
-            {isRtl
-              ? "إجابات شافية ومباشرة حول مدة العلاج، والراحة اليومية، وكيفية العناية بالتقويم الشفاف."
-              : "Clear clinical answers regarding treatment duration, daily comfort, and aligner care."}
+            {t("faqDesc")}
           </p>
         </div>
 

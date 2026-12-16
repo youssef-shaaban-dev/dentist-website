@@ -37,7 +37,7 @@ export function LocationsBookingSection() {
         "/images/home/our-locations/hurghada/5.png",
         "/images/home/our-locations/hurghada/6.png",
       ],
-      badge: isRtl ? "فرع الغردقة • البحر الأحمر" : "HURGHADA BRANCH",
+      badge: t("branchBadges.hurghada"),
     },
     {
       id: "sheikh-zayed",
@@ -55,7 +55,7 @@ export function LocationsBookingSection() {
         "/images/home/our-locations/beverly/5.png",
         "/images/home/our-locations/beverly/6.png",
       ],
-      badge: isRtl ? "فرع الشيخ زايد • بيفرلي هيلز" : "SHEIKH ZAYED BRANCH",
+      badge: t("branchBadges.zayed"),
     },
     {
       id: "giza",
@@ -73,7 +73,7 @@ export function LocationsBookingSection() {
         "/images/home/our-locations/pyramids/5.png",
         "/images/home/our-locations/pyramids/6.png",
       ],
-      badge: isRtl ? "فرع الجيزة • شارع الهرم" : "GIZA BRANCH",
+      badge: t("branchBadges.giza"),
     },
   ];
 
@@ -252,7 +252,7 @@ export function LocationsBookingSection() {
             className="inline-flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white font-bold text-sm sm:text-base uppercase tracking-wider shadow-lg hover:shadow-xl hover:brightness-110 transition-all font-body cursor-pointer"
           >
             <CalendarCheck className="w-5 h-5 text-white" />
-            <span>{isRtl ? "احجز في أي فرع الآن" : "Book at Any Branch"}</span>
+            <span>{t("bookAnyCta")}</span>
             <ArrowIcon className="w-5 h-5 text-white" />
           </Link>
         </div>

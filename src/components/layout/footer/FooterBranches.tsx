@@ -1,17 +1,12 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { MapPin, Phone } from "lucide-react";
 
 const HURGHADA_WHATSAPP_NUMBER = "201122208262";
 
 export interface BranchItem {
   id: string;
-  name: string;
-  nameAr: string;
-  address: string;
-  addressAr: string;
   phone: string;
   tel: string;
 }
@@ -30,14 +25,10 @@ interface FooterBranchesProps {
 
 export default function FooterBranches({ branches }: FooterBranchesProps) {
   const t = useTranslations("footer");
-  const { isRtl } = useLanguage();
+  const tCommon = useTranslations("common");
 
-  const getBranchWhatsAppUrl = (branch: BranchItem) => {
-    const branchLabel = isRtl ? branch.nameAr : branch.name;
-    const message = isRtl
-      ? `مرحباً بكم، أود التواصل بخصوص فرع (${branchLabel}).`
-      : `Hello, I would like to inquire regarding the (${branchLabel}) branch.`;
-
+  const getBranchWhatsAppUrl = (branchName: string) => {
+    const message = t("whatsappMessage", { branch: branchName });
     return `https://wa.me/${HURGHADA_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
   };
 
@@ -49,17 +40,20 @@ export default function FooterBranches({ branches }: FooterBranchesProps) {
       </h4>
 
       <div className="space-y-2.5 text-xs text-[#FDFBF7]/85 font-body">
-        {branches.map((branch) => (
+        {branches.map((branch) => {
+          const branchName = t(`branchList.${branch.id}.name`);
+          const branchAddress = t(`branchList.${branch.id}.address`);
+          return (
           <div
             key={branch.id}
             className="p-2.5 sm:p-3 rounded-xl bg-white/5 border border-[#C8A232]/20 hover:border-[#C8A232]/40 transition-colors flex items-center justify-between gap-3 min-w-0"
           >
             <div className="flex-1 min-w-0">
               <span className="font-semibold block text-white truncate">
-                {isRtl ? branch.nameAr : branch.name}
+                {branchName}
               </span>
               <span className="text-[11px] text-[#FDFBF7]/65 block truncate">
-                {isRtl ? branch.addressAr : branch.address}
+                {branchAddress}
               </span>
               <a
                 href={`tel:${branch.tel}`}
@@ -72,21 +66,18 @@ export default function FooterBranches({ branches }: FooterBranchesProps) {
             </div>
 
             <a
-              href={getBranchWhatsAppUrl(branch)}
+              href={getBranchWhatsAppUrl(branchName)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#25D366]/15 hover:bg-[#25D366]/25 border border-[#25D366]/40 hover:border-[#25D366]/70 text-[#25D366] hover:text-white transition-all text-xs font-bold shrink-0 shadow-xs active:scale-95 group"
-              title={
-                isRtl
-                  ? `تواصل واتساب مع فرع ${branch.nameAr}`
-                  : `Chat on WhatsApp - ${branch.name}`
-              }
+              title={t("whatsappTooltip", { branch: branchName })}
             >
               <WhatsAppIcon className="w-3.5 h-3.5 fill-current text-[#25D366] group-hover:text-white transition-colors" />
-              <span>{isRtl ? "واتساب" : "WhatsApp"}</span>
+              <span>{tCommon("whatsapp")}</span>
             </a>
           </div>
-        ))}
+          );
+        })}
       </div>
     </div>
   );

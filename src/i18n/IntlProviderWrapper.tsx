@@ -3,11 +3,12 @@
 import React, { createContext, useContext, useEffect } from "react";
 import { NextIntlClientProvider, type AbstractIntlMessages } from "next-intl";
 import { usePathname, useRouter } from "next/navigation";
+import { routing, type Locale } from "@/i18n/routing";
 
-export type Locale = "ar" | "en" | "fr" | "ru";
+export type { Locale };
 export type Direction = "rtl" | "ltr";
 
-export const LOCALES: Locale[] = ["ar", "en", "fr", "ru"];
+export const LOCALES: readonly Locale[] = routing.locales;
 
 interface LanguageContextType {
   locale: Locale;

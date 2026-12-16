@@ -30,7 +30,7 @@ export function LabServicesSection() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#C8A232]/60 bg-white/90 shadow-xs mb-4 w-fit mx-auto">
             <ShieldCheck className="w-3.5 h-3.5 text-[#955904]" />
             <span className="text-[11px] font-bold tracking-widest uppercase text-[#955904] font-mono">
-              {isRtl ? "خدمات المعمل الرقمي" : "OUR LAB SERVICES"}
+              {t("servicesBadge")}
             </span>
           </div>
 
@@ -38,7 +38,7 @@ export function LabServicesSection() {
             {t("servicesHeading")}
           </h2>
           <p className="text-xs sm:text-sm text-[#955904] font-mono mb-6 uppercase tracking-wider text-center">
-            {isRtl ? "صنعت بدقة • صممت للتميز" : "Crafted with Precision. Designed for Excellence."}
+            {t("servicesTagline")}
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4 w-full text-start">
@@ -98,7 +98,7 @@ export function LabServicesSection() {
                   : "text-[#FAF1DD]/80 hover:text-white"
               }`}
             >
-              {isRtl ? "عرض الصورتين معاً" : "Dual Showcase"}
+              {t("dualShowcase")}
             </button>
             <button
               type="button"
@@ -109,7 +109,7 @@ export function LabServicesSection() {
                   : "text-[#FAF1DD]/80 hover:text-white"
               }`}
             >
-              {isRtl ? "صناعة العدسات" : "Veneer Craft"}
+              {t("veneerCraft")}
             </button>
             <button
               type="button"
@@ -120,7 +120,7 @@ export function LabServicesSection() {
                   : "text-[#FAF1DD]/80 hover:text-white"
               }`}
             >
-              {isRtl ? "الابتسامة النهائية" : "Smile Result"}
+              {t("smileResult")}
             </button>
           </div>
 
@@ -141,12 +141,12 @@ export function LabServicesSection() {
                     className="object-contain"
                   />
                   <div className="absolute top-2.5 right-2.5 px-2 py-1 rounded-full bg-[#011638]/85 border border-[#DFBF57]/50 text-[10px] font-mono text-[#DFBF57] font-bold shadow-xs">
-                    {isRtl ? "صناعة المعمل" : "Lab Craft"}
+                    {t("labCraft")}
                   </div>
                 </div>
                 <div className="p-2.5 bg-[#011638] border-t border-[#DFBF57]/40 text-center">
                   <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#DFBF57] leading-tight block">
-                    {isRtl ? "عدسات فينير سويسرية" : "Swiss Ultra-Thin Veneers"}
+                    {t("swissVeneers")}
                   </span>
                 </div>
               </div>
@@ -165,12 +165,12 @@ export function LabServicesSection() {
                     className="object-contain"
                   />
                   <div className="absolute top-2.5 right-2.5 px-2 py-1 rounded-full bg-[#011638]/85 border border-[#DFBF57]/50 text-[10px] font-mono text-[#DFBF57] font-bold shadow-xs">
-                    {isRtl ? "النتيجة السريرية" : "Final Result"}
+                    {t("finalResult")}
                   </div>
                 </div>
                 <div className="p-2.5 bg-[#011638] border-t border-[#DFBF57]/40 text-center">
                   <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#DFBF57] leading-tight block">
-                    {isRtl ? "ابتسامة هوليوود طبيعية" : "Radiant Hollywood Smile"}
+                    {t("radiantSmile")}
                   </span>
                 </div>
               </div>
@@ -191,9 +191,7 @@ export function LabServicesSection() {
               </div>
               <div className="p-3.5 bg-[#011638] border-t border-[#C8A232]/50 text-center">
                 <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
-                  {isRtl
-                    ? "صناعة عدسات الفينير السويسرية • دقة ميكرونية فائقة بمعملنا"
-                    : "Swiss Ultra-Thin Veneers Craftsmanship • In-House Micro-Precision"}
+                  {t("craftCaption")}
                 </span>
               </div>
             </div>
@@ -213,9 +211,7 @@ export function LabServicesSection() {
               </div>
               <div className="p-3.5 bg-[#011638] border-t border-[#C8A232]/50 text-center">
                 <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
-                  {isRtl
-                    ? "النتيجة السريرية النهائية • ابتسامة هوليوود ملكية متطابقة"
-                    : "Final Clinical Transformation • Royal Hollywood Smile Perfection"}
+                  {t("resultCaption")}
                 </span>
               </div>
             </div>
@@ -224,9 +220,7 @@ export function LabServicesSection() {
           {/* Bottom Luxury Caption Capsule */}
           <div className="mt-4 p-3 rounded-2xl bg-[#011638]/85 backdrop-blur-md border border-[#DFBF57]/35 text-center shadow-lg w-full">
             <span className="text-[11px] sm:text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
-              {isRtl
-                ? "عدسات لاصقة وفينير سويسري فائق الرقة • من دقة المعمل إلى كمال الابتسامة"
-                : "Swiss Ultra-Thin Veneers & Contact Lenses • From Lab Precision to Smile Perfection"}
+              {t("bottomCaption")}
             </span>
           </div>
         </div>

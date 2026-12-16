@@ -41,10 +41,8 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
   const { isRtl } = useLanguage();
 
   const getBranchWhatsAppUrl = (branch: ClinicBranch) => {
-    const branchLabel = isRtl ? branch.nameAr : branch.name;
-    const message = isRtl
-      ? `مرحباً، أود الاستفسار عن المواعيد بخصوص فرع (${branchLabel}) في عيادات ماغنيفيسنت سمايل.`
-      : `Hello, I would like to enquire about appointments regarding the (${branchLabel}) branch of Magnificent Smile.`;
+    const branchLabel = t(`branchList.${branch.id}.name`);
+    const message = t("whatsappBranchMsg", { branch: branchLabel });
 
     return `https://wa.me/${HURGHADA_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
   };
@@ -59,12 +57,10 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-14 p-6 rounded-3xl bg-[#FCFAF5]/90 border border-[#C8A232]/35 shadow-md">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-[#0F266A] tracking-tight mb-3">
-            {isRtl ? "عياداتنا في الغردقة، الشيخ زايد، والجيزة" : "Our Premier Clinical Locations"}
+            {t("branchesHeading")}
           </h2>
           <p className="text-xs sm:text-sm text-[#2A3B56] font-body leading-relaxed">
-            {isRtl
-              ? "مجهزة بأحدث تقنيات طب الأسنان الرقمي وغرف تعقيم بمعايير أوروبية لتوفير أعلى مستويات الراحة والأمان."
-              : "Equipped with the latest in digital dentistry and European standard sterilization protocols."}
+            {t("branchesDesc")}
           </p>
         </div>
 
@@ -93,7 +89,7 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                 <div className="relative h-72 sm:h-96 md:h-[440px] w-full rounded-t-3xl overflow-hidden bg-[#0A1128]">
                   <BranchImageSlider
                     images={branchImages}
-                    alt={isRtl ? branch.nameAr : branch.name}
+                    alt={t(`branchList.${branch.id}.name`)}
                     sizes="(max-width: 768px) 100vw, 768px"
                     imageClassName="object-contain"
                   />
@@ -102,7 +98,7 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                 {/* Branch Title Below Image */}
                 <div className="px-6 pt-5 pb-1">
                   <h2 className="text-xl font-bold font-display text-[#0F266A]">
-                    {isRtl ? branch.nameAr : branch.name}
+                    {t(`branchList.${branch.id}.name`)}
                   </h2>
                 </div>
 
@@ -112,7 +108,7 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                     <div className="flex items-start gap-3">
                       <MapPin className="w-4 h-4 text-[#955904] shrink-0 mt-0.5" />
                       <p className="text-xs sm:text-sm text-[#2A3B56] font-body leading-relaxed">
-                        {isRtl ? branch.addressAr : branch.address}
+                        {t(`branchList.${branch.id}.address`)}
                       </p>
                     </div>
 
@@ -156,7 +152,7 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                       rel="noopener noreferrer"
                       className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#FAF1DC]/75 hover:bg-[#FAF1DC] border border-[#C8A232]/55 hover:border-[#C8A232] text-[#7D4A03] text-xs font-bold tracking-wide transition-all shadow-2xs group/map"
                     >
-                      <span>{isRtl ? "عرض الموقع والاتجاهات على الخريطة" : "View Map & Directions"}</span>
+                      <span>{t("viewMap")}</span>
                       <MapPin className="h-4.5 w-4.5 md:w-5.5 md:h-5.5 text-[#955904] shrink-0 transition-transform group-hover/map:translate-x-0.5 group-hover/map:-translate-y-0.5" />
                     </a>
 
@@ -165,7 +161,7 @@ export function ClinicsBranchesSection({ branches, onSelectBranch }: ClinicsBran
                       onClick={() => onSelectBranch(branch.id)}
                       className="w-full py-2.5 rounded-xl bg-white border border-[#C8A232]/50 hover:bg-[#FAF1DC]/50 text-[#0F266A] text-xs font-bold font-display transition-colors text-center cursor-pointer shadow-2xs"
                     >
-                      {isRtl ? "احجز في هذا الفرع" : "Book at this Branch"}
+                      {t("bookThisBranch")}
                     </button>
                   </div>
                 </div>

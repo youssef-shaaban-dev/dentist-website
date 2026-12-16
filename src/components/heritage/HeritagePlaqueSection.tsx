@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { useLanguage, type Locale } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionLayout } from "@/components/ui/SplitSectionLayout";
 import {
@@ -51,6 +52,7 @@ export function HeritagePlaqueSection({
   nextPlaqueId,
   nextPlaqueTitle,
 }: HeritagePlaqueSectionProps) {
+  const tUi = useTranslations("heritagePage.ui");
   const { isRtl, locale, setLocale } = useLanguage();
   const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
 
@@ -93,10 +95,14 @@ export function HeritagePlaqueSection({
   };
 
   const languages: { code: Locale; label: string }[] = [
-    { code: "ar", label: "العربية" },
-    { code: "en", label: "English" },
-    { code: "fr", label: "Français" },
-    { code: "ru", label: "Русский" },
+    { code: "en", label: "EN" },
+    { code: "ar", label: "AR" },
+    { code: "de", label: "DE" },
+    { code: "ru", label: "RU" },
+    { code: "pl", label: "PL" },
+    { code: "fr", label: "FR" },
+    { code: "es", label: "ES" },
+    { code: "cs", label: "CS" },
   ];
 
   return (
@@ -149,7 +155,7 @@ export function HeritagePlaqueSection({
           <div className="p-3.5 rounded-xl bg-[#FAF1DD]/80 border border-[#C8A232]/30 mb-4 text-start">
             <p className="text-[11px] sm:text-xs text-[#2A3B56] font-body leading-relaxed">
               <strong className="text-[#955904] font-mono block mb-1">
-                {isRtl ? "السياق التاريخي للألواح:" : "Historical Context:"}
+                {tUi("historicalContextLabel")}
               </strong>
               {plaque.historicalContext}
             </p>
@@ -180,10 +186,10 @@ export function HeritagePlaqueSection({
           {/* In-Plaque Language Switcher & QR Tools Bar */}
           <div className="pt-4 border-t border-[#C8A232]/25 flex flex-wrap items-center justify-between gap-2.5">
             {/* Quick Language Switcher */}
-            <div className="flex items-center gap-1 p-1 rounded-full bg-white border border-[#C8A232]/35 shadow-xs">
+            <div className="flex flex-wrap items-center gap-1 p-1 rounded-2xl bg-white border border-[#C8A232]/35 shadow-xs">
               <span className="text-[10px] font-mono font-bold text-[#955904] px-1.5 flex items-center gap-1">
                 <Globe className="w-3 h-3" />
-                <span className="hidden sm:inline">{isRtl ? "اللغة:" : "Lang:"}</span>
+                <span className="hidden sm:inline">{tUi("langLabel")}</span>
               </span>
               {languages.map((item) => (
                 <button
@@ -212,27 +218,27 @@ export function HeritagePlaqueSection({
                 type="button"
                 onClick={() => setQrModalOpen(true)}
                 className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#FAF1DD] hover:bg-[#F3E5AB] border border-[#C8A232]/50 text-[#955904] text-[11px] font-mono font-bold transition-all cursor-pointer"
-                title="View QR Code for Clinic Wall"
+                title={tUi("viewQrTitle")}
               >
                 <QrCode className="w-3.5 h-3.5" />
-                <span>QR Code</span>
+                <span>{tUi("qrCodeBtn")}</span>
               </button>
 
               <button
                 type="button"
                 onClick={copyPlaqueLink}
                 className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white hover:bg-[#FAF1DD] border border-[#C8A232]/40 text-[#0F266A] text-[11px] font-mono font-bold transition-all cursor-pointer"
-                title="Copy direct link for this plaque"
+                title={tUi("copyLinkTitle")}
               >
                 {copied ? (
                   <>
                     <Check className="w-3.5 h-3.5 text-[#25D366]" />
-                    <span className="text-[#25D366]">{isRtl ? "تم النسخ!" : "Copied!"}</span>
+                    <span className="text-[#25D366]">{tUi("copied")}</span>
                   </>
                 ) : (
                   <>
                     <Share2 className="w-3.5 h-3.5" />
-                    <span>{isRtl ? "نسخ الرابط" : "Copy Link"}</span>
+                    <span>{tUi("copyLink")}</span>
                   </>
                 )}
               </button>
@@ -258,7 +264,7 @@ export function HeritagePlaqueSection({
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
                 <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#DFBF57] tracking-wider uppercase">
-                  {isRtl ? "نقش جداري محفور بدقة CNC" : "Precision CNC Wall Inscription"}
+                  {tUi("precisionCncHeader")}
                 </span>
               </div>
               <div className="inline-flex items-center p-0.5 rounded-full bg-[#011638] border border-[#DFBF57]/40 text-[10px] font-mono">
@@ -271,7 +277,7 @@ export function HeritagePlaqueSection({
                       : "text-[#FAF1DD]/80 hover:text-white"
                   }`}
                 >
-                  {isRtl ? "الهيروغليفية" : "Glyphs"}
+                  {tUi("glyphsToggle")}
                 </button>
                 <button
                   type="button"
@@ -282,7 +288,7 @@ export function HeritagePlaqueSection({
                       : "text-[#FAF1DD]/80 hover:text-white"
                   }`}
                 >
-                  {isRtl ? "الترجمة" : "Text"}
+                  {tUi("textToggle")}
                 </button>
               </div>
             </div>
@@ -309,7 +315,7 @@ export function HeritagePlaqueSection({
 
             {/* Bottom Inscription Caption */}
             <div className="mt-3 pt-3 border-t border-[#DFBF57]/20 flex items-center justify-between text-[10px] sm:text-[11px] font-mono text-[#FAF1DD]/70 relative z-10">
-              <span>{isRtl ? "الخط الهيروغليفي الأصيل" : "Sacred Pharaonic Glyphs"}</span>
+              <span>{tUi("sacredGlyphsCaption")}</span>
               <span className="text-[#DFBF57] font-bold">Magnificent Smile Clinics</span>
             </div>
 
@@ -355,7 +361,7 @@ export function HeritagePlaqueSection({
             </div>
 
             <h3 className="text-lg font-bold font-display text-white mb-1">
-              {isRtl ? `رمز QR: ${plaque.plaqueNumber}` : `QR Code: ${plaque.plaqueNumber}`}
+              {tUi("qrModalTitle", { plaqueNumber: plaque.plaqueNumber })}
             </h3>
             <p className="text-xs text-[#DFBF57] font-mono mb-4">
               {plaque.title}
@@ -375,9 +381,7 @@ export function HeritagePlaqueSection({
             </div>
 
             <p className="text-[11px] text-[#FAF1DD]/80 font-body mb-4 leading-relaxed">
-              {isRtl
-                ? "يمكنك طباعة هذا الرمز أو وضعه بجوار اللوحة الجدارية في العيادة لتوجيه الزوار مباشرة إلى هذا القسم."
-                : "Print or engrave this QR code beside the wall plaque in the clinic to direct visitors straight to this section."}
+              {tUi("qrModalDesc")}
             </p>
 
             <div className="p-2.5 rounded-xl bg-black/40 border border-[#DFBF57]/30 text-[10px] font-mono text-[#DFBF57] break-all mb-4 select-all">
@@ -391,12 +395,12 @@ export function HeritagePlaqueSection({
               {copied ? (
                 <>
                   <Check className="w-4 h-4 text-[#020B1D]" />
-                  <span>{isRtl ? "تم نسخ الرابط بنجاح!" : "Link Copied!"}</span>
+                  <span>{tUi("qrCopied")}</span>
                 </>
               ) : (
                 <>
                   <Share2 className="w-4 h-4" />
-                  <span>{isRtl ? "نسخ رابط الـ QR" : "Copy QR Link"}</span>
+                  <span>{tUi("copyQrLink")}</span>
                 </>
               )}
             </button>

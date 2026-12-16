@@ -37,83 +37,83 @@ export function TreatmentsGallerySection() {
     {
       id: "case-hollywood",
       category: "aesthetic",
-      label: isRtl ? "تصميم ابتسامة هوليوود المتكاملة" : "Hollywood Smile Makeover",
+      label: t("gallery.cases.case-hollywood.label"),
       beforeImg: "/images/cases/case-8-before.jpg",
       afterImg: "/images/cases/case-8-after.jpg",
-      clinicalTag: isRtl ? "ابتسامة هوليوود" : "Hollywood Smile",
+      clinicalTag: t("gallery.cases.case-hollywood.tag"),
     },
     {
       id: "case-enamel-restoration",
       category: "veneers",
-      label: isRtl ? "قشور إيماكس (Emax) السويسرية" : "Swiss Emax Veneers",
+      label: t("gallery.cases.case-emax-veneers.label"),
       beforeImg: "/images/cases/case-4-before.jpg",
       afterImg: "/images/cases/case-4-after.jpg",
-      clinicalTag: isRtl ? "عدسات لاصقة خزفية" : "Ceramic Veneers / Contact Lenses",
+      clinicalTag: t("gallery.cases.case-emax-veneers.tag"),
     },
     {
       id: "case-allon6",
       category: "crowns",
-      label: isRtl ? "تعويض فكي كامل" : "Full Mouth Rehab",
+      label: t("gallery.cases.case-crowns-rehab.label"),
       beforeImg: "/images/cases/case-1-before.jpg",
       afterImg: "/images/cases/case-1-after.jpg",
-      clinicalTag: isRtl ? "تعويض فكي كامل" : "Full Mouth Rehab",
+      clinicalTag: t("gallery.cases.case-crowns-rehab.tag"),
     },
     {
       id: "case-friend-2",
       category: "veneers",
-      label: isRtl ? "تصميم الابتسامة وتعديل العضة" : "Bite Correction & Smile Design",
+      label: t("gallery.cases.case-bite-design.label"),
       beforeImg: "/images/cases/case-6-before.jpg",
       afterImg: "/images/cases/case-6-after.jpg",
-      clinicalTag: isRtl ? "تصميم ابتسامة" : "Smile Design",
+      clinicalTag: t("gallery.cases.case-bite-design.tag"),
     },
     {
       id: "case-friend-1",
       category: "veneers",
-      label: isRtl ? "عدسات فينير رقمية ميكرونية" : "Precision Digital Veneers",
+      label: t("gallery.cases.case-veneer-precision.label"),
       beforeImg: "/images/cases/case-5-before.jpg",
       afterImg: "/images/cases/case-5-after.jpg",
-      clinicalTag: isRtl ? "فينير رقمي" : "Digital Veneers",
+      clinicalTag: t("gallery.cases.case-veneer-precision.tag"),
     },
     {
       id: "case-duo",
       category: "aesthetic",
-      label: isRtl ? "قصة نجاح مشتركة لصديقين بابتسامة متألقة" : "Shared Patient Success Story",
+      label: t("gallery.cases.case-duo-friends.label"),
       isDuo: true,
       image: "/images/cases/case-duo-friends.jpg",
-      clinicalTag: isRtl ? "توثيق سريري" : "Clinical Proof",
+      clinicalTag: t("gallery.cases.case-duo-friends.tag"),
     },
     {
       id: "case-veneers-incisors",
       category: "veneers",
-      label: isRtl ? "ترميم القواطع وعدسات فينير E.max" : "Incisor Restoration & E.max Veneers",
+      label: t("gallery.cases.case-incisors-emax.label"),
       beforeImg: "/images/cases/case-2-before.jpg",
       afterImg: "/images/cases/case-2-after.jpg",
-      clinicalTag: isRtl ? "فينير E.max" : "E.max Veneers",
+      clinicalTag: t("gallery.cases.case-incisors-emax.tag"),
     },
     {
       id: "case-men-veneers",
       category: "veneers",
-      label: isRtl ? "ابتسامة هوليوود وتبييض الأسنان للرجال" : "Men's Aesthetic Veneers",
+      label: t("gallery.cases.case-hollywood-men.label"),
       beforeImg: "/images/cases/case-3-before.jpg",
       afterImg: "/images/cases/case-3-after.jpg",
-      clinicalTag: isRtl ? "تجميل أسنان" : "Aesthetic Smile",
+      clinicalTag: t("gallery.cases.case-hollywood-men.tag"),
     },
     {
       id: "case-gingival",
       category: "aesthetic",
-      label: isRtl ? "تجميل الابتسامة اللثوية وعدسات E.max" : "Gingival Smile Recontouring",
+      label: t("gallery.cases.case-gingival-contour.label"),
       beforeImg: "/images/cases/case-7-before.jpg",
       afterImg: "/images/cases/case-7-after.jpg",
-      clinicalTag: isRtl ? "تجميل لثوي" : "Gingival Design",
+      clinicalTag: t("gallery.cases.case-gingival-contour.tag"),
     },
   ];
 
   const filterOptions: { id: FilterCategory; label: string }[] = [
-    { id: "all", label: isRtl ? "الكل (جميع الحالات)" : "All Cases" },
-    { id: "veneers", label: isRtl ? "عدسات وفينير E.max" : "Veneers" },
-    { id: "aesthetic", label: isRtl ? "ابتسامة هوليوود وتجميل اللثة" : "Hollywood & Gum" },
-    { id: "crowns", label: isRtl ? "تيجان الأسنان" : "Crowns" },
-    { id: "implants", label: isRtl ? "زراعة كامل الفك" : "All-on-6" },
+    { id: "all", label: t("gallery.filters.all") },
+    { id: "veneers", label: t("gallery.filters.veneers") },
+    { id: "aesthetic", label: t("gallery.filters.hollywood") },
+    { id: "crowns", label: t("gallery.filters.crowns") },
+    { id: "implants", label: t("gallery.filters.implants") },
   ];
 
   const filteredCases =
@@ -135,7 +135,7 @@ export function TreatmentsGallerySection() {
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#C8A232]/50 bg-white/90 shadow-xs mb-3 w-fit">
               <Crown className="w-3.5 h-3.5 text-[#955904]" />
               <span className="text-[10px] font-bold tracking-widest uppercase text-[#955904] font-mono">
-                {isRtl ? "معرض الحالات السريرية الحقيقية" : "REAL CLINICAL SMILE GALLERY"}
+                {t("gallery.badge")}
               </span>
             </div>
 
@@ -144,9 +144,7 @@ export function TreatmentsGallerySection() {
             </h2>
 
             <p className="text-xs sm:text-sm text-[#2A3B56] font-body leading-relaxed max-w-2xl">
-              {isRtl
-                ? "توثيق فوتوغرافي عالي الدقة لحالات سريرية حقيقية لمرضى عياداتنا، خضعت لخطط علاجية شاملة من زراعة الأسنان، الفينير، وتصميم الابتسامة بمعملنا الرقمي الحصري."
-                : "High-resolution photographic documentation of real patient cases performed at our clinics, utilizing Swiss materials and digital precision."}
+              {t("gallery.desc")}
             </p>
           </div>
 
@@ -205,9 +203,7 @@ export function TreatmentsGallerySection() {
                         {item.label}
                       </h3>
                       <p className="text-xs text-[#FAF1DD]/80 font-body">
-                        {isRtl
-                          ? "ابتسامة متناسقة مفعمة بالثقة تجمع صديقين بعد إتمام خطتهما العلاجية."
-                          : "Two friends celebrating their radiant new Hollywood smiles."}
+                        {t("gallery.duoDesc")}
                       </p>
                     </div>
                   </div>
@@ -242,7 +238,7 @@ export function TreatmentsGallerySection() {
                         className="object-cover"
                       />
                       <span className="absolute bottom-2.5 inset-s-2.5 px-2.5 py-1 rounded-full bg-black/85 text-[10px] sm:text-xs font-mono text-amber-200 border border-amber-500/50 shadow-xs">
-                        {isRtl ? "قبل العلاج" : "Before"}
+                        {t("gallery.before")}
                       </span>
                     </div>
 
@@ -267,7 +263,7 @@ export function TreatmentsGallerySection() {
                         className="object-cover"
                       />
                       <span className="absolute bottom-2.5 inset-s-2.5 px-2.5 py-1 rounded-full bg-[#012052]/90 text-[10px] sm:text-xs font-mono text-gold-bright border border-gold-bright/70 shadow-xs">
-                        {isRtl ? "بعد العلاج" : "After"}
+                        {t("gallery.after")}
                       </span>
                     </div>
                   </div>
@@ -292,21 +288,13 @@ export function TreatmentsGallerySection() {
             </div>
             <h3 className="text-base sm:text-lg font-bold font-display text-white mb-2">
               {activeFilter === "implants"
-                ? isRtl
-                  ? "قسم All-on-6 قيد التحديث"
-                  : "All-on-6 Section Coming Soon"
-                : isRtl
-                  ? "لا توجد حالات متاحة حالياً"
-                  : "No Cases Available Right Now"}
+                ? t("gallery.comingSoonTitle")
+                : t("gallery.emptyTitle")}
             </h3>
             <p className="text-xs sm:text-sm text-[#FAF1DD]/80 font-body leading-relaxed">
               {activeFilter === "implants"
-                ? isRtl
-                  ? "لا توجد عناصر مضافة في هذا القسم حالياً، وسيتم إضافة حالات جديدة فيه مستقبلاً."
-                  : "No items have been added to this section yet — new cases will be added in the future."
-                : isRtl
-                  ? "لا توجد عناصر مضافة في هذا القسم حالياً، وسيتم إضافة حالات جديدة فيه مستقبلاً."
-                  : "No items are available in this section yet — new cases will be added in the future."}
+                ? t("gallery.comingSoonDesc")
+                : t("gallery.emptyDesc")}
             </p>
           </div>
         )}
@@ -318,7 +306,7 @@ export function TreatmentsGallerySection() {
             className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-xl bg-gradient-to-r from-[#955904] via-[#C8A232] to-[#955904] text-white font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all"
           >
             <CalendarCheck className="w-4 h-4 text-white" />
-            <span>{isRtl ? "احجز كشفك لمعاينة وتصميم ابتسامتك" : "Schedule Your Smile Consultation"}</span>
+            <span>{t("gallery.consultCta")}</span>
             <ArrowIcon className="w-4 h-4 text-white" />
           </Link>
         </div>

@@ -10,6 +10,7 @@ import { Layers, ArrowRight, ArrowLeft, CalendarCheck, Stethoscope } from "lucid
 
 export function AlignersHeroSection() {
   const t = useTranslations("alignersPage");
+  const tCommon = useTranslations("common");
   const { isRtl, locale } = useLanguage();
   const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
 
@@ -22,7 +23,7 @@ export function AlignersHeroSection() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#DFBF57]/50 bg-[#012052]/90 shadow-xs mb-4 w-fit mx-auto">
             <Layers className="w-3.5 h-3.5 text-[#DFBF57]" />
             <span className="text-[11px] font-bold tracking-widest uppercase text-[#DFBF57] font-mono">
-              THE MAGNIFICENT ALIGNERS
+              {t("badgeTitle")}
             </span>
           </div>
 
@@ -48,7 +49,7 @@ export function AlignersHeroSection() {
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-[#DFBF57]/50 text-white font-bold text-xs sm:text-sm tracking-wider uppercase transition-all shadow-xs backdrop-blur-sm"
             >
               <Stethoscope className="w-4 h-4 text-[#DFBF57]" />
-              <span>{isRtl ? "بوابة الأطباء" : "For Doctors"}</span>
+              <span>{tCommon("forDoctors")}</span>
             </Link>
           </div>
         </div>
@@ -68,7 +69,7 @@ export function AlignersHeroSection() {
           </div>
           <div className="p-3.5 bg-[#020B1D] border-t border-[#C8A232]/40 text-center">
             <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase">
-              Crystal Clear • Most Advanced Technology
+              {t("heroCaption")}
             </span>
           </div>
         </div>

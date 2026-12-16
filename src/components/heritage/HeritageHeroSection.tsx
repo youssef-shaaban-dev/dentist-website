@@ -53,7 +53,7 @@ export function HeritageHeroSection() {
                 onClick={() => scrollToPlaque(scannedHash.replace("#", ""))}
                 className="shrink-0 px-2.5 py-1 rounded-lg bg-[#955904] text-white text-[11px] font-bold hover:bg-[#7a4803] transition-colors cursor-pointer"
               >
-                {isRtl ? "عرض اللوحة ↓" : "View Plaque ↓"}
+                {t("viewPlaqueBtn") || "View Plaque ↓"}
               </button>
             </div>
           )}
@@ -100,7 +100,7 @@ export function HeritageHeroSection() {
                   </div>
                   <div>
                     <span className="text-[10px] font-mono text-[#955904] font-bold block">
-                      {isRtl ? "اللوحة الأولى (سقارة)" : "Plaque I (Saqqara)"}
+                      {t("plaque1Tag")}
                     </span>
                     <span className="text-xs font-bold font-display text-[#0F266A] group-hover:text-[#955904] transition-colors line-clamp-1">
                       {t("plaque1Btn")}
@@ -122,7 +122,7 @@ export function HeritageHeroSection() {
                   </div>
                   <div>
                     <span className="text-[10px] font-mono text-[#955904] font-bold block">
-                      {isRtl ? "اللوحة الثانية (الفلسفة)" : "Plaque II (Philosophy)"}
+                      {t("plaque2Tag")}
                     </span>
                     <span className="text-xs font-bold font-display text-[#0F266A] group-hover:text-[#955904] transition-colors line-clamp-1">
                       {t("plaque2Btn")}
@@ -175,18 +175,14 @@ export function HeritageHeroSection() {
                 WER-IBEH-SENJW • ور إبحي سنّو
               </span>
               <span className="text-[10px] sm:text-[11px] font-mono text-[#DFBF57] block leading-relaxed">
-                {isRtl
-                  ? "كبير أطباء الأسنان • الملك زوسر ٢٦٠٠ ق.م"
-                  : "Chief of Dentists & Physicians • King Djoser 2600 BCE"}
+                {t("hesyRaSub")}
               </span>
             </div>
 
             {/* Bottom Relief Capsule */}
             <div className="relative z-10 w-full mt-1 p-2 sm:p-2.5 rounded-xl bg-[#011438]/90 backdrop-blur-md border border-[#DFBF57]/40 text-center shadow-md">
               <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
-                {isRtl
-                  ? "أقدم طبيب أسنان في التاريخ البشري • سقارة"
-                  : "First Recorded Dentist in Human History • Saqqara"}
+                {t("hesyRaCaption")}
               </span>
             </div>
           </div>

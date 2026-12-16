@@ -23,6 +23,8 @@ import {
 
 export function SmileTransformations() {
   const t = useTranslations("transformations");
+  const tVideos = useTranslations("treatmentsPage.videos");
+  const tCommon = useTranslations("common");
   const { isRtl, locale } = useLanguage();
   const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
 
@@ -32,7 +34,7 @@ export function SmileTransformations() {
   const titleRef = useRef<HTMLHeadingElement>(null);
 
   // View mode: 'slider' (interactive before & after) or 'videos' (patient video testimonials)
-  const [viewMode, setViewMode] = useState<"slider" | "videos">("videos");
+  const [viewMode, setViewMode] = useState<"slider" | "videos">("slider");
   const [activeTab, setActiveTab] = useState<number>(0);
   const [sliderPosition, setSliderPosition] = useState<number>(50);
 
@@ -88,66 +90,43 @@ export function SmileTransformations() {
   const cases = [
     {
       id: "implants",
-      tag: isRtl ? " تيجان زركونيا " : "Crowns",
-      title: isRtl
-        ? "تبييض الأسنان بالليزر"
-        : "Full Arch Rehabilitation with Zirconia Crowns",
+      tag: t("sliderCases.0.tag"),
+      title: t("sliderCases.0.title"),
       beforeImage: "/images/cases/case-1-before.jpg",
       afterImage: "/images/cases/case-1-after.jpg",
-      beforeLabel: isRtl ? "قبل العلاج • تسوس حاد وفقدان أسنان" : "Before: Severe Decay & Missing Teeth",
-      afterLabel: isRtl ? "بعد العلاج • فك متكامل وأسنان نظيفة" : "After: Fully Restored Arch",
-      specs: [
-        isRtl ? "زركونيا Prettau السويسرية فائقة الصلابة" : "Genuine Swiss Zirconia Crowns",
-        isRtl ? "ضمان مدى الحياة ومتابعة دورية" : "Lifetime Guarantee & Follow-up",
-      ],
+      beforeLabel: t("sliderCases.0.beforeLabel"),
+      afterLabel: t("sliderCases.0.afterLabel"),
+      specs: (t.raw("sliderCases.0.specs") as string[]) ?? [],
     },
     {
       id: "veneers",
-      tag: isRtl ? "فينير وعدسات E.max" : "E.max Veneers",
-      title: isRtl
-        ? "ترميم كامل الابتسامة بعدسات إيماكس (E.max)"
-        : "Smile Restoration with Handcrafted E.max Veneers",
+      tag: t("sliderCases.1.tag"),
+      title: t("sliderCases.1.title"),
       beforeImage: "/images/cases/case-2-before.jpg",
       afterImage: "/images/cases/case-2-after.jpg",
-      beforeLabel: isRtl ? "قبل العلاج • تآكل وكسور بالقواطع" : "Before: Broken & Worn Incisors",
-      afterLabel: isRtl ? "بعد العلاج • ابتسامة ملكية ناصعة" : "After: Pristine Royal Smile",
-      specs: [
-        isRtl ? "خامات E.max الأصلية فائقة النقاء" : "Genuine Swiss E.max Materials",
-        isRtl ? "دقة ميكرونية مطابقة لملامح الوجه" : "Micron-level Precision Fit",
-        isRtl ? "جلسات سريعة ونتائج دائمة" : "Fast Turnaround with Lasting Results",
-      ],
+      beforeLabel: t("sliderCases.1.beforeLabel"),
+      afterLabel: t("sliderCases.1.afterLabel"),
+      specs: (t.raw("sliderCases.1.specs") as string[]) ?? [],
     },
     {
       id: "gingival",
-      tag: isRtl ? "تجميل اللثة والفينير" : "Gingival Aesthetics & Veneers",
-      title: isRtl
-        ? "تجميل الابتسامة اللثوية وإعادة هندسة حواف الأسنان"
-        : "Gingival Smile Recontouring & E.max Veneers",
+      tag: t("sliderCases.2.tag"),
+      title: t("sliderCases.2.title"),
       beforeImage: "/images/cases/case-7-before.jpg",
       afterImage: "/images/cases/case-7-after.jpg",
-      beforeLabel: isRtl ? "قبل العلاج • عدم تناسق لثوي وتصبغات" : "Before: Gummy & Uneven Alignment",
-      afterLabel: isRtl ? "بعد العلاج • تناسق لثوي وبياض كريستالي" : "After: Symmetrical Crystal Smile",
-      specs: [
-        isRtl ? "إعادة هندسة الحواف اللثوية بالليزر بدون ألم" : "Painless Laser Gingival Contouring",
-        isRtl ? "عدسات فينير ميكرونية بدون برد جائر" : "Minimal-prep Micron Ceramic Veneers",
-        isRtl ? "بياض ناصع وشفافية طبيعية متناسقة" : "Natural Luster & Crystal Translucency",
-      ],
+      beforeLabel: t("sliderCases.2.beforeLabel"),
+      afterLabel: t("sliderCases.2.afterLabel"),
+      specs: (t.raw("sliderCases.2.specs") as string[]) ?? [],
     },
     {
       id: "hollywood",
-      tag: isRtl ? "ابتسامة هوليوود الملكية" : "Hollywood Smile Redesign",
-      title: isRtl
-        ? "تصميم ابتسامة هوليوود الرقمية المتكاملة"
-        : "Complete 3D Digital Hollywood Smile Makeover",
+      tag: t("sliderCases.3.tag"),
+      title: t("sliderCases.3.title"),
       beforeImage: "/images/cases/case-8-before.jpg",
       afterImage: "/images/cases/case-8-after.jpg",
-      beforeLabel: isRtl ? "قبل العلاج • تفاوت في الاصطفاف واصفرار" : "Before: Misaligned & Stained",
-      afterLabel: isRtl ? "بعد العلاج • ابتسامة بيضاء مشرقة ومتوازنة" : "After: Radiant Symmetrical Smile",
-      specs: [
-        isRtl ? "تصميم رقمي ثلاثي الأبعاد DSD" : "3D Digital Smile Design (DSD)",
-        isRtl ? "بياض ملكي مشرق درجة BL1" : "Diamond-bright BL1 Royal Shade",
-        isRtl ? "تناغم تام مع الشفاه وحركة الابتسامة" : "Perfect Harmony with Facial Features",
-      ],
+      beforeLabel: t("sliderCases.3.beforeLabel"),
+      afterLabel: t("sliderCases.3.afterLabel"),
+      specs: (t.raw("sliderCases.3.specs") as string[]) ?? [],
     },
   ];
 
@@ -207,7 +186,7 @@ export function SmileTransformations() {
                 }`}
             >
               <Sliders className="w-4 h-4 text-[#DFBF57]" />
-              <span>{isRtl ? "مقارنة الحالات (قبل وبعد)" : "Before & After Slider"}</span>
+              <span>{t("tabSlider")}</span>
             </button>
 
             <button
@@ -219,7 +198,7 @@ export function SmileTransformations() {
                 }`}
             >
               <Video className="w-4 h-4 text-white" />
-              <span>{isRtl ? "تجارب المرضى بالفيديو" : "Patient Video Stories"}</span>
+              <span>{t("tabVideos")}</span>
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
             </button>
           </div>
@@ -273,7 +252,7 @@ export function SmileTransformations() {
               <div className="p-4 sm:p-5 rounded-2xl bg-white/95 border border-[#C8A232]/35 shadow-sm mb-6">
                 <div className="flex items-center justify-between gap-3 flex-wrap mb-3 pb-2.5 border-b border-[#C8A232]/25">
                   <span className="text-xs font-bold text-[#9A5F13] tracking-wide">
-                    {isRtl ? "المواصفات السريرية المطبقة" : "Applied Clinical Specs"}
+                    {t("appliedSpecs")}
                   </span>
                   <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#7A6432] bg-[#FAF1DC] px-2.5 py-0.5 rounded-full border border-[#C8A232]/40">
                     <CheckCircle2 className="w-3 h-3 text-[#9A5F13]" />
@@ -302,7 +281,7 @@ export function SmileTransformations() {
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all font-body cursor-pointer"
                 >
                   <Play className="w-3.5 h-3.5 fill-current" />
-                  <span>{isRtl ? "شاهد تجارب المرضى بالفيديو ➔" : "Watch Patient Video Stories ➔"}</span>
+                  <span>{t("watchVideoStoriesCta")}</span>
                 </button>
 
                 <Link
@@ -318,7 +297,7 @@ export function SmileTransformations() {
                   className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white border border-[#C8A232]/50 text-[#0F266A] font-bold text-xs uppercase tracking-wider hover:bg-[#FAF1DC]/60 transition-all font-body"
                 >
                   <CalendarCheck className="w-4 h-4 text-[#9A5F13]" />
-                  <span>{isRtl ? "احجز استشارة" : "Book a Consultation"}</span>
+                  <span>{tCommon("bookConsultation")}</span>
                 </Link>
 
 
@@ -358,7 +337,7 @@ export function SmileTransformations() {
                     <div className={`absolute top-3 ${isRtl ? "left-3" : "right-3"} z-10 pointer-events-none`}>
                       <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012052]/90 border border-[#DFBF57] text-[#FAF1DD] text-[11px] sm:text-xs font-bold shadow-md backdrop-blur-md">
                         <CheckCircle2 className="w-3 h-3 text-[#DFBF57]" />
-                        <span>{isRtl ? "بعد العلاج" : "After Treatment"}</span>
+                        <span>{t("afterTreatment")}</span>
                       </div>
                     </div>
                   </div>
@@ -381,7 +360,7 @@ export function SmileTransformations() {
                     <div className={`absolute top-3 ${isRtl ? "right-3" : "left-3"} z-10`}>
                       <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#1A0E04]/90 border border-amber-500/50 text-amber-200 text-[11px] sm:text-xs font-bold shadow-md backdrop-blur-md">
                         <span className="w-2 h-2 rounded-full bg-amber-400" />
-                        <span>{isRtl ? "قبل العلاج" : "Before Treatment"}</span>
+                        <span>{t("beforeTreatment")}</span>
                       </div>
                     </div>
                   </div>
@@ -411,7 +390,7 @@ export function SmileTransformations() {
                 {/* Bottom Frame Caption */}
                 <div className="mt-3 text-center">
                   <span className="text-[11px] font-mono text-[#DFBF57] tracking-wider uppercase font-semibold">
-                    {isRtl ? "اسحب الشريط للمقارنة بين قبل وبعد" : "Drag slider to compare Before & After"}
+                    {t("dragSliderHint")}
                   </span>
                 </div>
 
@@ -439,23 +418,11 @@ export function SmileTransformations() {
               <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[440px] mx-auto">
                 <PatientVideoCard
                   src="/videos/1.mp4"
-                  title={
-                    isRtl
-                      ? "قشور إيماكس (Emax) السويسرية"
-                      : "Swiss Emax Veneers"
-                  }
-                  description={
-                    isRtl
-                      ? "مريضنا يروي قصة استعادة ابتسامته ووظيفة المضغ براحة تامة بعد سنوات من تآكل الأسنان وصعوبة الأكل."
-                      : "Our patient shares her personal journey of restoring complete chewing function and confident smile after severe tooth wear."
-                  }
-                  patientTag={isRtl ? "مريض حقيقي • قشور إيماكس (Emax) السويسرية" : "Verified Patient • Swiss Emax Veneers"}
+                  title={tVideos("items.0.title")}
+                  description={tVideos("items.0.description")}
+                  patientTag={tVideos("items.0.patientTag")}
                   treatmentType="All-on-6 Rehabilitation"
-                  highlights={[
-                    isRtl ? "استعادة القدرة على تناول الطعام بدون أي ألم" : "Restored full pain-free chewing ability",
-                    isRtl ? "تركيبة زركونيا سويسرية بمظهر طبيعي تماماً" : "100% natural looking Emax Veneers",
-                    isRtl ? "متابعة طبية مستمرة ورعاية فائقة" : "Attentive post-procedure clinical care",
-                  ]}
+                  highlights={(tVideos.raw("items.0.specs") as string[]) ?? []}
                 />
               </div>
             </div>
@@ -470,57 +437,11 @@ export function SmileTransformations() {
               <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[440px] mx-auto">
                 <PatientVideoCard
                   src="/videos/2.mp4"
-                  title={
-                    locale === "ar"
-                      ? "تجربة ابتسامة هوليوود وتصميم الابتسامة الملكية"
-                      : locale === "fr"
-                        ? "Expérience Hollywood Smile & Facettes E.max Royales"
-                        : locale === "ru"
-                          ? "Голливудская улыбка и королевские виниры E.max"
-                          : "Royal Hollywood Smile & E.max Veneers Experience"
-                  }
-                  description={
-                    locale === "ar"
-                      ? "قصة نجاح مريضنا في الحصول على ابتسامة متناسقة وطبيعية من خلال عدسات الفينير الرقمية بمعملنا الحصري."
-                      : locale === "fr"
-                        ? "Témoignage patient célébrant un sourire éclatant et naturel grâce aux facettes numériques de notre laboratoire exclusif."
-                        : locale === "ru"
-                          ? "Реальная история пациента: гармоничная и естественная улыбка с цифровыми винирами из нашей собственной лаборатории."
-                          : "An authentic patient testimonial celebrating a symmetrical, radiant Hollywood smile crafted with digital precision in our in-house lab."
-                  }
-                  patientTag={
-                    locale === "ar"
-                      ? "مريضة حقيقية • ابتسامة هوليوود"
-                      : locale === "fr"
-                        ? "Patiente Réelle • Hollywood Smile"
-                        : locale === "ru"
-                          ? "Реальный пациент • Голливудская улыбка"
-                          : "Verified Patient • Hollywood Smile"
-                  }
+                  title={t("videoStory.title")}
+                  description={t("videoStory.description")}
+                  patientTag={t("videoStory.patientTag")}
                   treatmentType="E.max Veneers"
-                  highlights={[
-                    locale === "ar"
-                      ? "عدسات ايماكس مصممة خصيصاً لتناسب ملامح الوجه"
-                      : locale === "fr"
-                        ? "Facettes E.max sur mesure adaptées aux traits du visage"
-                        : locale === "ru"
-                          ? "Виниры E.max, созданные с учетом черт лица"
-                          : "Custom E.max veneers matched to facial aesthetics",
-                    locale === "ar"
-                      ? "جلسات علاج مريحة دون أي تحسس أو ألم"
-                      : locale === "fr"
-                        ? "Séances confortables sans aucune sensibilité ni douleur"
-                        : locale === "ru"
-                          ? "Комфортные приемы без чувствительности и боли"
-                          : "Zero sensitivity with painless appointments",
-                    locale === "ar"
-                      ? "نتائج فاقت التوقعات وثقة لا حدود لها"
-                      : locale === "fr"
-                        ? "Des résultats au-delà des attentes et une confiance retrouvée"
-                        : locale === "ru"
-                          ? "Результат превзошел ожидания и подарил уверенность"
-                          : "Exceeded expectations with unmatched confidence",
-                  ]}
+                  highlights={(t.raw("videoStory.specs") as string[]) ?? []}
                 />
               </div>
             </div>
@@ -535,10 +456,10 @@ export function SmileTransformations() {
                 </div>
                 <div>
                   <h4 className="text-base sm:text-lg font-bold font-display text-[#0F266A]">
-                    {isRtl ? "هل ترغب في الحصول على استشارة خاصة بحالتك؟" : "Ready for your personalized clinical consultation?"}
+                    {t("closingPrompt")}
                   </h4>
                   <p className="text-xs sm:text-sm text-[#2A3B56] font-body">
-                    {isRtl ? "استشاريونا جاهزون لتشخيص حالتك ووضع خطة علاجية مخصصة رقمياً." : "Our senior consultants are ready to design your 3D digital treatment plan."}
+                    {t("closingDesc")}
                   </p>
                 </div>
               </div>
@@ -548,7 +469,7 @@ export function SmileTransformations() {
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#9A5F13] via-[#C8A232] to-[#9A5F13] text-white font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all shrink-0"
               >
                 <CalendarCheck className="w-4 h-4 text-white" />
-                <span>{isRtl ? "احجز كشفك الآن" : "Book Your Visit Now"}</span>
+                <span>{t("bookVisitNow")}</span>
               </Link>
             </div>
           </div>

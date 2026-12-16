@@ -24,12 +24,10 @@ export function AlignersClosingSection() {
               <span>FOR PATIENTS</span>
             </div>
             <h3 className="text-xl sm:text-2xl font-bold font-display text-[#0F266A] mb-3">
-              {isRtl ? "ابدأ رحلة ابتسامتك الجديدة" : "Start Your Smile Journey"}
+              {t("closingTitle")}
             </h3>
             <p className="text-xs sm:text-sm text-[#2A3B56] font-body mb-6 leading-relaxed">
-              {isRtl
-                ? "احجز استشارة تقييم سريري مع أخصائي التقويم لتحديد الخطة المناسبة لحالتك بأحدث تقنيات المحاكاة ثلاثية الأبعاد."
-                : "Book a clinical assessment consultation to discover the ideal plan for your smile with 3D simulation."}
+              {t("closingPatientDesc")}
             </p>
           </div>
           <Link
@@ -53,9 +51,7 @@ export function AlignersClosingSection() {
               {t("dentistPrompt")}
             </h3>
             <p className="text-xs sm:text-sm text-[#CBD5E1] font-body mb-6 leading-relaxed">
-              {isRtl
-                ? "منظومة تقويم شفافة مصنعة خصيصاً لعيادتك بخامات معتمدة وتخطيط سريري ومتابعة رقمية مستمرة."
-                : "Custom clear aligner manufacturing engineered for your clinic with certified digital planning."}
+              {t("closingDentistDesc")}
             </p>
           </div>
           <Link

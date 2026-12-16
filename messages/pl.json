@@ -1,0 +1,1243 @@
+{
+  "brand": {
+    "name": "MAGNIFICENT SMILE",
+    "subname": "Różne specjalizacje. Jedna wspaniała wizja.",
+    "heritage": "Poznaj Magnificent Smile Dental Clinic, The Magnificent Aligners oraz Magnificent Smile Dental Lab.",
+    "badge": "Kliniki · Nakładki · Laboratorium"
+  },
+  "nav": {
+    "home": "Strona główna",
+    "treatments": "Zabiegi",
+    "clinics": "Nasze kliniki",
+    "aligners": "Magnificent Aligners",
+    "dentalLab": "Laboratorium protetyczne",
+    "ourLab": "Nasze laboratorium",
+    "forDentists": "Dla lekarzy",
+    "bookConsultation": "Umów konsultację",
+    "welcome": "O nas",
+    "doctors": "Specjaliści",
+    "transformations": "Metamorfozy",
+    "difference": "Dlaczego my",
+    "reviews": "Opinie pacjentów",
+    "labPartners": "Partnerzy laboratorium",
+    "bookAppointment": "Umów konsultację",
+    "ourHeritage": "Nasze dziedzictwo"
+  },
+  "hero": {
+    "badge": "MAGNIFICENT SMILE",
+    "hieroglyphics": "𓃀𓄿𓎛𓂧𓍿 𓄿𓃀𓏏𓎡𓄿𓂋𓄿𓏏 𓄿𓃭𓏏𓎡𓈖𓅱𓃭𓅱𓎼𓇌𓄿",
+    "headline": "Różne specjalizacje. Jedna wspaniała wizja.",
+    "subheadline": "Gdzie starożytny Egipt spotyka współczesne mistrzostwo kliniczne",
+    "tagline": "Poznaj Magnificent Smile Dental Clinic, The Magnificent Aligners oraz Magnificent Smile Dental Lab — łączące opiekę stomatologiczną, przezroczyste nakładki ortodontyczne i cyfrowe rzemiosło protetyczne.",
+    "primaryCta": "Umów konsultację",
+    "secondaryCta": "Poznaj nasze usługi",
+    "decoding": "ODCZYTYWANIE KRÓLEWSKIEJ INSKRYPCJI...",
+    "resolved": "KRÓLEWSKI SZYFR HESY-RA ODCZYTANY",
+    "originalPapyrus": "ORYGINALNY ZAPIS Z PAPIRUSU:",
+    "decoderHint": "Odczytaj królewską inskrypcję hieroglificzną",
+    "stats": {
+      "clinicsVal": "3 placówki",
+      "clinicsLabel": "Hurghada · Sheikh Zayed · Giza",
+      "digitalVal": "100% Cyfrowo",
+      "digitalLabel": "Kliniki · Nakładki · Laboratorium",
+      "patientsVal": "15 000+",
+      "patientsLabel": "Precyzyjnych przypadków klinicznych",
+      "heritageVal": "2600 p.n.e.",
+      "heritageLabel": "Historyczne dziedzictwo doskonałości"
+    },
+    "scrollPrompt": "Poznaj naszą filozofię i ścieżkę pacjenta",
+    "websiteCopy": "Poznaj Magnificent Smile Dental Clinic, The Magnificent Aligners oraz Magnificent Smile Dental Lab — łączące opiekę stomatologiczną, przezroczyste nakładki ortodontyczne i cyfrowe rzemiosło protetyczne.",
+    "bookCta": "Umów konsultację",
+    "exploreCta": "Poznaj nasze usługi",
+    "kicker": "ZAAWANSOWANA TECHNOLOGIA STOMATOLOGICZNA I CYFROWA PRECYZJA",
+    "headlineLine1": "Różne specjalizacje.",
+    "headlineLine2": "Jedna wspaniała wizja.",
+    "clickToEnlarge": "Kliknij, aby powiększyć wideo",
+    "authenticResults": "AUTENTYCZNE REZULTATY",
+    "tapToEnlarge": "Dotknij, aby powiększyć",
+    "videoCaption": "Naturalny projekt uśmiechu • Udokumentowane przypadki kliniczne",
+    "videoFooterBrand": "MAGNIFICENT SMILE",
+    "videoFooterTag": "Kliniki • Nakładki • Laboratorium",
+    "modalTitle": "Wirtualny spacer po centrach Magnificent Smile",
+    "statsLabels": {
+      "clinics": "3 nowoczesne centra",
+      "digital": "100% własne CAD/CAM",
+      "patients": "15 000+ zadowolonych pacjentów",
+      "precision": "Mikronowa precyzja"
+    }
+  },
+  "welcome": {
+    "badge": "FILOZOFIA KLINICZNEGO LUKSUSU",
+    "title": "Gdzie starożytny Egipt spotyka awangardę nauki stomatologicznej",
+    "desc1": "W klinikach Magnificent Smile stomatologia nie jest jedynie procedurą medyczną — to szlachetna sztuka wywodząca się z linii Hesy-Ra, Przełożonego Dentystów i Skrybów faraona Dżosera sprzed ponad 4600 lat, pierwszego udokumentowanego lekarza dentysty w historii ludzkości.",
+    "desc2": "Łączymy to majestatyczne dziedzictwo z mikronowym cyfrowym skanowaniem wewnątrzustnym, bezbolesnym znieczuleniem komputerowym oraz chirurgią implantologiczną nawigowaną 3D — wszystko w wyciszonych, prywatnych gabinetach zaprojektowanych z myślą o najbardziej wymagających pacjentach.",
+    "points": {
+      "p1Title": "Historyczny rodowód",
+      "p1Desc": "Opieka zakorzeniona w tysiącletniej tradycji i międzynarodowych badaniach akademickich.",
+      "p2Title": "Mikronowa precyzja",
+      "p2Desc": "Cyfrowe wyciski wewnątrzustne 3D bez uciążliwych mas wyciskowych i z natychmiastową wizualizacją.",
+      "p3Title": "Komfort sanktuarium",
+      "p3Desc": "Dźwiękoszczelne, prywatne gabinety, które zamieniają wszelki niepokój w kojący spokój."
+    }
+  },
+  "treatments": {
+    "badge": "WIEDZA OPARTA NA FAKTACH",
+    "title": "Kluczowe zabiegi",
+    "subtitle": "Kompleksowe rekonstrukcje stomatologiczne wykonywane przez wybitnych konsultantów uniwersyteckich i specjalistów.",
+    "items": {
+      "implants": {
+        "title": "Implanty nawigowane cyfrowo",
+        "desc": "Trwała odbudowa zębów na implantach tytanowych i cyrkonowych z użyciem szablonów chirurgicznych 3D bez nacięć.",
+        "tag": "Natychmiastowe obciążenie"
+      },
+      "veneers": {
+        "title": "Autorskie licówki E.max",
+        "desc": "Mikrocienkie, ręcznie wykańczane licówki E.max dopasowane do estetyki twarzy i złotych proporcji.",
+        "tag": "Metamorfoza uśmiechu"
+      },
+      "allon4": {
+        "title": "Pełny łuk All-on-4/6",
+        "desc": "Kompleksowa stała rehabilitacja całego łuku zębowego w ciągu 48 godzin w przypadkach rozległych braków zębowych.",
+        "tag": "Pełna rekonstrukcja"
+      },
+      "aligners": {
+        "title": "Przezroczyste nakładki Magnificent Aligners",
+        "desc": "Dyskretne, wyjmowane nakładki ortodontyczne zaprojektowane z najwyższą precyzją w naszym cyfrowym laboratorium.",
+        "tag": "Niewidoczna ortodoncja"
+      },
+      "whitening": {
+        "title": "Królewskie wybielanie laserowe",
+        "desc": "Rozjaśnienie szkliwa nawet o 8 odcieni podczas jednej wizyty zimnym światłem lasera, bez nadwrażliwości.",
+        "tag": "Natychmiastowy blask"
+      },
+      "rootCanal": {
+        "title": "Endodoncja mikroskopowa",
+        "desc": "Zaawansowane leczenie kanałowe pod wysokim powiększeniem optyki zabiegowej dla zachowania własnych zębów.",
+        "tag": "Jedna wizyta"
+      }
+    },
+    "viewAll": "Poznaj szczegółowo wszystkie 11 zabiegów",
+    "bookBtn": "Umów ten zabieg"
+  },
+  "doctors": {
+    "badge": "NASI LEKARZE",
+    "title": "Nasi lekarze",
+    "subtitle": "Wyjątkowa opieka prowadzona przez oddanych specjalistów.",
+    "cta": "Umów konsultację ze specjalistą",
+    "list": [
+      {
+        "name": "Dr. Amr Khaled",
+        "role": "Konsultant ortodoncji i stomatologii estetycznej",
+        "experience": "Konsultant",
+        "credentials": [
+          "Konsultant ortodoncji i stomatologii estetycznej",
+          "Specjalista leczenia przezroczystymi nakładkami",
+          "Cyfrowe projektowanie uśmiechu (DSD)"
+        ]
+      },
+      {
+        "name": "Dr. Sally Mosallam",
+        "role": "Konsultant stomatologii dziecięcej",
+        "experience": "Konsultant",
+        "credentials": [
+          "Konsultant stomatologii dziecięcej",
+          "Specjalistka zdrowia jamy ustnej dzieci",
+          "Stomatologia profilaktyczna"
+        ]
+      },
+      {
+        "name": "Dr. Mohamed Hamdy",
+        "role": "Specjalista protetyki stomatologicznej",
+        "experience": "Specjalista",
+        "credentials": [
+          "Specjalista protetyki stomatologicznej",
+          "Uzupełnienia stałe i ruchome",
+          "Protetyka na implantach"
+        ]
+      },
+      {
+        "name": "Dr. Ahmed Magdy",
+        "role": "Konsultant ortodoncji",
+        "experience": "Konsultant",
+        "credentials": [
+          "Konsultant ortodoncji",
+          "Zaawansowane systemy ortodontyczne",
+          "Estetyka twarzy"
+        ]
+      },
+      {
+        "name": "Dr. Ahmed Abdel Halim",
+        "role": "Specjalista endodoncji",
+        "experience": "Specjalista",
+        "credentials": [
+          "Specjalista endodoncji",
+          "Mikroskopowe leczenie kanałowe",
+          "Zachowanie naturalnych zębów"
+        ]
+      }
+    ]
+  },
+  "transformations": {
+    "badge": "UDOKUMENTOWANE WYNIKI KLINICZNE",
+    "title": "Zobacz różnicę.",
+    "subtitle": "Poznaj wybrane przypadki przed i po z naszej praktyki klinicznej.",
+    "before": "Przed leczeniem",
+    "after": "Po królewskiej metamorfozie",
+    "sliderHint": "Przesuń suwak, aby zobaczyć metamorfozę",
+    "cta": "Zobacz galerię uśmiechów",
+    "bookVisit": "Umów konsultację w klinice",
+    "case1Title": "Pełna rehabilitacja uśmiechu za pomocą 16 ręcznie wykonanych licówek E.max",
+    "case2Title": "Rekonstrukcja górnego łuku All-on-6 na implantach z cyrkonu Prettau",
+    "case3Title": "Korekta zaawansowanego stłoczenia zębów nakładkami Magnificent Clear Aligners",
+    "cases": [
+      {
+        "id": "veneers",
+        "tag": "Licówki i estetyka",
+        "title": "Pełna rehabilitacja uśmiechu za pomocą 16 ręcznie wykonanych licówek E.max",
+        "beforeDiagnosis": "Głębokie przebarwienia wewnętrzne, starcie szkliwa i nierównomierne diastemy",
+        "afterResult": "Diamentowo jasny uśmiech BL1 w harmonii ze złotymi proporcjami twarzy",
+        "specs": [
+          "Oryginalna szwajcarska ceramika E.max",
+          "Precyzja na poziomie mikronów",
+          "2 wizyty w ciągu 48 godzin"
+        ]
+      },
+      {
+        "id": "implants",
+        "tag": "Implanty All-on-6",
+        "title": "Pełnołukowa rekonstrukcja All-on-6 z cyrkonu Prettau",
+        "beforeDiagnosis": "Liczne braki zębowe, rozległa próchnica i upośledzona funkcja żucia",
+        "afterResult": "Stały most monolityczny z cyrkonu na 6 implantach tytanowych",
+        "specs": [
+          "Cyrkon Prettau",
+          "Natychmiastowe obciążenie w 48 godzin",
+          "Dożywotnia gwarancja"
+        ]
+      },
+      {
+        "id": "aligners",
+        "tag": "Magnificent Aligners",
+        "title": "Korekta zaawansowanego stłoczenia i zgryzu krzyżowego nakładkami",
+        "beforeDiagnosis": "Znaczne zachodzenie zębów przednich, rotacja siekaczy i zgryz krzyżowy",
+        "afterResult": "Idealne wyrównanie bez zamków i zrównoważona symetria łuku w 8 miesięcy",
+        "specs": [
+          "Niewidoczne inteligentne polimery",
+          "8-miesięczny plan 3D",
+          "Zdalne monitorowanie wspierane przez AI"
+        ]
+      },
+      {
+        "id": "whitening",
+        "tag": "Królewskie wybielanie laserowe",
+        "title": "Królewskie laserowe wybielanie zębów i głębokie usuwanie kamienia",
+        "beforeDiagnosis": "Głębokie przebarwienia po tytoniu i kawie, złogi kamienia i silne zażółcenie (odcień A4)",
+        "afterResult": "Natychmiastowe rozjaśnienie o 8 odcieni z ochroną szkliwa i brakiem nadwrażliwości",
+        "specs": [
+          "Zimny laser bez nadwrażliwości",
+          "Ultradźwiękowy skaling kamienia nazębnego",
+          "Jedna 45-minutowa sesja"
+        ]
+      }
+    ],
+    "headline": "Zobacz różnicę.",
+    "websiteCopy": "Poznaj wybrane przypadki przed i po z naszej praktyki klinicznej.",
+    "tabSlider": "Suwak Przed i Po",
+    "tabVideos": "Historie wideo pacjentów",
+    "appliedSpecs": "Zastosowane parametry kliniczne",
+    "watchVideoStoriesCta": "Obejrzyj historie wideo pacjentów ➔",
+    "afterTreatment": "Po leczeniu",
+    "beforeTreatment": "Przed leczeniem",
+    "dragSliderHint": "Przesuń suwak, aby porównać stan Przed i Po",
+    "closingPrompt": "Gotowy na spersonalizowaną konsultację kliniczną?",
+    "closingDesc": "Nasi starsi konsultanci są gotowi opracować Twój cyfrowy plan leczenia 3D.",
+    "bookVisitNow": "Umów wizytę teraz",
+    "sliderCases": [
+      {
+        "tag": "Korony",
+        "title": "Pełna rehabilitacja łuku koronami cyrkonowymi",
+        "beforeLabel": "Przed: Zaawansowana próchnica i braki zębowe",
+        "afterLabel": "Po: W pełni odbudowany łuk zębowy",
+        "specs": [
+          "Oryginalne szwajcarskie korony cyrkonowe",
+          "100% naturalnej translucencji szkliwa",
+          "Dożywotnia gwarancja i opieka kontrolna"
+        ]
+      },
+      {
+        "tag": "Licówki E.max",
+        "title": "Odbudowa uśmiechu ręcznie wykonanymi licówkami E.max",
+        "beforeLabel": "Przed: Złamane i starte siekacze",
+        "afterLabel": "Po: Nieskazitelny królewski uśmiech",
+        "specs": [
+          "Oryginalne szwajcarskie materiały E.max",
+          "Dopasowanie z mikronową precyzją",
+          "Krótki czas realizacji i trwałe efekty"
+        ]
+      },
+      {
+        "tag": "Estetyka dziąseł i licówki",
+        "title": "Korekta linii dziąseł i licówki E.max",
+        "beforeLabel": "Przed: Uśmiech dziąsłowy i nierówna linia zębów",
+        "afterLabel": "Po: Symetryczny, krystaliczny uśmiech",
+        "specs": [
+          "Bezbolesne laserowe modelowanie dziąseł",
+          "Małoinwazyjne mikronowe licówki ceramiczne",
+          "Naturalny połysk i krystaliczna przezierność"
+        ]
+      },
+      {
+        "tag": "Metamorfoza Hollywood Smile",
+        "title": "Kompleksowy cyfrowy projekt 3D Hollywood Smile",
+        "beforeLabel": "Przed: Krzywe i przebarwione zęby",
+        "afterLabel": "Po: Promienny, symetryczny uśmiech",
+        "specs": [
+          "Cyfrowe projektowanie uśmiechu 3D (DSD)",
+          "Diamentowo jasny królewski odcień BL1",
+          "Idealna harmonia z rysami twarzy"
+        ]
+      }
+    ],
+    "videoStory": {
+      "title": "Szwajcarskie licówki E.max",
+      "description": "Nasza pacjentka dzieli się swoją historią odzyskania pełnej funkcji żucia i pewnego siebie uśmiechu po znacznym starciu zębów.",
+      "patientTag": "Zweryfikowana pacjentka • Szwajcarskie licówki E.max",
+      "specs": [
+        "Przywrócona pełna, bezbolesna funkcja żucia",
+        "W 100% naturalnie wyglądające licówki E.max",
+        "Uważna opieka pozabiegowa"
+      ]
+    }
+  },
+  "difference": {
+    "badge": "NASZE PODEJŚCIE",
+    "title": "Gdzie precyzja spotyka perfekcję.",
+    "subtitle": "ZAAWANSOWANA TECHNOLOGIA | DELIKATNA OPIEKA | TRWAŁE REZULTATY",
+    "items": [
+      {
+        "title": "Cyfrowa precyzja",
+        "desc": "Zaawansowana technologia cyfrowa dla trafnej diagnozy i planowania leczenia."
+      },
+      {
+        "title": "Spersonalizowane leczenie",
+        "desc": "Indywidualnie dobrane rozwiązania zaprojektowane z myślą o Twoich potrzebach."
+      },
+      {
+        "title": "Naturalna estetyka",
+        "desc": "Piękne i funkcjonalne efekty, które wyglądają oraz zachowują się naturalnie."
+      },
+      {
+        "title": "Komfortowa atmosfera",
+        "desc": "Spokojne i pełne troski otoczenie podczas każdej wizyty."
+      }
+    ]
+  },
+  "clinics": {
+    "badge": "NASZE KLINIKI",
+    "title": "Różne specjalizacje. Jedna wspaniała wizja.",
+    "subtitle": "WYJĄTKOWA OPIEKA PROWADZONA PRZEZ ODDANYCH SPECJALISTÓW.",
+    "locationsBadge": "NASZE LOKALIZACJE",
+    "locationsSubtitle": "KLINIKI • USŁUGI LABORATORYJNE • NAKŁADKI",
+    "website": "www.magnificentsmilegroup.com",
+    "branch1": {
+      "name": "Beverly Hills - Sheikh Zayed",
+      "area": "Icon Mall, Gate 9",
+      "hours": "Sob - Czw: 9:00 - 22:00",
+      "phone": "01114159449",
+      "cta": "Umów w Sheikh Zayed"
+    },
+    "branch2": {
+      "name": "Pyramids Road - Giza",
+      "area": "El Taawun - Haram St.",
+      "hours": "Sob - Czw: 10:00 - 22:00",
+      "phone": "01124336636",
+      "cta": "Umów na Pyramids Road"
+    },
+    "branch3": {
+      "name": "Hurghada - Morze Czerwone",
+      "area": "El Kawther, Metro St.",
+      "hours": "Sob - Czw: 10:00 - 21:00",
+      "phone": "01122208262",
+      "cta": "Umów w Hurghadzie"
+    }
+  },
+  "reviews": {
+    "badge": "ZWERYFIKOWANE HISTORIE PACJENTÓW",
+    "title": "Trwałe wrażenia doskonałości",
+    "subtitle": "Udokumentowane opinie pacjentów międzynarodowych, kadry zarządzającej i liderów opinii.",
+    "list": [
+      {
+        "text": "Niezrównane doświadczenie kliniczne, przewyższające kliniki, które odwiedzałem w Zurychu i Londynie. Prof. Hazem wszczepił 4 implanty całkowicie bezboleśnie.",
+        "author": "Inż. Ahmed El-Shazly",
+        "role": "Dyrektor zarządzający · Kair",
+        "rating": "5.0 / 5"
+      },
+      {
+        "text": "Licówki wyglądają zdumiewająco naturalnie dzięki ich własnemu laboratorium. Zmysł estetyczny dr Reem jest po prostu bezkonkurencyjny.",
+        "author": "Nour El-Hoda El-Sawy",
+        "role": "Dyrektor ds. mediów · Dubaj",
+        "rating": "5.0 / 5"
+      },
+      {
+        "text": "Nakładki Magnificent Aligners całkowicie odmieniły mój zgryz w 8 miesięcy, a nikt nawet nie zauważył, że jestem w trakcie leczenia.",
+        "author": "Dr Omar Abdel-Razek",
+        "role": "Chirurg okulista · Aleksandria",
+        "rating": "5.0 / 5"
+      }
+    ]
+  },
+  "booking": {
+    "badge": "WIZYTA",
+    "title": "Umów swoją konsultację",
+    "subtitle": "Skontaktuj się z nami bezpośrednio przez WhatsApp, aby zaplanować wizytę w dogodnym terminie.",
+    "whatsappBtn": "Umów przez WhatsApp",
+    "phoneLabel": "Lub zadzwoń do nas bezpośrednio",
+    "hotline": "01114159449"
+  },
+  "ecosystem": {
+    "tag": "JEDEN EKOSYSTEM · TRZY WYSPECJALIZOWANE JEDNOSTKI",
+    "title": "Medyczne mistrzostwo spotyka ponadczasowy prestiż",
+    "subtitle": "Zintegrowane, luksusowe doświadczenie stomatologiczne łączące światowej klasy kliniki, autorskie nakładki ortodontyczne oraz zaawansowane własne laboratorium cyfrowe.",
+    "clinicsTitle": "Kliniki Magnificent Smile",
+    "clinicsDesc": "Różne specjalizacje prowadzone przez oddanych specjalistów. Wyjątkowa opieka w naszych nowoczesnych klinikach w Sheikh Zayed, Gizie i Hurghadzie.",
+    "clinicsCta": "Poznaj kliniki i oddziały",
+    "clinicsMetric": "8 dedykowanych specjalizacji",
+    "clinicsBadge": "NASZE KLINIKI",
+    "alignersTitle": "The Magnificent Aligners — Krystaliczna przejrzystość",
+    "alignersDesc": "Najbardziej zaawansowany na świecie system przezroczystych nakładek. Wygodny w podróży, z możliwością zdalnego monitorowania, całkowicie niewidoczny, komfortowy i wyjmowany w razie potrzeby.",
+    "alignersCta": "Odkryj nakładki Crystal Clear",
+    "alignersBadge": "NASZA FIRMA NAKŁADKOWA",
+    "alignersMetric": "100% Krystaliczna przejrzystość",
+    "labTitle": "Magnificent Smile Dental Lab",
+    "labDesc": "Zaawansowana technologia cyfrowa i kunszt ekspercki łączą się, aby tworzyć prace protetyczne o niezrównanej precyzji, powtarzalności i wyrafinowanej estetyce.",
+    "labCta": "Poznaj usługi laboratorium",
+    "labMetric": "5-osiowe frezowanie precyzyjne (5-Axis)",
+    "labBadge": "NASZE LABORATORIUM PROTETYCZNE",
+    "loopBadge": "PRZEWAGA ZAMKNIĘTEGO OBIEGU",
+    "loopTitle": "Dlaczego zintegrowany ekosystem robi tak ogromną różnicę?",
+    "loopSubtitle": "Kliniki, nakładki i laboratorium cyfrowe pod jednym dachem całkowicie eliminują opóźnienia i błędy podwykonawców.",
+    "benefit1Title": "Ekspresowa realizacja (24-48h)",
+    "benefit1Desc": "Korony, licówki i nakładki powstają na miejscu, bez tygodni oczekiwania na zewnętrzne przesyłki.",
+    "benefit2Title": "Mikronowa precyzja 0,01 mm",
+    "benefit2Desc": "Mistrzowie techniki dentystycznej dobierają odcień i dopasowanie bezpośrednio przy fotelu pacjenta.",
+    "benefit3Title": "Dożywotnia gwarancja jakości",
+    "benefit3Desc": "Certyfikaty identyfikowalności dla każdej pojedynczej pracy protetycznej wykonanej w naszym laboratorium."
+  },
+  "footer": {
+    "manifesto": "Magnificent Smile łączy opiekę stomatologiczną, przezroczyste nakładki ortodontyczne i cyfrowe rzemiosło w naszych placówkach w Hurghadzie, Sheikh Zayed i Gizie.",
+    "quickLinks": "Szybkie linki",
+    "branches": "Nasze placówki",
+    "legal": "© 2027 Magnificent Smile Group. Wszelkie prawa zastrzeżone.",
+    "privacy": "Polityka prywatności",
+    "terms": "Regulamin świadczenia usług",
+    "tagline": "Różne specjalizacje. Jedna wspaniała wizja.",
+    "hurghadaPhone": "Hurghada: 01122208262",
+    "zayedPhone": "Beverly Hills — Sheikh Zayed: 01114159449",
+    "gizaPhone": "Pyramids Road — Giza: 01124336636",
+    "website": "www.magnificentsmilegroup.com",
+    "craftedWithLove": "Z dumą stworzone w Egipcie z pasją",
+    "developedBy": "Strona opracowana przez MRCO-Egypt",
+    "agencyLineBrand": "Magnificent Smile Group",
+    "agencyLineRest": "| Wzrost i marketing: MRCO-Egypt — strategiczna agencja marketingu cyfrowego i komunikacji marki w Egipcie",
+    "agencyTooltipTitle": "WZROST I MARKETING",
+    "agencyTooltipBody1": "Magnificent Smile Group - Wzrost i marketing realizowane przez MRCO-Egypt, strategiczną agencję marketingu cyfrowego i komunikacji marki w Egipcie w zakresie strategii marki, marketingu cyfrowego i tworzenia stron internetowych.",
+    "agencyTooltipBody2": "MRCO-Egypt specjalizuje się w strategii i tożsamości marki, tworzeniu stron WWW, SEO, Generative Engine Optimization (GEO) oraz AI Optimization (AIO), wspierając firmy w budowaniu wyrazistych marek i mierzalnego wzrostu cyfrowego.",
+    "links": {
+      "clinics": "Nasze kliniki",
+      "forDentists": "Dla lekarzy",
+      "privacy": "Polityka prywatności",
+      "terms": "Warunki korzystania"
+    },
+    "branchList": {
+      "hurghada": {
+        "name": "Hurghada",
+        "address": "Al Kawthar, Metro St."
+      },
+      "zayed": {
+        "name": "Beverly Hills — Sheikh Zayed",
+        "address": "Icon Mall, Gate 9"
+      },
+      "giza": {
+        "name": "Pyramids Road — Giza",
+        "address": "El Taawun, Haram St."
+      }
+    },
+    "whatsappTooltip": "Czat na WhatsApp - {branch}",
+    "whatsappMessage": "Dzień dobry, chciałbym/chciałabym zapytać o wizytę w placówce ({branch})."
+  },
+  "pharaonicPillar": {
+    "title": "Święty relief świątynny",
+    "ankh": "Ankh — Wieczne życie i witalność",
+    "horus": "Oko Horusa — Uzdrowienie i ochrona",
+    "hesyra": "Kartusz Hesy-Ra — Pierwszy udokumentowany Przełożony Dentystów (2600 p.n.e.)",
+    "lotus": "Święty Lotos — Odrodzenie i nieskazitelna czystość",
+    "scrollHint": "Przesuń kursor, aby rozświetlić święte glify",
+    "glyphs": {
+      "reg1Title": "Inskrypcja z Sakkary • Dziedzictwo Hesy-Ra",
+      "reg2Title": "Karta Sztuki Uśmiechu",
+      "registerDivider": "KARTA UŚMIECHU",
+      "h1": "Wraz z najnowszymi osiągnięciami technologii medycznej",
+      "h2": "Dziedzictwo zaczyna się właśnie tutaj",
+      "h3": "Jesteśmy potomkami Hesy-Ra",
+      "h4": "Kontynuując spuściznę pierwszego dentysty w dziejach ludzkości",
+      "h5": "Którego wybitną pozycję poświadczają",
+      "h6": "Rzadkie rzeźbione drewniane płyty reliefowe",
+      "h7": "Odkryte w jego grobowcu w Sakkarze",
+      "s1": "W Magnificent Smile Dental Clinic",
+      "s2": "Nie tworzymy po prostu uśmiechu",
+      "s3": "Rzeźbimy prawdziwe dzieło sztuki",
+      "s4": "Godne utrwalenia w pamięci każdego, kto na nie spojrzy",
+      "s5": "Dbamy o każdy pojedynczy detal",
+      "s6": "Jak o koronę zdobiącą Twoje rysy twarzy",
+      "s7": "Abyś opuszczał nas z uśmiechem ukoronowanym",
+      "s8": "Królewskim majestatem i niezachwianą pewnością siebie"
+    }
+  },
+  "divisions": {
+    "badge": "NASZE DZIAŁY",
+    "headline": "Nasze działy",
+    "subheadline": "Łączymy opiekę stomatologiczną, przezroczyste nakładki oraz cyfrowe rzemiosło protetyczne.",
+    "clinics": {
+      "badge": "KLINIKI STOMATOLOGICZNE",
+      "title": "Kliniki stomatologiczne",
+      "copy": "Spersonalizowana opieka stomatologiczna w naszych placówkach w Hurghadzie, Sheikh Zayed i Gizie.",
+      "cta": "Poznaj zabiegi",
+      "perks": [
+        "3 prestiżowe kliniki w Hurghadzie, Sheikh Zayed i Gizie",
+        "8 dedykowanych specjalizacji stomatologicznych pod kierunkiem czołowych konsultantów",
+        "Nowoczesna diagnostyka obrazowa 3D CBCT oraz skanowanie cyfrowe"
+      ]
+    },
+    "aligners": {
+      "badge": "THE MAGNIFICENT ALIGNERS",
+      "title": "The Magnificent Aligners",
+      "copy": "Twój wymarzony uśmiech w absolutnej wolności: niewidoczne nakładki, które podróżują razem z Tobą, połączone z płynnym zdalnym nadzorem lekarskim.",
+      "cta": "Odkryj nakładki",
+      "perks": [
+        "Gotowe do podróży ze zdalną kontrolą lekarską online",
+        "Łatwe do zdjęcia na posiłki, wyjątkowe okazje i codzienną higienę jamy ustnej",
+        "W 100% krystalicznie przejrzyste i niewidoczne — piękny uśmiech bez zamków i drutów"
+      ]
+    },
+    "lab": {
+      "badge": "MAGNIFICENT SMILE LAB",
+      "title": "Magnificent Smile Dental Lab",
+      "copy": "Cyfrowe projektowanie i kunszt protetyczny przy tworzeniu uzupełnień we ścisłej współpracy z lekarzami.",
+      "cta": "Poznaj nasze laboratorium",
+      "perks": [
+        "Szybkie cyfrowe projektowanie i wykonywanie prac w bezpośredniej synergii z lekarzami",
+        "5-osiowe niemieckie i szwajcarskie frezarki precyzyjne (5-Axis) oraz tokarki",
+        "Wyjątkowo wytrzymałe materiały cyrkonowe i oryginalne wielowarstwowe licówki E.max"
+      ]
+    }
+  },
+  "locationsBooking": {
+    "badge": "NASZE LOKALIZACJE",
+    "headline": "Trzy lokalizacje. Jeden wspaniały uśmiech.",
+    "websiteCopy": "Znajdź najbliższą placówkę i umów konsultację.",
+    "bookCta": "Umów konsultację",
+    "branches": {
+      "hurghada": {
+        "name": "Hurghada",
+        "anchor": "hurghada",
+        "address": "Al Kawthar, Metro St., Hurghada, Morze Czerwone",
+        "phone": "01122208262",
+        "phoneRaw": "+201122208262"
+      },
+      "zayed": {
+        "name": "Beverly Hills — Sheikh Zayed",
+        "anchor": "sheikh-zayed",
+        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed",
+        "phone": "01114159449",
+        "phoneRaw": "+201114159449"
+      },
+      "giza": {
+        "name": "Pyramids Road — Giza",
+        "anchor": "giza",
+        "address": "El Taawun, Haram St., Giza",
+        "phone": "01124336636",
+        "phoneRaw": "+201124336636"
+      }
+    },
+    "branchBadges": {
+      "hurghada": "PLACÓWKA HURGHADA",
+      "zayed": "PLACÓWKA SHEIKH ZAYED",
+      "giza": "PLACÓWKA GIZA"
+    },
+    "bookAnyCta": "Umów w dowolnej placówce"
+  },
+  "treatmentsPage": {
+    "headline": "Troska o każdy aspekt Twojego uśmiechu.",
+    "websiteCopy": "Poznaj nasze dziedziny leczenia i umów konsultację, aby omówić swoje potrzeby.",
+    "bookCta": "Umów konsultację",
+    "discoverAligners": "Odkryj przezroczyste nakładki",
+    "galleryHeadline": "Poznaj nasze rezultaty.",
+    "closingCopy": "Nie wiesz, od czego zacząć? Umów konsultację, aby porozmawiać o swoim uśmiechu.",
+    "closingCta": "Umów konsultację",
+    "cards": [
+      {
+        "id": "cosmetic",
+        "title": "Projektowanie uśmiechu i stomatologia estetyczna",
+        "desc": "Poznaj cyfrowe projektowanie uśmiechu, licówki oraz zabiegi estetyczne dopasowane do Twoich potrzeb."
+      },
+      {
+        "id": "implants",
+        "title": "Implanty stomatologiczne",
+        "desc": "Omów możliwości odbudowy brakujących zębów w oparciu o nowoczesną implantologię."
+      },
+      {
+        "id": "ortho",
+        "title": "Ortodoncja",
+        "desc": "Poznaj metody leczenia wad zgryzu i wyrównania zębów, w tym przezroczyste nakładki.",
+        "hasAlignersLink": true
+      },
+      {
+        "id": "crowns",
+        "title": "Korony i mosty",
+        "desc": "Odbuduj uszkodzone lub brakujące zęby za pomocą indywidualnie zaplanowanych koron i mostów."
+      },
+      {
+        "id": "endo",
+        "title": "Leczenie kanałowe",
+        "desc": "Leczenie endodontyczne ukierunkowane na zachowanie zębów objętych stanem zapalnym miazgi."
+      },
+      {
+        "id": "perio",
+        "title": "Pielęgnacja i leczenie dziąseł",
+        "desc": "Diagnostyka i specjalistyczna opieka nad przyzębiem stanowiącym fundament Twojego uśmiechu."
+      },
+      {
+        "id": "pediatric",
+        "title": "Stomatologia dziecięca",
+        "desc": "Delikatna opieka stomatologiczna i wskazówki profilaktyczne dla rozwijających się uśmiechów."
+      },
+      {
+        "id": "general",
+        "title": "Stomatologia zachowawcza i profilaktyka",
+        "desc": "Regularne badania kontrolne i zabiegi profilaktyczne wspierające zdrowie jamy ustnej."
+      }
+    ],
+    "vipService": {
+      "badge": "PAKIET VIP EXECUTIVE",
+      "tag": "Protetyka w zaledwie 24 godziny",
+      "title": "Aktywacja usługi VIP",
+      "subtitle": "Elitarna ścieżka leczenia łącząca pełną prywatność, spersonalizowany komfort i ekspresową realizację prac protetycznych w 24 godziny.",
+      "features": {
+        "team": {
+          "title": "Dedykowany zespół wielospecjalistyczny",
+          "desc": "Bezpośredni nadzór i ciągła opieka czołowych konsultantów ze wszystkich dziedzin stomatologii."
+        },
+        "room": {
+          "title": "Prywatny, niezależny apartament zabiegowy",
+          "desc": "Ekskluzywny, sterylny gabinet VIP zapewniający maksymalny komfort, spokój i pełną dyskrecję dla Ciebie i osób towarzyszących."
+        },
+        "speed": {
+          "title": "Gotowe prace protetyczne w zaledwie 24 godziny",
+          "desc": "Natychmiastowe cyfrowe wykonanie CAD/CAM w naszym szwajcarskim laboratorium i ostateczne osadzenie w ciągu zaledwie 24 godzin."
+        }
+      },
+      "cta": "Zamów usługę VIP",
+      "availability": "Możliwość aktywacji przy każdym specjalistycznym leczeniu stomatologicznym"
+    },
+    "heroBadge": "SPECJALISTYCZNE ZABIEGI",
+    "heroCaption": "Kompleksowa opieka specjalistyczna • 8 dziedzin",
+    "videoStoriesBtn": "Historie wideo",
+    "smileGalleryBtn": "Galeria uśmiechów",
+    "specialtiesHeading": "Nasza kompleksowa oferta zabiegów",
+    "specialtiesDesc": "Wyjątkowa opieka kliniczna prowadzona przez dedykowanych specjalistów z użyciem zaawansowanej diagnostyki cyfrowej 3D.",
+    "requestVisit": "Poproś o wizytę",
+    "vipWhatsappMsg": "Dzień dobry, chciałbym/chciałabym uzyskać informacje i zarezerwować usługę VIP Executive w klinice Magnificent Smile.",
+    "vipCallTitle": "Bezpośredni telefon do obsługi VIP",
+    "vipWhatsappLabel": "WhatsApp",
+    "gallery": {
+      "badge": "GALERIA PRAWDZIWYCH PRZYPADKÓW KLINICZNYCH",
+      "desc": "Dokumentacja fotograficzna wysokiej rozdzielczości rzeczywistych przypadków pacjentów leczonych w naszych klinikach z wykorzystaniem szwajcarskich materiałów i cyfrowej precyzji.",
+      "duoDesc": "Dwie przyjaciółki świętujące swoje nowe, promienne uśmiechy Hollywood Smile.",
+      "before": "Przed",
+      "after": "Po",
+      "comingSoonTag": "Sekcja All-on-6 już wkrótce",
+      "emptyTitle": "Brak dostępnych przypadków w tym momencie",
+      "emptyDesc": "Do tej sekcji nie dodano jeszcze przypadków — nowe realizacje pojawią się wkrótce.",
+      "consultCta": "Zaplanuj konsultację swojego uśmiechu",
+      "filters": {
+        "all": "Wszystkie przypadki",
+        "veneers": "Licówki",
+        "hollywood": "Hollywood i dziąsła",
+        "crowns": "Korony",
+        "implants": "All-on-6"
+      },
+      "cases": {
+        "case-allon6": {
+          "label": "Pełnołukowa rekonstrukcja All-on-6",
+          "tag": "Pełna rehabilitacja jamy ustnej"
+        },
+        "case-hollywood": {
+          "label": "Metamorfoza Hollywood Smile",
+          "tag": "Hollywood Smile"
+        },
+        "case-emax-veneers": {
+          "label": "Szwajcarskie licówki E.max",
+          "tag": "Licówki ceramiczne / Soczewki na zęby"
+        },
+        "case-crowns-rehab": {
+          "label": "Pełnołukowa rehabilitacja cyrkonowa",
+          "tag": "Pełna rehabilitacja jamy ustnej"
+        },
+        "case-bite-design": {
+          "label": "Korekta zgryzu i projektowanie uśmiechu",
+          "tag": "Projektowanie uśmiechu"
+        },
+        "case-veneer-precision": {
+          "label": "Precyzyjne licówki cyfrowe",
+          "tag": "Licówki cyfrowe"
+        },
+        "case-duo-friends": {
+          "label": "Wspólna historia sukcesu pacjentek",
+          "tag": "Dowód kliniczny"
+        },
+        "case-incisors-emax": {
+          "label": "Odbudowa siekaczy i licówki E.max",
+          "tag": "Licówki E.max"
+        },
+        "case-hollywood-men": {
+          "label": "Męski Hollywood Smile i wybielanie",
+          "tag": "Estetyczny uśmiech"
+        },
+        "case-gingival-contour": {
+          "label": "Korekta i modelowanie linii dziąseł",
+          "tag": "Estetyka dziąseł"
+        }
+      },
+      "comingSoonTitle": "Sekcja All-on-6 już wkrótce",
+      "comingSoonDesc": "Do tej sekcji nie dodano jeszcze przypadków — nowe realizacje pojawią się wkrótce."
+    },
+    "videos": {
+      "badge": "AUTENTYCZNE HISTORIE WIDEO",
+      "heading": "Posłuchaj bezpośrednio naszych pacjentów",
+      "desc": "Obejrzyj autentyczne relacje pacjentów opowiadających o swojej drodze do nowego uśmiechu, doświadczeniach w klinice i efektach przed i po.",
+      "items": [
+        {
+          "title": "Szwajcarskie licówki E.max",
+          "description": "Nasza pacjentka opowiada o odzyskaniu pełnej funkcji żucia i pewnego siebie uśmiechu po zaawansowanym starciu zębów.",
+          "patientTag": "Zweryfikowana pacjentka • Szwajcarskie licówki E.max",
+          "specs": [
+            "Przywrócona pełna, bezbolesna zdolność żucia",
+            "W 100% naturalnie wyglądające szwajcarskie licówki E.max",
+            "Troskliwa opieka kliniczna po zabiegu"
+          ]
+        },
+        {
+          "title": "Metamorfoza Hollywood Smile",
+          "description": "Prawdziwe doświadczenie pacjenta związane z projektowaniem Hollywood Smile i kunsztem stomatologicznym w Magnificent Smile.",
+          "patientTag": "Zweryfikowany pacjent • Projektowanie Hollywood Smile",
+          "specs": [
+            "Cyfrowe projektowanie uśmiechu 3D (DSD)",
+            "Naturalna harmonia z estetyką twarzy",
+            "Komfortowy, bezbolesny protokół kliniczny"
+          ]
+        },
+        {
+          "title": "Opinia pacjentki o nowym uśmiechu",
+          "description": "Nasza pacjentka dzieli się satysfakcją ze specjalistycznej opieki i estetycznej precyzji naszego zespołu.",
+          "patientTag": "Zweryfikowana pacjentka • Rehabilitacja uśmiechu",
+          "specs": [
+            "Kompleksowe skanowanie diagnostyczne 3D",
+            "Bezpośredni nadzór konsultanta",
+            "Trwałe, promienne rezultaty estetyczne"
+          ]
+        }
+      ]
+    }
+  },
+  "clinicsPage": {
+    "headline": "Znajdź swoją klinikę Magnificent Smile.",
+    "websiteCopy": "Odwiedź nas w Hurghadzie, Sheikh Zayed lub Gizie. Wybierz placówkę, aby skontaktować się z zespołem lub poprosić o wizytę.",
+    "bookBranch": "Umów w tej placówce",
+    "call": "Zadzwoń do placówki",
+    "whatsapp": "WhatsApp",
+    "formHeading": "Poproś o termin wizyty",
+    "formNotice": "Uwaga: To jest zgłoszenie prośby o wizytę. Nasz zespół skontaktuje się z Tobą, aby potwierdzić dostępność oraz szczegóły terminu.",
+    "fullName": "Imię i nazwisko",
+    "phone": "Numer telefonu",
+    "preferredBranch": "Preferowana placówka",
+    "treatmentOfInterest": "Interesujący zabieg",
+    "preferredDateTime": "Preferowana data / godzina",
+    "message": "Wiadomość",
+    "submitButton": "Wyślij prośbę o wizytę",
+    "submitting": "Wysyłanie zgłoszenia...",
+    "success": "Dziękujemy za zgłoszenie. Nasz zespół skontaktuje się z Tobą, aby potwierdzić dostępność i szczegóły wizyty.",
+    "error": "Nie udało się wysłać zgłoszenia. Spróbuj ponownie lub zadzwoń do wybranej placówki.",
+    "branches": [
+      {
+        "id": "hurghada",
+        "name": "Hurghada",
+        "address": "Al Kawthar, Metro St., Hurghada, Morze Czerwone",
+        "phone": "01122208262",
+        "phoneRaw": "+201122208262",
+        "mapUrl": "https://maps.google.com/?q=Al+Kawthar+Metro+St+Hurghada+Egypt"
+      },
+      {
+        "id": "sheikh-zayed",
+        "name": "Beverly Hills — Sheikh Zayed",
+        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed",
+        "phone": "01114159449",
+        "phoneRaw": "+201114159449",
+        "mapUrl": "https://maps.google.com/?q=Icon+Mall+Gate+9+Beverly+Hills+Sheikh+Zayed+Egypt"
+      },
+      {
+        "id": "giza",
+        "name": "Pyramids Road — Giza",
+        "address": "El Taawun, Haram St., Giza",
+        "phone": "01124336636",
+        "phoneRaw": "+201124336636",
+        "mapUrl": "https://maps.google.com/?q=El+Taawun+Haram+St+Giza+Egypt"
+      }
+    ],
+    "treatmentOptions": [
+      "Nie jestem pewien / Konsultacja ogólna",
+      "Protetyka VIP (tylko 24 godziny)",
+      "Przezroczyste nakładki ortodontyczne",
+      "Projektowanie uśmiechu i stomatologia estetyczna",
+      "Implanty stomatologiczne",
+      "Ortodoncja",
+      "Korony i mosty",
+      "Leczenie kanałowe",
+      "Pielęgnacja i leczenie dziąseł",
+      "Stomatologia dziecięca",
+      "Stomatologia zachowawcza i profilaktyka"
+    ],
+    "heroBadge": "NASZE KLINIKI I REZERWACJE",
+    "heroCaption": "3 prestiżowe kliniki • Hurghada • Sheikh Zayed • Giza",
+    "heroBookBtn": "Umów swoją wizytę",
+    "heroExploreBtn": "Poznaj placówki",
+    "branchesHeading": "Nasze prestiżowe lokalizacje kliniczne",
+    "branchesDesc": "Wyposażone w najnowszą technologię stomatologii cyfrowej oraz europejskie standardy protokołów sterylizacji.",
+    "clinicalBranchTag": "PLACÓWKA KLINICZNA",
+    "viewMap": "Zobacz mapę i wskazówki dojazdu",
+    "bookThisBranch": "Umów wizytę w tej placówce",
+    "whatsappBranchMsg": "Dzień dobry, chciałbym/chciałabym zapytać o wolne terminy w placówce ({branch}) Magnificent Smile.",
+    "branchList": {
+      "hurghada": {
+        "name": "Hurghada",
+        "address": "Al Kawthar, Metro St., Hurghada, Morze Czerwone"
+      },
+      "sheikh-zayed": {
+        "name": "Beverly Hills — Sheikh Zayed",
+        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed"
+      },
+      "giza": {
+        "name": "Pyramids Road — Giza",
+        "address": "El Taawun, Haram St., Giza"
+      }
+    },
+    "booking": {
+      "whatsappReady": "Zgłoszenie WhatsApp gotowe",
+      "whatsappOpenedDesc": "Aplikacja WhatsApp została otwarta z danymi rezerwacji dla naszej placówki w Hurghadzie; dokończ wysyłanie bezpośrednio w WhatsApp.",
+      "fullNamePlaceholder": "Wpisz imię i nazwisko",
+      "phonePlaceholder": "+20 1XX XXX XXXX",
+      "datePlaceholder": "np. niedziela po południu lub 17:00",
+      "messagePlaceholder": "Dodatkowe uwagi lub pytania...",
+      "conciergeTitle": "Opiekun pacjenta (Concierge)",
+      "conciergeSubtitle": "Bezpośrednie infolinie placówek",
+      "confirmNotice": "Wszystkie prośby o wizytę są niezwłocznie potwierdzane telefonicznie lub przez WhatsApp przez nasz zespół kliniczny.",
+      "whatsappBranchInquiry": "Dzień dobry, chciałbym/chciałabym zapytać o terminy wizyt w placówce ({branch}) Magnificent Smile.",
+      "whatsappFormHeader": "📋 *Nowa prośba o wizytę — Kliniki Magnificent Smile*",
+      "whatsappFormName": "Imię i nazwisko",
+      "whatsappFormPhone": "Telefon",
+      "whatsappFormBranch": "Preferowana placówka",
+      "whatsappFormTreatment": "Wybrany zabieg",
+      "whatsappFormDate": "Preferowana data/godzina",
+      "whatsappFormNotes": "Uwagi",
+      "hotlines": {
+        "hurghada": "Placówka Hurghada",
+        "zayed": "Sheikh Zayed (Beverly Hills)",
+        "giza": "Giza (Pyramids Road)"
+      }
+    }
+  },
+  "alignersPage": {
+    "headline": "Przejrzyste podejście do Twojego uśmiechu.",
+    "websiteCopy": "The Magnificent Aligners oferuje przezroczyste, wyjmowane nakładki ortodontyczne projektowane w oparciu o indywidualny plan leczenia.",
+    "bookCta": "Umów kwalifikację do nakładek",
+    "benefitsHeading": "Zalety nakładek The Magnificent Aligners",
+    "benefits": [
+      {
+        "title": "Przyjazne w podróży",
+        "caption": "Otrzymaj pełną serię nakładek i podróżuj swobodnie po całym świecie bez sztywnego harmonogramu wizyt."
+      },
+      {
+        "title": "Dyskretny wygląd",
+        "caption": "Całkowicie przezroczyste i niemal niewidoczne, zapewniające pewny uśmiech bez drutów i zamków."
+      },
+      {
+        "title": "Zdalna kontrola bez częstych wizyt",
+        "caption": "Śledź postępy prostowania zębów z domu lub z podróży bez powtarzalnych wizyt w gabinecie."
+      },
+      {
+        "title": "Wyjmowane i elastyczne",
+        "caption": "Łatwe do zdjęcia na czas posiłków, ważnych okazji oraz wygodnego codziennego szczotkowania i nitkowania."
+      },
+      {
+        "title": "Codzienny komfort",
+        "caption": "Laserowo wygładzone krawędzie precyzyjnie dopasowane do linii dziąseł, bez podrażnień i bólu."
+      },
+      {
+        "title": "Łatwa higiena i pielęgnacja",
+        "caption": "Szybka i prosta rutyna czyszczenia utrzymująca nakładki krystalicznie czyste, świeże i higieniczne."
+      }
+    ],
+    "journeyHeading": "Przebieg leczenia",
+    "journeySteps": [
+      {
+        "step": "1",
+        "title": "Konsultacja i skan cyfrowy",
+        "desc": "Precyzyjny optyczny skan 3D Twoich zębów."
+      },
+      {
+        "step": "2",
+        "title": "Planowanie leczenia",
+        "desc": "Indywidualna cyfrowa symulacja przemieszczeń zębów."
+      },
+      {
+        "step": "3",
+        "title": "Produkcja nakładek",
+        "desc": "Precyzyjne wykonanie Twojej serii nakładek."
+      },
+      {
+        "step": "4",
+        "title": "Noszenie i kontrola",
+        "desc": "Codzienne noszenie nakładek połączone z okresową kontrolą."
+      },
+      {
+        "step": "5",
+        "title": "Retencja",
+        "desc": "Długotrwałe utrzymanie nowo wyrównanego uśmiechu."
+      }
+    ],
+    "galleryHeading": "Poznaj metamorfozy z nakładkami",
+    "faqsHeading": "Najczęściej zadawane pytania",
+    "faqs": [
+      {
+        "q": "Czy ta metoda jest odpowiednia dla mnie?",
+        "a": "Kwalifikacja do leczenia jest ustalana po klinicznej ocenie stanu Twoich zębów i zgryzu."
+      },
+      {
+        "q": "Jak długo potrwa leczenie?",
+        "a": "Lekarz prowadzący przedstawi przewidywany czas terapii po dokładnej ocenie Twojego przypadku."
+      },
+      {
+        "q": "Jak nosić i dbać o nakładki?",
+        "a": "Postępuj zgodnie z zaleceniami lekarza dotyczącymi czasu noszenia, czyszczenia oraz terminów zmiany nakładek."
+      },
+      {
+        "q": "Czy będę potrzebować wizyt kontrolnych?",
+        "a": "Profesjonalny nadzór i kontrola postępów są integralną częścią planu leczenia."
+      }
+    ],
+    "patientCta": "Umów ocenę kwalifikacyjną",
+    "dentistPrompt": "Jesteś lekarzem dentystą zainteresowanym współpracą z The Magnificent Aligners?",
+    "dentistCta": "Poznaj możliwości współpracy",
+    "heroCaption": "Crystal Clear • Zaawansowana technologia polimerowa",
+    "advantagesBadge": "ZALETY NASZYCH NAKŁADEK",
+    "advantagesCaption": "Niemal niewidoczne • Swoboda każdego dnia",
+    "journeyDesc": "Pięć precyzyjnych, cyfrowo zaplanowanych etapów — od diagnostycznego skanu 3D po kompletny uśmiech.",
+    "faqDesc": "Jasne odpowiedzi kliniczne dotyczące czasu leczenia, codziennego komfortu i pielęgnacji nakładek.",
+    "closingTitle": "Rozpocznij swoją drogę do nowego uśmiechu",
+    "closingPatientDesc": "Umów konsultację kwalifikacyjną, aby poznać optymalny plan dla Twojego uśmiechu wraz z symulacją 3D.",
+    "closingDentistDesc": "Indywidualna produkcja przezroczystych nakładek dla Twojej praktyki z certyfikowanym planowaniem cyfrowym.",
+    "badgeTitle": "THE MAGNIFICENT ALIGNERS",
+    "100PercentClear": "100% przejrzystości",
+    "exploreSystem": "Poznaj system"
+  },
+  "labPage": {
+    "brandName": "Magnificent Smile Dental Lab",
+    "headline": "Kunszt ponad oczekiwania... Precyzja, która wznosi sztukę tworzenia uśmiechu na wyższy poziom.",
+    "websiteCopy": "Tam, gdzie precyzja spotyka artystyczną kreatywność.\nW Magnificent Smile Dental Lab wierzymy, że doskonałość tkwi w najdrobniejszych detalach, a tworzenie idealnego uśmiechu to sztuka łącząca głęboką wiedzę, mistrzowskie rzemiosło i najnowocześniejszą stomatologię cyfrową.\nŁączymy materiały klasy premium z zaawansowaną technologią, aby dostarczać kompleksowe rozwiązania w zakresie licówek typu contact lens, koron, mostów, odbudów na implantach oraz przezroczystych nakładek.\nMistrzostwo w każdym detalu... wyjątkowość w każdym uśmiechu.",
+    "techBadge": "5-OSIOWA TECHNOLOGIA CAD/CAM (5-Axis) • NAJBARDZIEJ ZAAWANSOWANA NA ŚWIECIE",
+    "managerName": "Abdulkader Dorgham",
+    "managerTitle": "Dyrektor Generalny Laboratorium Protetycznego",
+    "servicesHeading": "Usługi laboratorium",
+    "services": [
+      {
+        "title": "Cyfrowa wizualizacja protetyczna",
+        "desc": "Podgląd planowanej odbudowy protetycznej wspierający konsultację oraz weryfikację projektu."
+      },
+      {
+        "title": "Ultracienkie, wysokoestetyczne licówki szwajcarskie",
+        "desc": "Rozwiązania licówkowe zaprojektowane z naciskiem na najdrobniejsze detale i najwyższą estetykę."
+      },
+      {
+        "title": "Wielowarstwowy E.max i cyrkon",
+        "desc": "Rozwiązania protetyczne dobierane indywidualnie do wymagań konkretnego przypadku."
+      },
+      {
+        "title": "Wysokowytrzymały cyrkon",
+        "desc": "Odbudowy z tlenku cyrkonu dla przypadków wymagających maksymalnej wytrzymałości i funkcji."
+      },
+      {
+        "title": "Odbudowy na implantach z belką tytanową",
+        "desc": "Zaawansowane rozwiązania protetyki implantologicznej z wykorzystaniem precyzyjnie frezowanych belek tytanowych."
+      },
+      {
+        "title": "Elastyczne protezy ruchome",
+        "desc": "Komfortowe, elastyczne uzupełnienia ruchome dostosowane do odpowiednich wskazań klinicznych."
+      },
+      {
+        "title": "Bezpośrednie nakładki ortodontyczne drukowane 3D",
+        "desc": "Współpraca z lekarzami w zakresie najnowszych bezpośrednich nakładek drukowanych w wiodącej na świecie technologii Graphy 3D."
+      }
+    ],
+    "galleryHeading": "Wykonane w najdrobniejszym detalu",
+    "gallerySub": "Oryginalne licówki, korony, mosty, odbudowy na implantach i inne prace laboratoryjne.",
+    "techHeading": "Technologia i materiały",
+    "techList": [
+      "CAD/CAM",
+      "Digital Smile Design",
+      "Druk 3D",
+      "E.max",
+      "Cyrkon",
+      "Belka tytanowa"
+    ],
+    "closingCopy": "Porozmawiajmy o Twoim kolejnym przypadku.",
+    "closingCta": "Współpracuj z naszym laboratorium",
+    "servicesBadge": "USŁUGI NASZEGO LABORATORIUM",
+    "servicesTagline": "Wykonane z precyzją. Zaprojektowane dla doskonałości.",
+    "dualShowcase": "Podwójna prezentacja",
+    "veneerCraft": "Kunszt licówek",
+    "smileResult": "Efekt uśmiechu",
+    "labCraft": "Praca laboratorium",
+    "swissVeneers": "Szwajcarskie ultracienkie licówki",
+    "finalResult": "Rezultat końcowy",
+    "radiantSmile": "Promienny Hollywood Smile",
+    "craftCaption": "Kunszt szwajcarskich ultracienkich licówek • Wewnętrzna mikroprecyzja",
+    "resultCaption": "Końcowa metamorfoza kliniczna • Królewska perfekcja Hollywood Smile",
+    "bottomCaption": "Szwajcarskie ultracienkie licówki i soczewki na zęby • Od precyzji laboratorium do perfekcji uśmiechu",
+    "materialsGallery": [
+      "Ultracienkie licówki estetyczne",
+      "Wielowarstwowe korony cyrkonowe i E.max",
+      "Precyzyjna protetyka na implantach z belką tytanową"
+    ]
+  },
+  "forDentistsPage": {
+    "headline": "Twoje przypadki. Nasze rzemiosło.",
+    "websiteCopy": "Skontaktuj się z Magnificent Smile Dental Lab, aby omówić prace protetyczne, projektowanie cyfrowe oraz przezroczyste nakładki dla Twojej praktyki.",
+    "caseRequirementsHeading": "Wymagania dotyczące przypadku",
+    "caseRequirementsQ": "Co muszę przesłać?",
+    "caseRequirementsA": "Wymagania zależą od wybranej usługi. Skontaktuj się z naszym zespołem, aby potwierdzić niezbędne skany lub wyciski, zdjęcia kliniczne, informację o kolorze oraz zlecenie potrzebne do realizacji przypadku.",
+    "faqsHeading": "Najczęściej zadawane pytania",
+    "faqs": [
+      {
+        "q": "O jakie usługi mogę zapytać?",
+        "a": "Licówki, korony i mosty, protetykę na implantach, protezy ruchome, projektowanie cyfrowe oraz przezroczyste nakładki."
+      },
+      {
+        "q": "Jak uzyskać wycenę?",
+        "a": "Prześlij wymagania dotyczące przypadku, aby nasz zespół mógł potwierdzić zakres prac i przedstawić wycenę."
+      },
+      {
+        "q": "Jaki jest czas realizacji?",
+        "a": "Termin produkcji oraz dostawy jest potwierdzany indywidualnie dla każdego przypadku."
+      },
+      {
+        "q": "Jak przesłać pliki cyfrowe?",
+        "a": "Skontaktuj się z laboratorium, aby potwierdzić obsługiwane formaty plików i sposób ich przekazania."
+      }
+    ],
+    "formHeading": "Formularz zapytania dla lekarzy",
+    "formNotice": "Skontaktuj się z naszym zespołem laboratoryjnym, aby omówić prace protetyczne, projektowanie cyfrowe oraz usługi przezroczystych nakładek.",
+    "dentistName": "Imię i nazwisko lekarza",
+    "clinicName": "Nazwa kliniki",
+    "cityCountry": "Miasto / Kraj",
+    "phone": "Numer telefonu",
+    "requiredService": "Wymagana usługa",
+    "email": "E-mail (opcjonalnie)",
+    "enquiryDetails": "Szczegóły zapytania (opcjonalnie)",
+    "submitButton": "Wyślij zapytanie",
+    "submitting": "Wysyłanie zapytania...",
+    "success": "Dziękujemy za zapytanie. Nasz zespół laboratoryjny skontaktuje się z Tobą w celu omówienia wymagań.",
+    "error": "Nie udało się wysłać zapytania. Spróbuj ponownie.",
+    "serviceOptions": [
+      "Licówki",
+      "Korony i mosty",
+      "Odbudowy na implantach",
+      "Protezy ruchome",
+      "Projektowanie cyfrowe",
+      "Przezroczyste nakładki",
+      "Inne"
+    ],
+    "heroBadge": "DLA LEKARZY STOMATOLOGÓW",
+    "submitEnquiryBtn": "Prześlij zapytanie o przypadek",
+    "standardsTitle": "Kliniczne standardy B2B",
+    "standardsSubtitle": "Mikronowa precyzja • Bezpośrednie wsparcie",
+    "standardsList": [
+      "Bezpośredni kontakt z Dyrektorem Laboratorium Abdulkaderem Dorghamem",
+      "Certyfikowane materiały szwajcarskie i niemieckie (Ivoclar, Bredent)",
+      "Obsługa cyfrowych skanów STL oraz tradycyjnych wycisków",
+      "Gwarantowane terminy dostaw z bezpieczną wysyłką kurierską"
+    ],
+    "faqDesc": "Informacje operacyjne dotyczące wysyłki kurierskiej oraz kompatybilności skanerów.",
+    "enquiry": {
+      "sentTitle": "Zapytanie wysłane",
+      "namePlaceholder": "Lek. dent. Imię i nazwisko",
+      "clinicPlaceholder": "Nazwa kliniki lub centrum",
+      "cityPlaceholder": "Miasto, Kraj",
+      "detailsPlaceholder": "Szczegóły przypadku, materiały lub szczególne wymagania...",
+      "partnershipTitle": "Zaufane partnerstwo laboratoryjne",
+      "partnershipSubtitle": "Precyzja kliniczna • Niezawodna wysyłka",
+      "partnershipPoints": [
+        "Bezpośrednia linia do Dyrektora Laboratorium Abdulkadera Dorghama",
+        "Cyfrowy podgląd i symulacja koloru przed frezowaniem",
+        "Szwajcarskie materiały E.max oraz certyfikowany niemiecki cyrkon",
+        "Bezpieczna ogólnokrajowa wysyłka kurierska do wszystkich gubernatorstw"
+      ],
+      "reviewNotice": "Zapytania lekarzy i opisy przypadków są sprawnie weryfikowane w godzinach pracy kliniki przez nasz zespół techniczny.",
+      "badge": "ZAPYTANIE KLINICZNE B2B"
+    }
+  },
+  "heritagePage": {
+    "hero": {
+      "badge": "2600 P.N.E. • PIERWSZY DENTYSTA W HISTORII",
+      "heading": "Dziedzictwo Hesy-Ra",
+      "subheading": "4600 lat mistrzostwa stomatologicznego: kontynuujemy drogę pierwszego udokumentowanego dentysty świata",
+      "desc": "Zainspirowane muzealnej klasy tablicami pamiątkowymi w klinikach Magnificent Smile. Zeskanuj kod QR na ścianach naszych klinik, aby odkryć starożytne inskrypcje hieroglificzne i królewską filozofię kształtującą każdy tworzony przez nas uśmiech.",
+      "quickJumpLabel": "Tablice ścienne w klinice (kliknij, aby przejść):",
+      "plaque1Btn": "Tablica I: Dziedzictwo Hesy-Ra",
+      "plaque2Btn": "Tablica II: Królewskie arcydzieło",
+      "plaque1Tag": "Tablica I (Sakkara)",
+      "plaque2Tag": "Tablica II (Filozofia)",
+      "hesyRaTitle": "WER-IBEH-SENJW",
+      "hesyRaSub": "Przełożony Dentystów i Lekarzy • Król Dżoser 2600 p.n.e.",
+      "hesyRaCaption": "Pierwszy udokumentowany dentysta w historii ludzkości • Sakkara",
+      "viewPlaqueBtn": "Zobacz tablicę"
+    },
+    "plaque1": {
+      "id": "hesy-ra",
+      "plaqueNumber": "Tablica I",
+      "badge": "TABLICA ŚCIENNA I • SAKKARA - III DYNASTIA",
+      "title": "Jesteśmy potomkami Hesy-Ra",
+      "subtitle": "Przełożony Dentystów i Lekarzy króla Dżosera (ok. 2600 p.n.e.)",
+      "hieroglyphsTitle": "Oryginalna inskrypcja hieroglificzna na ścianie kliniki",
+      "hieroglyphsText": "𓃀𓄿𓎛𓂧𓍿 𓄿𓃀𓏏𓎡𓄿𓂋𓄿𓏏 𓄿𓃭𓏏𓎡𓈖𓅱𓃭𓅱𓎼𓇌𓄿 𓄿𓃭𓏏𓃀𓇌𓏏\n𓄿𓅓𓏏𓂧𓄿𓂧 𓄿𓃭𓇋𓂋𓍿 𓇌𓃀𓂧𓄿 𓉔𓈖𓄿\n𓈖𓎛𓈖 𓄿𓎛𓆑𓄿𓂧 𓎛𓋴𓇌 𓂋𓂝\n𓈖𓅱𓄿𓋴𓃭 𓅓𓋴𓇌𓂋𓏏 𓄿𓈎𓂧𓅓 𓏏𓃀𓇌𓃀 𓄿𓋴𓈖𓄿𓈖 𓆑𓇌 𓏏𓄿𓂋𓇌𓐍 𓄿𓃭𓃀𓈙𓂋𓇌𓏏\n𓅱𓄿𓃭𓂧𓇌 𓏏𓈙𓉔𓂧 𓂝𓃭𓇌 𓅓𓎡𓄿𓈖𓏏𓉔\n𓄿𓃭𓄿𓃭𓅱𓄿𓎛 𓄿𓃭𓐍𓈙𓃀𓇌𓏏 𓄿𓃭𓈖𓄿𓂧𓂋𓏏\n𓄿𓃭𓏏𓇌 𓂝ُ𓍿𓂋 𓂝𓃭𓇌𓉔𓄿 𓆑𓇌 𓅓𓈎𓃀𓂋𓏏𓉔 𓃀𓋴𓈎𓄿𓂋𓏏",
+      "translationTitle": "Literacka inskrypcja wyryta w klinice",
+      "translation": "Wraz z najnowszymi osiągnięciami technologii medycznej,\nPrzedłużenie dziedzictwa zaczyna się tutaj.\nJesteśmy potomkami Hesy-Ra.\nKontynuujemy spuściznę pierwszego udokumentowanego dentysty w historii ludzkości, którego zaszczytny status uwieczniają rzadkie rzeźbione drewniane płyty odkryte w jego grobowcu w Sakkarze.",
+      "historicalContext": "Hesy-Ra był wybitnym starożytnym egipskim dostojnikiem z okresu III dynastii za panowania faraona Dżosera. Nosił zaszczytny tytuł „Wer-ibeh-senjw” (Przełożony Dentystów i Lekarzy), co czyni go pierwszym specjalistą stomatologii znanym z imienia w zapisanej historii ludzkości.",
+      "points": [
+        {
+          "title": "Pierwszy w historii ludzkości",
+          "desc": "Datowany na 2600 r. p.n.e. grobowiec Hesy-Ra w Sakkarze udokumentował narodziny naukowej medycyny stomatologicznej w starożytnym Egipcie."
+        },
+        {
+          "title": "Rzadkie płyty z drewna cedrowego",
+          "desc": "Mistrzowsko rzeźbione cedrowe płaskorzeźby przechowywane w Muzeum Egipskim w Kairze uwieczniają jego narzędzia i wysoką rangę."
+        },
+        {
+          "title": "Cyfrowa ciągłość zaawansowanych technologii",
+          "desc": "W Magnificent Smile łączymy 4600 lat cywilizacji ze współczesną 5-osiową precyzją robotyczną (5-Axis) i szwajcarską estetyką."
+        }
+      ]
+    },
+    "plaque2": {
+      "id": "royal-masterpiece",
+      "plaqueNumber": "Tablica II",
+      "badge": "TABLICA ŚCIENNA II • FILOZOFIA KLINICZNA",
+      "title": "Tworzenie królewskich arcydzieł",
+      "subtitle": "Artystyczna filozofia kształtująca każdy uśmiech w Magnificent Smile",
+      "hieroglyphsTitle": "Oryginalna inskrypcja hieroglificzna na ścianie kliniki",
+      "hieroglyphsText": "𓈖𓎛𓈖 𓆑𓇌 𓂝𓇌𓄿𓂧𓏏 𓄿𓃭𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓄿𓃭𓂋𓄿𓇌𓄿𓂝𓏏\n𓃭𓄿 𓈖𓋴𓈖𓂝 𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓆑𓎛𓋴𓃀\n𓃀𓃭 𓈖𓈙𓎡𓃭 𓏏𓎛𓆑𓏏 𓆑𓈖𓇌𓏏\n𓏏𓋴𓏏𓎛𓈎 𓄿𓈖 𓏏𓈖𓈎𓈙 𓆑𓇌 𓂧𓄿𓎡𓂋𓏏 𓅓𓈖 𓇌𓂋𓄿𓉔𓄿\n𓈖𓂝𓄿𓅓𓃭 𓎡𓃭 𓏏𓆑𓋴𓇌𓃭𓏏\n𓎡𓅓𓄿 𓃭𓅱 𓎡𓄿𓈖𓏏 𓏏𓄿𓎼 𓇌𓊃𓇌𓈖 𓅓𓃭𓄿𓅓𓎛𓎡𓅓\n𓃭𓏏𓄡𓄿𓂧𓂋𓅱𓄿 𓃀𓄿𓃀𓏏𓋴𓄿𓅓𓏏 𓅓𓏏𓅱𓎼𓏏\n𓃀𓆑𓐍𓄿𓅓𓏏 𓄿𓃭𓅓𓃭𓅱𓎡 𓅱𓍿𓈎𓏏 𓃭𓄿 𓏏𓈎𓉔𓂋",
+      "translationTitle": "Literacka inskrypcja wyryta w klinice",
+      "translation": "W klinice Magnificent Smile nie tworzymy jedynie uśmiechu — rzeźbimy artystyczne arcydzieło godne zapisania w pamięci każdego, kto na nie spojrzy.\nKażdy detal traktujemy niczym koronę zdobiącą Twoje rysy, abyś wychodził ukoronowany królewskim majestatem i niezłomną pewnością siebie.",
+      "historicalContext": "W starożytnej cywilizacji egipskiej harmonia i piękno były świętymi symbolami wiecznej doskonałości. Do każdego zęba, korony i licówki podchodzimy z takim samym szacunkiem dla nieskazitelnej estetyki.",
+      "points": [
+        {
+          "title": "Indywidualna sztuka rysów twarzy",
+          "desc": "Każdy tworzony przez nas uśmiech jest niepowtarzalnym dziełem sztuki, zaprojektowanym tak, by współgrać z architekturą twarzy i osobowością pacjenta."
+        },
+        {
+          "title": "Korona elegancji",
+          "desc": "Każda mikroskopijna krzywizna jest dopracowywana do królewskiej perfekcji, wieńcząc Twoje rysy ponadczasowym, arystokratycznym urokiem."
+        },
+        {
+          "title": "Niezłomna pewność siebie",
+          "desc": "Uśmiech stworzony u nas to nie tylko opieka stomatologiczna — to aura królewskiej siły i magnetycznej obecności, która budzi szacunek."
+        }
+      ]
+    },
+    "qrBanner": {
+      "scannedBadge": "INTERAKTYWNA TABLICA ŚCIENNA KLINIKI",
+      "scannedHint": "Witamy! Trafiłeś na tę stronę, skanując kod QR z tablicy ściennej w klinice Magnificent Smile.",
+      "sharePlaque": "Udostępnij link do tablicy",
+      "copied": "Link skopiowany do schowka!"
+    },
+    "cta": {
+      "title": "Doświadcz królewskiej sztuki stomatologii osobiście",
+      "desc": "Zarezerwuj spersonalizowaną konsultację w Magnificent Smile i odkryj szczyt egipskiej doskonałości stomatologicznej.",
+      "btn": "Zarezerwuj konsultację",
+      "labBtn": "Poznaj nasze laboratorium cyfrowe",
+      "labCardTitle": "Szwajcarskie cyfrowe laboratorium protetyczne",
+      "labCardDesc": "Współczesna kontynuacja dziedzictwa Hesy-Ra ze światowej klasy 5-osiową precyzją robotyczną (5-Axis).",
+      "vipWhatsappMsg": "Dzień dobry, chciałbym/chciałabym dowiedzieć się więcej o dziedzictwie Hesy-Ra i umówić konsultację w Magnificent Smile."
+    },
+    "nextPlaqueBtn": "Poznaj Tablicę II (Królewskie arcydzieło)",
+    "prevPlaqueBtn": "Powrót do Tablicy I (Hesy-Ra)",
+    "viewPlaqueBtn": "Zobacz tablicę",
+    "plaqueUi": {
+      "cncBadge": "Tablica ścienna grawerowana CNC w klinice",
+      "dualView": "Widok podwójny",
+      "hieroglyphsTab": "Hieroglify",
+      "inscriptionTab": "Inskrypcja",
+      "langLabel": "Język:",
+      "qrCodeBtn": "Kod QR",
+      "copied": "Skopiowano!",
+      "copyLink": "Kopiuj link",
+      "sacredGlyphsBadge": "Święte glify CNC",
+      "ancientInscription": "Starożytna inskrypcja egipska",
+      "historicalContextLabel": "Kontekst historyczny:",
+      "precisionCncHeader": "Precyzyjna inskrypcja ścienna CNC",
+      "glyphsToggle": "Glify",
+      "textToggle": "Tekst",
+      "sacredPharaonic": "Święte glify faraonów",
+      "qrModalTitle": "Kod QR: {plaqueNumber}",
+      "qrModalDesc": "Wydrukuj lub wygraweruj ten kod QR obok tablicy ściennej w klinice, aby kierować odwiedzających bezpośrednio do tej sekcji.",
+      "qrCopied": "Link skopiowany!",
+      "copyQrLink": "Kopiuj link QR"
+    },
+    "ui": {
+      "historicalContextLabel": "Kontekst historyczny:",
+      "langLabel": "Język:",
+      "viewQrTitle": "Zobacz kod QR dla ściany kliniki",
+      "qrCodeBtn": "Kod QR",
+      "copyLinkTitle": "Kopiuj bezpośredni link do tej tablicy",
+      "copied": "Skopiowano!",
+      "copyLink": "Kopiuj link",
+      "precisionCncHeader": "Precyzyjna inskrypcja ścienna CNC",
+      "glyphsToggle": "Glify",
+      "textToggle": "Tekst",
+      "sacredGlyphsCaption": "Święte glify faraonów",
+      "qrModalTitle": "Kod QR: {plaqueNumber}",
+      "qrModalDesc": "Wydrukuj lub wygraweruj ten kod QR obok tablicy ściennej w klinice, aby kierować odwiedzających bezpośrednio do tej sekcji.",
+      "qrCopied": "Link skopiowany!",
+      "copyQrLink": "Kopiuj link QR"
+    }
+  },
+  "common": {
+    "expandVideo": "Powiększ wideo",
+    "expand": "Rozwiń",
+    "minimizeVideo": "Minimalizuj wideo",
+    "minimize": "Minimalizuj",
+    "closeVideo": "Zamknij wideo",
+    "close": "Zamknij",
+    "tapMinimizeOrOutside": "Dotknij minimalizacji lub obszaru poza oknem, aby wrócić",
+    "whatsapp": "WhatsApp",
+    "previousImage": "Poprzednie zdjęcie",
+    "nextImage": "Następne zdjęcie",
+    "bookConsultation": "Umów konsultację",
+    "forDoctors": "Dla lekarzy",
+    "saqqara": "SAKKARA",
+    "saqqaraBadge": "SAKKARA"
+  },
+  "laboratoryHome": {
+    "directSupervision": "BEZPOŚREDNI NADZÓR TECHNICZNY",
+    "expertOversight": "Bezpośredni nadzór ekspercki zapewniający mikroprecyzję frezowania CAD/CAM 0,01 mm oraz naturalną, żywą estetykę.",
+    "exploreLabCta": "Poznaj laboratorium protetyczne",
+    "forDentistsCta": "Dla dentystów i lekarzy"
+  }
+}

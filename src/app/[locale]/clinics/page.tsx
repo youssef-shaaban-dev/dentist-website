@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 import {
   ClinicsHeroSection,
   ClinicsBranchesSection,
@@ -48,8 +49,10 @@ const CLINIC_BRANCHES: ClinicBranch[] = [
 ];
 
 export default function ClinicsPage() {
+  const t = useTranslations("clinicsPage");
+  const treatmentOptions = t.raw("treatmentOptions") as string[] | undefined;
   const [selectedBranch, setSelectedBranch] = useState("sheikh-zayed");
-  const [selectedTreatment, setSelectedTreatment] = useState("Clear Aligners");
+  const [selectedTreatment, setSelectedTreatment] = useState(treatmentOptions?.[0] ?? "Clear Aligners");
 
   return (
     <>

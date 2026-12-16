@@ -22,7 +22,7 @@ export function TreatmentsHeroSection() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#DFBF57]/50 bg-[#012052]/90 shadow-xs mb-4 w-fit mx-auto">
             <ShieldCheck className="w-3.5 h-3.5 text-[#DFBF57]" />
             <span className="text-[11px] font-bold tracking-widest uppercase text-[#DFBF57] font-mono">
-              {isRtl ? "العلاجات المتخصصة" : "SPECIALIZED TREATMENTS"}
+              {t("heroBadge")}
             </span>
           </div>
 
@@ -40,7 +40,7 @@ export function TreatmentsHeroSection() {
               className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-gradient-to-r from-[#955904] via-[#C8A232] to-[#955904] text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_20px_rgba(200,162,50,0.35)] hover:shadow-[0_8px_30px_rgba(200,162,50,0.55)] transition-all duration-300 transform hover:-translate-y-0.5 cursor-pointer"
             >
               <CalendarCheck className="w-4 h-4 text-white" />
-              <span>{isRtl ? "احجز استشارة" : "Book a Consultation"}</span>
+              <span>{t("bookCta")}</span>
               <ArrowIcon className="w-4 h-4 text-white" />
             </Link>
             <a
@@ -48,13 +48,13 @@ export function TreatmentsHeroSection() {
               className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-[#DFBF57]/15 hover:bg-[#DFBF57]/25 border border-[#DFBF57]/50 text-[#DFBF57] hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase transition-all cursor-pointer shadow-xs"
             >
               <Video className="w-4 h-4 text-[#DFBF57]" />
-              <span>{isRtl ? "تجارب بالفيديو" : "Video Stories"}</span>
+              <span>{t("videoStoriesBtn")}</span>
             </a>
             <a
               href="#smile-gallery"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-[#DFBF57]/50 text-white font-bold text-xs sm:text-sm tracking-wider uppercase transition-all cursor-pointer shadow-xs backdrop-blur-sm"
             >
-              <span>{isRtl ? "معرض الحالات الحقيقية" : "Smile Gallery"}</span>
+              <span>{t("smileGalleryBtn")}</span>
             </a>
           </div>
         </div>
@@ -75,7 +75,7 @@ export function TreatmentsHeroSection() {
           </div>
           <div className="p-3.5 bg-[#020B1D] border-t border-[#C8A232]/40 text-center">
             <span className="text-xs font-mono font-bold text-[#DFBF57] tracking-wider uppercase">
-              Comprehensive Specialty Care • 8 Disciplines
+              {t("heroCaption")}
             </span>
           </div>
         </div>

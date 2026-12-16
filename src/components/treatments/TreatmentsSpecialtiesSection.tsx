@@ -83,12 +83,10 @@ export function TreatmentsSpecialtiesSection() {
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-14 p-6 rounded-3xl bg-[#FCFAF5]/90 border border-[#C8A232]/35 shadow-md">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-[#0F266A] tracking-tight mb-3">
-            {isRtl ? "منظومة العلاجات المتخصصة في عياداتنا" : "Our Comprehensive Treatment Offerings"}
+            {t("specialtiesHeading")}
           </h2>
           <p className="text-xs sm:text-sm text-[#2A3B56] font-body leading-relaxed">
-            {isRtl
-              ? "رعاية سريرية دقيقة بإشراف نخبة من كبار الاستشاريين، وباستخدام أحدث تقنيات التشخيص الرقمي ثلاثي الأبعاد."
-              : "Exceptional clinical care guided by dedicated specialists with advanced 3D digital diagnosis."}
+            {t("specialtiesDesc")}
           </p>
         </div>
 
@@ -133,7 +131,7 @@ export function TreatmentsSpecialtiesSection() {
                       href={`/${locale}/clinics#booking`}
                       className="inline-flex items-center gap-1.5 text-xs font-bold font-body text-[#955904] hover:text-[#0F266A] transition-colors whitespace-nowrap shrink-0"
                     >
-                      <span>{isRtl ? "طلب استشارة" : "Request Visit"}</span>
+                      <span>{t("requestVisit")}</span>
                       <ArrowIcon className="w-3.5 h-3.5 shrink-0" />
                     </Link>
 

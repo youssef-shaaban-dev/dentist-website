@@ -20,7 +20,7 @@ export function DentistsHeroSection() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#DFBF57]/50 bg-[#012052]/90 shadow-xs mb-4 w-fit mx-auto">
             <Stethoscope className="w-3.5 h-3.5 text-[#DFBF57]" />
             <span className="text-[11px] font-bold tracking-widest uppercase text-[#DFBF57] font-mono">
-              {isRtl ? "للأطباء والعيادات" : "FOR DENTAL PRACTITIONERS"}
+              {t("heroBadge")}
             </span>
           </div>
 
@@ -37,7 +37,7 @@ export function DentistsHeroSection() {
               href="#enquiry"
               className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-gradient-to-r from-[#955904] via-[#C8A232] to-[#955904] text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_20px_rgba(200,162,50,0.35)] hover:shadow-[0_8px_30px_rgba(200,162,50,0.55)] transition-all duration-300 transform hover:-translate-y-0.5 cursor-pointer"
             >
-              <span>{isRtl ? "إرسال استفسار مهني" : "Submit Case Enquiry"}</span>
+              <span>{t("submitEnquiryBtn")}</span>
               <ArrowIcon className="w-4 h-4 text-white" />
             </a>
           </div>
@@ -51,21 +51,16 @@ export function DentistsHeroSection() {
             </div>
             <div>
               <h3 className="text-base font-bold font-display text-white">
-                {isRtl ? "معايير التعاون المهني" : "Clinical B2B Standards"}
+                {t("standardsTitle")}
               </h3>
               <span className="text-[11px] font-mono text-[#DFBF57]">
-                {isRtl ? "دقة ميكرونية • تواصل مباشر" : "Micron Precision • Direct Support"}
+                {t("standardsSubtitle")}
               </span>
             </div>
           </div>
 
           <div className="space-y-4">
-            {[
-              isRtl ? "تواصل مباشر مع مدير المعمل أ. عبد القادر درغام" : "Direct communication with Lab Manager Abdulkader Dorgham",
-              isRtl ? "خامات سويسرية وألمانية معتمدة دولياً (Ivoclar, Bredent)" : "Certified Swiss & German materials (Ivoclar, Bredent)",
-              isRtl ? "استلام ملفات رقمية (STL) ومقاسات تقليدية" : "Support for digital STL scans & conventional impressions",
-              isRtl ? "مواعيد تسليم دقيقة وتوصيل لكافة المحافظات" : "Guaranteed delivery schedules with secure courier dispatch",
-            ].map((item, idx) => (
+            {(t.raw("standardsList") as string[]).map((item, idx) => (
               <div key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-[#E2E8F0]">
                 <div className="w-4 h-4 rounded-full bg-[#DFBF57]/20 border border-[#DFBF57] text-[#DFBF57] flex items-center justify-center shrink-0 mt-0.5">
                   <CheckCircle2 className="w-3 h-3" />

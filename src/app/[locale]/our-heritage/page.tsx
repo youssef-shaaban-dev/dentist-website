@@ -50,11 +50,7 @@ export default function OurHeritagePage() {
         plaque={plaque1Data}
         isFirst={true}
         nextPlaqueId="royal-masterpiece"
-        nextPlaqueTitle={
-          isRtl
-            ? "استعراض اللوحة الثانية (التحفة الملكية) ←"
-            : "Explore Plaque II (Royal Masterpiece) →"
-        }
+        nextPlaqueTitle={t("nextPlaqueBtn")}
       />
 
       {/* 3. WALL PLAQUE II: ROYAL MASTERPIECE PHILOSOPHY */}
@@ -62,11 +58,7 @@ export default function OurHeritagePage() {
         plaque={plaque2Data}
         isFirst={false}
         nextPlaqueId="hesy-ra"
-        nextPlaqueTitle={
-          isRtl
-            ? "العودة للوحة الأولى (حسي رع) ↑"
-            : "Back to Plaque I (Hesy-Ra) ↑"
-        }
+        nextPlaqueTitle={t("prevPlaqueBtn")}
       />
 
       {/* 4. CLOSING HERITAGE CTA & VIP HOTLINE */}

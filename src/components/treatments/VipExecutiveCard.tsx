@@ -130,16 +130,14 @@ export function VipExecutiveCard({ isRtl, locale }: VipExecutiveCardProps) {
             {/* Direct WhatsApp CTA Button */}
             <a
               href={`https://wa.me/201033615059?text=${encodeURIComponent(
-                isRtl
-                  ? "مرحباً، أود الاستفسار وحجز خدمة كبار الشخصيات VIP الفاخرة في عيادات Magnificent Smile."
-                  : "Hello, I would like to inquire about and book the VIP Executive Experience at Magnificent Smile Clinic."
+                t("vipWhatsappMsg")
               )}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-green-700 text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-[0_4px_25px_rgba(37,211,102,0.45)] hover:shadow-[0_6px_35px_rgba(37,211,102,0.65)] hover:scale-[1.02] transition-all duration-300 cursor-pointer"
             >
               <WhatsAppIcon className="w-4 h-4 fill-current shrink-0" />
-              <span>{isRtl ? "واتساب " : " WhatsApp"}</span>
+              <span>{t("vipWhatsappLabel")}</span>
             </a>
 
             {/* Direct Phone Call Button */}
@@ -147,7 +145,7 @@ export function VipExecutiveCard({ isRtl, locale }: VipExecutiveCardProps) {
               href="tel:+201033615059"
               className="inline-flex items-center gap-2 px-4 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-[#DFBF57]/50 text-[#DFBF57] hover:text-white font-mono text-xs sm:text-sm font-bold transition-all shadow-xs"
               dir="ltr"
-              title={isRtl ? "اتصال مباشر بخدمة VIP" : "Direct Call to VIP Service"}
+              title={t("vipCallTitle")}
             >
               <Phone className="w-3.5 h-3.5 text-[#DFBF57]" />
               <span>01033615059</span>

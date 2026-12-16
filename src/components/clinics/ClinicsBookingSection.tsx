@@ -9,21 +9,6 @@ import { MapPin, CheckCircle2, AlertCircle } from "lucide-react";
 
 const HURGHADA_WHATSAPP_NUMBER = "201122208262";
 
-const BRANCH_LABELS: Record<string, { ar: string; en: string }> = {
-  "sheikh-zayed": {
-    ar: "بيفرلي هيلز — الشيخ زايد",
-    en: "Beverly Hills — Sheikh Zayed",
-  },
-  giza: {
-    ar: "طريق الأهرامات — الجيزة",
-    en: "Pyramids Road — Giza",
-  },
-  hurghada: {
-    ar: "الغردقة",
-    en: "Hurghada",
-  },
-};
-
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="currentColor">
@@ -44,7 +29,6 @@ function BookingForm({
   setSelectedTreatment: (val: string) => void;
 }) {
   const t = useTranslations("clinicsPage");
-  const { isRtl } = useLanguage();
   const searchParams = useSearchParams();
 
   const [fullName, setFullName] = useState("");
@@ -83,29 +67,17 @@ function BookingForm({
 
     setStatus("loading");
 
-    const branchName = isRtl
-      ? BRANCH_LABELS[selectedBranch]?.ar || selectedBranch
-      : BRANCH_LABELS[selectedBranch]?.en || selectedBranch;
+    const branchName = t(`branchList.${selectedBranch}.name`);
 
-    const lines = isRtl
-      ? [
-          "📋 *طلب حجز جديد — عيادات Magnificent Smile*",
-          `• *الاسم الكامل:* ${fullName.trim()}`,
-          `• *رقم الهاتف:* ${phone.trim()}`,
-          `• *الفرع المفضل:* ${branchName}`,
-          `• *العلاج / الخدمة المطلوبة:* ${selectedTreatment.trim()}`,
-          dateTime.trim() ? `• *الموعد المفضل:* ${dateTime.trim()}` : null,
-          message.trim() ? `• *ملاحظات / استفسار:* ${message.trim()}` : null,
-        ]
-      : [
-          "📋 *New Appointment Request — Magnificent Smile*",
-          `• *Full Name:* ${fullName.trim()}`,
-          `• *Phone Number:* ${phone.trim()}`,
-          `• *Preferred Branch:* ${branchName}`,
-          `• *Treatment of Interest:* ${selectedTreatment.trim()}`,
-          dateTime.trim() ? `• *Preferred Date / Time:* ${dateTime.trim()}` : null,
-          message.trim() ? `• *Notes / Message:* ${message.trim()}` : null,
-        ];
+    const lines = [
+      t("booking.whatsappFormHeader"),
+      `${t("booking.whatsappFormName")} ${fullName.trim()}`,
+      `${t("booking.whatsappFormPhone")} ${phone.trim()}`,
+      `${t("booking.whatsappFormBranch")} ${branchName}`,
+      `${t("booking.whatsappFormTreatment")} ${selectedTreatment.trim()}`,
+      dateTime.trim() ? `${t("booking.whatsappFormDate")} ${dateTime.trim()}` : null,
+      message.trim() ? `${t("booking.whatsappFormNotes")} ${message.trim()}` : null,
+    ];
 
     const whatsappUrl = `https://wa.me/${HURGHADA_WHATSAPP_NUMBER}?text=${encodeURIComponent(
       lines.filter(Boolean).join("\n")
@@ -139,12 +111,10 @@ function BookingForm({
           <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
           <div>
             <p className="font-bold mb-1">
-              {isRtl ? "تم تجهيز بياناتك للواتساب" : "WhatsApp Request Ready"}
+              {t("booking.whatsappReady")}
             </p>
             <p>
-              {isRtl
-                ? "تم فتح واتساب على رقم فرع الغردقة ببيانات الحجز؛ أتمم إرسال الرسالة مباشرة من واتساب."
-                : "WhatsApp opened with your booking details for our Hurghada branch; complete sending directly in WhatsApp."}
+              {t("booking.whatsappOpenedDesc")}
             </p>
           </div>
         </div>
@@ -168,7 +138,7 @@ function BookingForm({
             required
             value={fullName}
             onChange={(e) => setFullName(e.target.value)}
-            placeholder={isRtl ? "الاسم الكامل" : "Enter your full name"}
+            placeholder={t("booking.fullNamePlaceholder")}
             className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body"
           />
         </div>
@@ -183,7 +153,7 @@ function BookingForm({
             required
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            placeholder={isRtl ? "01XXXXXXXXX" : "+20 1XX XXX XXXX"}
+            placeholder={t("booking.phonePlaceholder")}
             className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body text-left"
             dir="ltr"
           />
@@ -201,9 +171,9 @@ function BookingForm({
               onChange={(e) => setSelectedBranch(e.target.value)}
               className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body"
             >
-              <option value="sheikh-zayed">Beverly Hills — Sheikh Zayed</option>
-              <option value="giza">Pyramids Road — Giza</option>
-              <option value="hurghada">Hurghada</option>
+              <option value="sheikh-zayed">{t("branchList.sheikh-zayed.name")}</option>
+              <option value="giza">{t("branchList.giza.name")}</option>
+              <option value="hurghada">{t("branchList.hurghada.name")}</option>
             </select>
           </div>
 
@@ -235,7 +205,7 @@ function BookingForm({
             type="text"
             value={dateTime}
             onChange={(e) => setDateTime(e.target.value)}
-            placeholder={isRtl ? "مثال: مساء الأحد أو 5 مساءً" : "e.g., Sunday afternoon or 5:00 PM"}
+            placeholder={t("booking.datePlaceholder")}
             className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body"
           />
         </div>
@@ -249,7 +219,7 @@ function BookingForm({
             rows={3}
             value={message}
             onChange={(e) => setMessage(e.target.value)}
-            placeholder={isRtl ? "أي استفسار إضافي أو ملاحظات..." : "Any additional notes or questions..."}
+            placeholder={t("booking.messagePlaceholder")}
             className="w-full px-4 py-3 rounded-xl border border-[#C8A232]/40 focus:border-[#012968] focus:ring-2 focus:ring-[#C8A232]/30 outline-none text-xs sm:text-sm bg-[#FAF8F5]/50 transition-all font-body resize-none"
           />
         </div>
@@ -282,30 +252,29 @@ export function ClinicsBookingSection({
   selectedTreatment,
   setSelectedTreatment,
 }: ClinicsBookingSectionProps) {
+  const t = useTranslations("clinicsPage");
   const { isRtl } = useLanguage();
 
   const branchHotlines = [
     {
-      branch: isRtl ? "فرع الغردقة (البحر الأحمر)" : "Hurghada Branch",
+      branch: t("booking.hotlines.hurghada"),
       phone: "01122208262",
       raw: "+201122208262",
     },
     {
-      branch: isRtl ? "فرع بيفرلي هيلز (الشيخ زايد)" : "Sheikh Zayed (Beverly Hills)",
+      branch: t("booking.hotlines.zayed"),
       phone: "01114159449",
       raw: "+201114159449",
     },
     {
-      branch: isRtl ? "فرع شارع الهرم (الجيزة)" : "Giza (Pyramids Road)",
+      branch: t("booking.hotlines.giza"),
       phone: "01124336636",
       raw: "+201124336636",
     },
   ];
 
   const getBranchWhatsAppUrl = (branchName: string) => {
-    const welcomeText = isRtl
-      ? `مرحباً بكم، أود الاستفسار عن المواعيد بخصوص فرع (${branchName}) في عيادات Magnificent Smile.`
-      : `Hello, I would like to inquire about appointments regarding the (${branchName}) branch at Magnificent Smile.`;
+    const welcomeText = t("booking.whatsappBranchInquiry", { branch: branchName });
 
     return `https://wa.me/${HURGHADA_WHATSAPP_NUMBER}?text=${encodeURIComponent(welcomeText)}`;
   };
@@ -345,10 +314,10 @@ export function ClinicsBookingSection({
                 </div>
                 <div>
                   <h3 className="text-base font-bold font-display text-white">
-                    {isRtl ? "خدمة المرضى والحجوزات" : "Patient Care Concierge"}
+                    {t("booking.conciergeTitle")}
                   </h3>
                   <span className="text-[11px] font-mono text-[#DFBF57]">
-                    {isRtl ? "خطوط مباشرة لكافة الفروع" : "Direct Branch Hotlines"}
+                    {t("booking.conciergeSubtitle")}
                   </span>
                 </div>
               </div>
@@ -378,16 +347,14 @@ export function ClinicsBookingSection({
                       className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-[#25D366]/20 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366]/30"
                     >
                       <WhatsAppIcon className="w-3.5 h-3.5 fill-current" />
-                      <span>{isRtl ? "واتساب" : "WhatsApp"}</span>
+                      <span>{t("whatsapp")}</span>
                     </a>
                   </div>
                 ))}
               </div>
 
               <div className="p-3.5 rounded-xl bg-[#DFBF57]/10 border border-[#DFBF57]/30 text-[11px] text-[#E2E8F0] leading-relaxed">
-                {isRtl
-                  ? "يتم تأكيد جميع المواعيد فورياً عبر الهاتف أو الواتساب من فريق خدمة المرضى."
-                  : "All appointment requests are promptly verified via telephone or WhatsApp by our clinic team."}
+                {t("booking.confirmNotice")}
               </div>
             </div>
           </div>

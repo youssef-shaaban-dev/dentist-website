@@ -19,9 +19,7 @@ export function AlignersJourneySection() {
             {t("journeyHeading")}
           </h2>
           <p className="text-xs sm:text-sm text-[#2A3B56] font-body leading-relaxed">
-            {isRtl
-              ? "خمس مراحل دقيقة ومدروسة رقمياً من التشخيص ثلاثي الأبعاد وحتى الحصول على الابتسامة المكتملة."
-              : "Five precise, digitally planned milestones from 3D diagnostic scan to your complete smile."}
+            {t("journeyDesc")}
           </p>
         </div>
 

@@ -11,28 +11,16 @@ import FooterBranches, { BranchItem } from "./FooterBranches";
 const BRANCHES: BranchItem[] = [
   {
     id: "hurghada",
-    name: "Hurghada",
-    nameAr: "الغردقة",
-    address: "Al Kawthar, Metro St.",
-    addressAr: "الكوثر، شارع مترو",
     phone: "01122208262",
     tel: "+201122208262",
   },
   {
     id: "zayed",
-    name: "Beverly Hills — Sheikh Zayed",
-    nameAr: "بيفرلي هيلز — الشيخ زايد",
-    address: "Icon Mall, Gate 9",
-    addressAr: "أيكون مول، بوابة 9",
     phone: "01114159449",
     tel: "+201114159449",
   },
   {
     id: "giza",
-    name: "Pyramids Road — Giza",
-    nameAr: "طريق الأهرامات — الجيزة",
-    address: "El Taawun, Haram St.",
-    addressAr: "التعاون، شارع الهرم",
     phone: "01124336636",
     tel: "+201124336636",
   },

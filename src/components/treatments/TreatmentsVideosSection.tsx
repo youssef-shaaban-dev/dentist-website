@@ -1,13 +1,15 @@
 "use client";
 
 import React from "react";
+import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import { SplitSectionBackground } from "@/components/ui/SplitSectionBackground";
 import { PatientVideoCard } from "@/components/ui/PatientVideoCard";
 import { Video } from "lucide-react";
 
 export function TreatmentsVideosSection() {
-  const { isRtl, locale } = useLanguage();
+  const t = useTranslations("treatmentsPage.videos");
+  const { isRtl } = useLanguage();
 
   return (
     <section
@@ -21,18 +23,16 @@ export function TreatmentsVideosSection() {
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#C8A232]/50 bg-white/90 shadow-xs mb-3">
             <Video className="w-3.5 h-3.5 text-[#955904]" />
             <span className="text-[10px] font-bold tracking-widest uppercase text-[#955904] font-mono">
-              {isRtl ? "شهادات حية وموثقة" : "AUTHENTIC VIDEO STORIES"}
+              {t("badge")}
             </span>
           </div>
 
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-[#0F266A] tracking-tight mb-3">
-            {isRtl ? "مرضانا يتحدثون عن تجربتهم الحقيقية" : "Hear Directly from Our Patients"}
+            {t("heading")}
           </h2>
 
           <p className="text-xs sm:text-sm text-[#2A3B56] font-body leading-relaxed">
-            {isRtl
-              ? "شاهد بالفيديو شهادات حقيقية لمرضى عياداتنا، يروون تفاصيل تجربتهم السريرية ونتائج ابتسامتهم قبل وبعد العلاج."
-              : "Watch real patient testimonials discussing their smile journey, clinical experience, and before & after results."}
+            {t("desc")}
           </p>
         </div>
 
@@ -46,22 +46,10 @@ export function TreatmentsVideosSection() {
             <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[420px] mx-auto min-w-0">
               <PatientVideoCard
                 src="/videos/1.mp4"
-                title={
-                  isRtl
-                    ? "قشور إيماكس (Emax) السويسرية"
-                    : "Swiss Emax Veneers"
-                }
-                description={
-                  isRtl
-                    ? "تجربة مريضتنا مع قشور البورسلين السويسرية عالية الجودة."
-                    : "Our patient shares her personal journey of restoring complete chewing function and confident smile after severe tooth wear."
-                }
-                patientTag={isRtl ? "مريض حقيقي • قشور إيماكس (Emax) السويسرية" : "Verified Patient • Swiss Emax Veneers"}
-                highlights={[
-                  isRtl ? "استعادة القدرة على تناول الطعام بدون أي ألم" : "Restored full pain-free chewing ability",
-                  isRtl ? "تركيبة زركونيا سويسرية بمظهر طبيعي تماماً" : "100% natural looking Swiss Emax Veneers",
-                  isRtl ? "متابعة طبية مستمرة ورعاية فائقة" : "Attentive post-procedure clinical care",
-                ]}
+                title={t("items.0.title")}
+                description={t("items.0.description")}
+                patientTag={t("items.0.patientTag")}
+                highlights={(t.raw("items.0.specs") as string[]) ?? []}
               />
             </div>
           </div>
@@ -71,56 +59,10 @@ export function TreatmentsVideosSection() {
             <div className="w-full max-w-[360px] sm:max-w-[400px] xl:max-w-[420px] mx-auto min-w-0">
               <PatientVideoCard
                 src="/videos/2.mp4"
-                title={
-                  locale === "ar"
-                    ? "تجربة ابتسامة هوليوود وتصميم الابتسامة الملكية"
-                    : locale === "fr"
-                    ? "Expérience Hollywood Smile & Facettes E.max Royales"
-                    : locale === "ru"
-                    ? "Голливудская улыбка и королевские виниры E.max"
-                    : "Royal Hollywood Smile & E.max Veneers Experience"
-                }
-                description={
-                  locale === "ar"
-                    ? "قصة نجاح مريضنا في الحصول على ابتسامة متناسقة وطبيعية من خلال عدسات الفينير الرقمية بمعملنا الحصري."
-                    : locale === "fr"
-                    ? "Témoignage patient célébrant un sourire éclatant et naturel grâce aux facettes numériques de notre laboratoire exclusif."
-                    : locale === "ru"
-                    ? "Реальная история пациента: гармоничная и естественная улыбка с цифровыми винирами из нашей собственной лаборатории."
-                    : "An authentic patient testimonial celebrating a symmetrical, radiant Hollywood smile crafted with digital precision in our in-house lab."
-                }
-                patientTag={
-                  locale === "ar"
-                    ? "مريضة حقيقية • ابتسامة هوليوود"
-                    : locale === "fr"
-                    ? "Patiente Réelle • Hollywood Smile"
-                    : locale === "ru"
-                    ? "Реальный пациент • Голливудская улыбка"
-                    : "Verified Patient • Hollywood Smile"
-                }
-                highlights={[
-                  locale === "ar"
-                    ? "عدسات ايماكس مصممة خصيصاً لتناسب ملامح الوجه"
-                    : locale === "fr"
-                    ? "Facettes E.max sur mesure adaptées aux traits du visage"
-                    : locale === "ru"
-                    ? "Виниры E.max, созданные с учетом черт лица"
-                    : "Custom E.max veneers matched to facial aesthetics",
-                  locale === "ar"
-                    ? "جلسات علاج مريحة دون أي تحسس أو ألم"
-                    : locale === "fr"
-                    ? "Séances confortables sans aucune sensibilité ni douleur"
-                    : locale === "ru"
-                    ? "Комфортные приемы без чувствительности и боли"
-                    : "Zero sensitivity with painless appointments",
-                  locale === "ar"
-                    ? "نتائج فاقت التوقعات وثقة لا حدود لها"
-                    : locale === "fr"
-                    ? "Des résultats au-delà des attentes et une confiance retrouvée"
-                    : locale === "ru"
-                    ? "Результат превзошел ожидания и подарил уверенность"
-                    : "Exceeded expectations with unmatched confidence",
-                ]}
+                title={t("items.1.title")}
+                description={t("items.1.description")}
+                patientTag={t("items.1.patientTag")}
+                highlights={(t.raw("items.1.specs") as string[]) ?? []}
               />
             </div>
           </div>
