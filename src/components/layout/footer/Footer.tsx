@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -112,6 +111,9 @@ export default function Footer() {
             <Link href={`/${locale}/for-dentists`} className="hover:text-[#DFBF57] transition-colors">
               {t("links.forDentists")}
             </Link>
+            {/* <Link href={`/${locale}/privacy-policy`} className="hover:text-[#DFBF57] transition-colors">
+              {t("links.privacy")}
+            </Link> */}
           </div>
         </div>
 
