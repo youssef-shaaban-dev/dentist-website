@@ -4,8 +4,7 @@ import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useLanguage } from "@/i18n/IntlProviderWrapper";
-import { SplitSectionLayout } from "@/components/ui/SplitSectionLayout";
-import { Sparkles, QrCode, ArrowDown, Scroll, Crown } from "lucide-react";
+import { Sparkles, QrCode, ArrowDown } from "lucide-react";
 
 export function HeritageHeroSection() {
   const t = useTranslations("heritagePage.hero");
@@ -32,162 +31,145 @@ export function HeritageHeroSection() {
   };
 
   return (
-    <SplitSectionLayout
-      waveVariant="A"
-      mobileOrder="parchment-first"
-      parchmentContent={
-        <div className="w-full max-w-xl mx-auto flex flex-col justify-center items-center text-center p-6 sm:p-8 rounded-3xl bg-[#FCFAF5]/95 border border-[#C8A232]/35 shadow-xl backdrop-blur-md">
-          {/* Scanned via QR Notification Banner */}
-          {scannedHash && (
-            <div className="mb-5 w-full p-3 rounded-2xl bg-gradient-to-r from-[#DFBF57]/20 via-[#DFBF57]/10 to-transparent border border-[#DFBF57] shadow-sm flex items-center justify-between gap-2.5 animate-fadeIn">
-              <div className="flex items-center gap-2 text-start">
-                <div className="w-7 h-7 rounded-lg bg-[#955904] text-white flex items-center justify-center shrink-0">
-                  <QrCode className="w-4 h-4" />
-                </div>
-                <span className="text-[11px] font-body text-[#0F266A] font-bold">
-                  {tBanner("scannedBadge")}
-                </span>
-              </div>
-              <button
-                type="button"
-                onClick={() => scrollToPlaque(scannedHash.replace("#", ""))}
-                className="shrink-0 px-2.5 py-1 rounded-lg bg-[#955904] text-white text-[11px] font-bold hover:bg-[#7a4803] transition-colors cursor-pointer"
+    <section className="relative w-full bg-[#FDFBF7] overflow-hidden z-20 shadow-xl pt-16 sm:pt-20">
+      {/* Mobile Top Panoramic Banner (< lg) — 100% uncropped 16:9 */}
+      <div className="lg:hidden relative w-full bg-[#FDFBF7]">
+        <div className="relative w-full aspect-[16/9] overflow-hidden">
+          <Image
+            src="/images/heritage-hesyra-hero.webp"
+            alt={t("hesyRaTitle")}
+            fill
+            sizes="100vw"
+            className={`object-contain ${isRtl ? "scale-x-[-1]" : ""}`}
+            priority
+            loading="eager"
+          />
+          <div className="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#FDFBF7] to-transparent pointer-events-none" />
+        </div>
+      </div>
+
+      {/* Desktop Full-Width Hero (>= lg) — Taller full-bleed relief + Pharaonic lotus-framed content */}
+      <div className="relative w-full lg:min-h-[620px] xl:min-h-[680px] flex items-center bg-[#F6EFE0]">
+        <div className="hidden lg:block absolute inset-0 pointer-events-none overflow-hidden">
+          <Image
+            src="/images/heritage-hesyra-hero.webp"
+            alt={t("hesyRaTitle")}
+            fill
+            sizes="100vw"
+            className={`object-cover object-top ${isRtl ? "scale-x-[-1]" : ""}`}
+            priority
+            loading="eager"
+          />
+          {/* Warm Sandstone-Ivory Blend on Text Side (zero gray!) */}
+          <div
+            className={`absolute inset-0 ${
+              isRtl
+                ? "bg-gradient-to-l from-[#FAF1DC] via-[#FAF1DC]/85 via-38% to-transparent"
+                : "bg-gradient-to-r from-[#FAF1DC] via-[#FAF1DC]/85 via-38% to-transparent"
+            }`}
+          />
+        </div>
+
+        {/* Foreground Editorial Content with Pharaonic Lotus Frame */}
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-6 pb-12 sm:pb-14 lg:py-16 flex flex-col lg:flex-row items-center">
+          <div className="relative w-full lg:w-[50%] p-7 sm:p-9 rounded-2xl bg-[#FDF9EE]/82 backdrop-blur-sm border-2 border-[#C8A232]/65 shadow-[0_14px_40px_rgba(149,89,4,0.12)] flex flex-col items-center text-center lg:items-start lg:text-start overflow-hidden">
+            {/* Inner Gold Frame & Pharaonic Lotus Corner Ornaments */}
+            <div className="absolute inset-2 rounded-xl border border-[#C8A232]/35 pointer-events-none" />
+            {[
+              "top-2 left-2",
+              "top-2 right-2 -scale-x-100",
+              "bottom-2 left-2 -scale-y-100",
+              "bottom-2 right-2 scale-[-1]",
+            ].map((pos, idx) => (
+              <svg
+                key={idx}
+                aria-hidden="true"
+                viewBox="0 0 48 48"
+                className={`absolute ${pos} w-8 h-8 sm:w-10 sm:h-10 pointer-events-none opacity-85`}
               >
-                {t("viewPlaqueBtn") || "View Plaque ↓"}
-              </button>
+                <defs>
+                  <linearGradient id={`hero-lotus-${idx}`} x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stopColor="#F6E29F" />
+                    <stop offset="50%" stopColor="#DFBF57" />
+                    <stop offset="100%" stopColor="#955904" />
+                  </linearGradient>
+                </defs>
+                <path d="M 2,2 C 18,2 28,8 30,18 C 20,16 12,12 2,2 Z" fill={`url(#hero-lotus-${idx})`} />
+                <path d="M 2,2 C 2,18 8,28 18,30 C 16,20 12,12 2,2 Z" fill={`url(#hero-lotus-${idx})`} />
+                <path d="M 2,2 C 12,10 18,16 20,20 C 14,18 8,12 2,2 Z" fill="#F6E29F" opacity="0.7" />
+              </svg>
+            ))}
+
+            {/* Scanned via QR Notification Banner */}
+            {scannedHash && (
+              <div className="relative z-10 mb-5 w-full p-3 rounded-2xl bg-[#DFBF57]/20 border border-[#C8A232] shadow-sm flex items-center justify-between gap-2.5 animate-fadeIn">
+                <div className="flex items-center gap-2 text-start">
+                  <div className="w-7 h-7 rounded-lg bg-[#955904] text-white flex items-center justify-center shrink-0">
+                    <QrCode className="w-4 h-4" />
+                  </div>
+                  <span className="text-[11px] font-body text-[#0F266A] font-bold">
+                    {tBanner("scannedBadge")}
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => scrollToPlaque(scannedHash.replace("#", ""))}
+                  className="shrink-0 px-3 py-1 rounded-lg bg-[#955904] text-white text-[11px] font-bold hover:bg-[#7a4803] transition-colors cursor-pointer"
+                >
+                  {t("viewPlaqueBtn")}
+                </button>
+              </div>
+            )}
+
+            {/* Kicker Badge */}
+            <div className="relative z-10 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#C8A232]/60 bg-white/95 shadow-xs mb-4">
+              <Sparkles className="w-3.5 h-3.5 text-[#955904]" />
+              <span className="text-[10px] sm:text-[11px] font-bold tracking-widest uppercase text-[#955904] font-mono">
+                {t("badge")}
+              </span>
             </div>
-          )}
 
-          {/* Golden Capsule Badge */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#C8A232]/60 bg-white/90 shadow-xs mb-4 w-fit mx-auto">
-            <Sparkles className="w-3.5 h-3.5 text-[#955904]" />
-            <span className="text-[11px] font-bold tracking-widest uppercase text-[#955904] font-mono">
-              {t("badge")}
-            </span>
-          </div>
+            {/* Main Serif Heading */}
+            <h1 className="relative z-10 text-3xl sm:text-4xl md:text-5xl lg:text-[46px] font-bold font-display text-[#0F266A] leading-[1.18] mb-3">
+              {t("heading")}
+            </h1>
 
-          {/* Heading */}
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-bold font-display text-[#0F266A] leading-[1.25] mb-3 text-center">
-            {t("heading")}
-          </h1>
-
-          {/* Subheading */}
-          <p className="text-xs sm:text-sm font-bold font-display text-[#955904] mb-3 text-center">
-            {t("subheading")}
-          </p>
-
-          {/* Description */}
-          <p className="text-xs sm:text-[13px] text-[#2A3B56]/85 font-body leading-relaxed mb-6 max-w-xl text-center">
-            {t("desc")}
-          </p>
-
-          {/* Quick Jump Wall Plaque Cards */}
-          <div className="w-full">
-            <p className="text-[11px] font-mono font-bold text-[#955904] uppercase tracking-wider mb-2.5 text-center">
-              {t("quickJumpLabel")}
+            {/* Golden Italic Subheading */}
+            <p className="relative z-10 text-sm sm:text-base lg:text-lg font-display italic text-[#955904] mb-3.5 max-w-xl leading-relaxed">
+              {t("subheading")}
             </p>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 w-full text-start">
-              {/* Plaque 1 Button */}
+            {/* Editorial Description */}
+            <p className="relative z-10 text-xs sm:text-sm md:text-[15px] text-[#2A3B56]/90 font-body leading-relaxed mb-7 max-w-lg">
+              {t("desc")}
+            </p>
+
+            {/* Quick Jump Buttons */}
+            <div className="relative z-10 grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-3 w-full sm:w-auto max-w-md sm:max-w-none">
               <button
                 type="button"
                 onClick={() => scrollToPlaque("hesy-ra")}
-                className="p-3.5 rounded-2xl bg-white border border-[#C8A232]/40 hover:border-[#955904] hover:shadow-md transition-all duration-300 flex items-center justify-between group cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3.5 rounded-xl bg-[#012052] hover:bg-[#022A6D] text-white font-bold text-[11px] sm:text-xs tracking-wider uppercase shadow-[0_8px_24px_rgba(1,32,82,0.28)] hover:-translate-y-0.5 transition-all cursor-pointer"
               >
-                <div className="flex items-center gap-2.5">
-                  <div className="w-8 h-8 rounded-xl bg-[#FAF1DD] text-[#955904] flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                    <Scroll className="w-4 h-4" />
-                  </div>
-                  <div>
-                    <span className="text-[10px] font-mono text-[#955904] font-bold block">
-                      {t("plaque1Tag")}
-                    </span>
-                    <span className="text-xs font-bold font-display text-[#0F266A] group-hover:text-[#955904] transition-colors line-clamp-1">
-                      {t("plaque1Btn")}
-                    </span>
-                  </div>
-                </div>
-                <ArrowDown className="w-3.5 h-3.5 text-[#955904] group-hover:translate-y-0.5 transition-transform shrink-0" />
+                <span className="truncate">{t("plaque1Tag")}</span>
+                <ArrowDown className="w-3.5 h-3.5 text-[#DFBF57] shrink-0" />
               </button>
 
-              {/* Plaque 2 Button */}
               <button
                 type="button"
                 onClick={() => scrollToPlaque("royal-masterpiece")}
-                className="p-3.5 rounded-2xl bg-white border border-[#C8A232]/40 hover:border-[#955904] hover:shadow-md transition-all duration-300 flex items-center justify-between group cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3.5 rounded-xl bg-white/95 hover:bg-[#FAF1DD] border border-[#C8A232]/70 text-[#0F266A] font-bold text-[11px] sm:text-xs tracking-wider uppercase shadow-xs hover:-translate-y-0.5 transition-all cursor-pointer"
               >
-                <div className="flex items-center gap-2.5">
-                  <div className="w-8 h-8 rounded-xl bg-[#FAF1DD] text-[#955904] flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                    <Crown className="w-4 h-4" />
-                  </div>
-                  <div>
-                    <span className="text-[10px] font-mono text-[#955904] font-bold block">
-                      {t("plaque2Tag")}
-                    </span>
-                    <span className="text-xs font-bold font-display text-[#0F266A] group-hover:text-[#955904] transition-colors line-clamp-1">
-                      {t("plaque2Btn")}
-                    </span>
-                  </div>
-                </div>
-                <ArrowDown className="w-3.5 h-3.5 text-[#955904] group-hover:translate-y-0.5 transition-transform shrink-0" />
+                <span className="truncate">{t("plaque2Tag")}</span>
+                <ArrowDown className="w-3.5 h-3.5 text-[#955904] shrink-0" />
               </button>
             </div>
           </div>
         </div>
-      }
-      royalBlueContent={
-        <div className="w-full max-w-lg mx-auto flex flex-col items-center">
-          {/* Museum Relief Showcase Card */}
-          <div className="relative w-full min-h-fit sm:aspect-[4/3] rounded-3xl overflow-hidden bg-gradient-to-br from-[#0c1a38] via-[#030E26] to-[#081b40] border-2 border-[#C8A232]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] px-4 pt-5 pb-4 sm:p-6 flex flex-col items-center justify-between text-center group gap-2.5">
-            {/* Pharaonic Gold Corner Ornaments */}
-            <div className="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#DFBF57] pointer-events-none" />
-            <div className="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-[#DFBF57] pointer-events-none" />
-            <div className="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2 border-[#DFBF57] pointer-events-none" />
-            <div className="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-[#DFBF57] pointer-events-none" />
+      </div>
 
-            {/* Ambient Halo */}
-            <div className="absolute inset-0 bg-[#DFBF57]/10 rounded-full blur-3xl group-hover:scale-110 transition-transform duration-700 pointer-events-none" />
-
-            <div className="relative z-10 flex flex-col items-center">
-              {/* Clinic Hesy-Ra Emblem */}
-              <div className="relative w-16 h-16 sm:w-24 sm:h-24 mb-2.5 sm:mb-4">
-                <Image
-                  src="/logo.webp"
-                  alt="Hesy-Ra Emblem"
-                  fill
-                  sizes="96px"
-                  className="object-contain drop-shadow-[0_4px_20px_rgba(223,191,87,0.7)] group-hover:scale-105 transition-transform duration-500"
-                  priority
-                />
-              </div>
-
-              {/* Ancient Hieroglyphic Title of Hesy-Ra */}
-              <div
-                className="text-lg sm:text-2xl text-[#DFBF57] tracking-[0.2em] sm:tracking-[0.25em] mb-1.5 sm:mb-2 font-serif select-all drop-shadow-[0_2px_10px_rgba(223,191,87,0.5)]"
-                style={{
-                  fontFamily: "'Noto Sans Egyptian Hieroglyphs', 'Segoe UI Historic', 'Gardiner', serif",
-                }}
-              >
-                𓅨𓂋𓇋𓃀𓎛𓋴𓈖𓅱
-              </div>
-
-              <span className="text-[10px] sm:text-xs font-mono font-bold text-[#FAF1DD]/90 tracking-widest uppercase block mb-0.5 sm:mb-1">
-                WER-IBEH-SENJW • ور إبحي سنّو
-              </span>
-              <span className="text-[10px] sm:text-[11px] font-mono text-[#DFBF57] block leading-relaxed">
-                {t("hesyRaSub")}
-              </span>
-            </div>
-
-            {/* Bottom Relief Capsule */}
-            <div className="relative z-10 w-full mt-1 p-2 sm:p-2.5 rounded-xl bg-[#011438]/90 backdrop-blur-md border border-[#DFBF57]/40 text-center shadow-md">
-              <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#DFBF57] tracking-wider uppercase block">
-                {t("hesyRaCaption")}
-              </span>
-            </div>
-          </div>
-        </div>
-      }
-    />
+      {/* Subtle Bottom Gold Divider */}
+      <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-[#C8A232]/65 to-transparent" />
+    </section>
   );
 }

@@ -97,9 +97,10 @@ export const metadata: Metadata = {
     siteName: "Magnificent Smile Group",
     images: [
       {
-        url: "/logo.png",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
+        type: "image/jpeg",
         alt: "Magnificent Smile Group",
       },
     ],
@@ -109,7 +110,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
-    images: ["/logo.png"],
+    images: ["/og-image.jpg"],
   },
   icons: {
     icon: "/logo.png",

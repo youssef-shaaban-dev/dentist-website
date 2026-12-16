@@ -1,7 +1,6 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useLanguage } from "@/i18n/IntlProviderWrapper";
 import {
   HeritageHeroSection,
   HeritagePlaqueSection,
@@ -10,7 +9,6 @@ import {
 
 export default function OurHeritagePage() {
   const t = useTranslations("heritagePage");
-  const { isRtl } = useLanguage();
 
   const plaque1Data = {
     id: t("plaque1.id"),

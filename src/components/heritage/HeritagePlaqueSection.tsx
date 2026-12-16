@@ -46,6 +46,57 @@ interface HeritagePlaqueSectionProps {
   nextPlaqueTitle?: string;
 }
 
+function PharaonicCardOrnaments({ prefix, showLotus = true }: { prefix: string; showLotus?: boolean }) {
+  return (
+    <>
+      <div className="absolute inset-2.5 rounded-xl border border-[#C8A232]/40 pointer-events-none" />
+      {[
+        "top-2.5 left-2.5",
+        "top-2.5 right-2.5 -scale-x-100",
+        "bottom-2.5 left-2.5 -scale-y-100",
+        "bottom-2.5 right-2.5 scale-[-1]",
+      ].map((pos, idx) => (
+        <svg
+          key={idx}
+          aria-hidden="true"
+          viewBox="0 0 48 48"
+          className={`absolute ${pos} w-9 h-9 sm:w-11 sm:h-11 pointer-events-none opacity-90`}
+        >
+          <defs>
+            <linearGradient id={`${prefix}-lotus-${idx}`} x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#F6E29F" />
+              <stop offset="50%" stopColor="#DFBF57" />
+              <stop offset="100%" stopColor="#955904" />
+            </linearGradient>
+          </defs>
+          <path d="M 2,2 C 18,2 28,8 30,18 C 20,16 12,12 2,2 Z" fill={`url(#${prefix}-lotus-${idx})`} />
+          <path d="M 2,2 C 2,18 8,28 18,30 C 16,20 12,12 2,2 Z" fill={`url(#${prefix}-lotus-${idx})`} />
+          <path d="M 2,2 C 12,10 18,16 20,20 C 14,18 8,12 2,2 Z" fill="#F6E29F" opacity="0.7" />
+        </svg>
+      ))}
+      {showLotus && (
+        <div className="flex flex-col items-center justify-center mb-3 relative z-10">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 40 28"
+            className="w-8 h-6 text-[#C8A232] drop-shadow-[0_2px_8px_rgba(200,162,50,0.35)]"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.6"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="M20 4 C16 10 15 16 20 22 C25 16 24 10 20 4 Z" />
+            <path d="M20 22 C13 19 9 13 8 7 C13 9 17 14 20 22 Z" />
+            <path d="M20 22 C27 19 31 13 32 7 C27 9 23 14 20 22 Z" />
+            <path d="M12 24 L28 24" />
+          </svg>
+        </div>
+      )}
+    </>
+  );
+}
+
 export function HeritagePlaqueSection({
   plaque,
   isFirst,
@@ -112,14 +163,15 @@ export function HeritagePlaqueSection({
       mobileOrder="parchment-first"
       parchmentContent={
         <div
-          className={`w-full max-w-xl mx-auto flex flex-col p-6 sm:p-8 rounded-3xl bg-[#FCFAF5]/95 border transition-all duration-700 shadow-xl backdrop-blur-md ${
+          className={`relative w-full max-w-xl mx-auto flex flex-col p-6 sm:p-8 rounded-2xl bg-[#FCFAF5]/95 border-2 transition-all duration-700 shadow-xl backdrop-blur-md overflow-hidden ${
             isHighlighted
               ? "border-[#955904] ring-4 ring-[#C8A232]/40 shadow-[0_0_40px_rgba(200,162,50,0.35)]"
-              : "border-[#C8A232]/35 hover:border-[#955904]"
+              : "border-[#C8A232]/70 hover:border-[#955904]"
           }`}
         >
+          <PharaonicCardOrnaments prefix={`${plaque.id}-light`} />
           {/* Badge & Title */}
-          <div className="flex flex-col items-start mb-4 text-start">
+          <div className="flex flex-col items-start mb-4 text-start relative z-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#C8A232]/60 bg-white shadow-xs mb-2">
               {isFirst ? <Scroll className="w-3.5 h-3.5 text-[#955904]" /> : <Crown className="w-3.5 h-3.5 text-[#955904]" />}
               <span className="text-[10px] sm:text-[11px] font-bold tracking-widest uppercase text-[#955904] font-mono">
@@ -248,13 +300,9 @@ export function HeritagePlaqueSection({
       }
       royalBlueContent={
         <div className="w-full max-w-lg mx-auto flex flex-col items-center">
-          {/* Sacred CNC Wall Plaque (Obsidian Cedar & Egyptian Gold) */}
-          <div className="relative w-full rounded-3xl overflow-hidden bg-gradient-to-br from-[#0c1a38] via-[#051126] to-[#081b40] border-2 border-[#DFBF57]/80 shadow-[0_16px_45px_rgba(1,32,82,0.65)] p-5 sm:p-7 flex flex-col justify-between group">
-            {/* Pharaonic Gold Corner Ornaments */}
-            <div className="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#DFBF57] pointer-events-none" />
-            <div className="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-[#DFBF57] pointer-events-none" />
-            <div className="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2 border-[#DFBF57] pointer-events-none" />
-            <div className="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-[#DFBF57] pointer-events-none" />
+          {/* Sacred CNC Wall Plaque (Pharaonic Museum Frame & Egyptian Gold) */}
+          <div className="relative w-full rounded-2xl overflow-hidden bg-gradient-to-b from-[#0A2563] via-[#05163F] to-[#030F2D] border-2 border-[#DFBF57] shadow-[0_20px_55px_rgba(1,22,68,0.7)] p-6 sm:p-8 flex flex-col justify-between group">
+            <PharaonicCardOrnaments prefix={`${plaque.id}-dark`} />
 
             {/* Ambient Radial Glow */}
             <div className="absolute inset-0 bg-[#DFBF57]/10 rounded-full blur-3xl pointer-events-none" />
@@ -295,9 +343,9 @@ export function HeritagePlaqueSection({
 
             {/* Content Display: Hieroglyphs or Text */}
             {activeTab === "hieroglyphs" ? (
-              <div className="py-5 px-3 sm:px-4 rounded-2xl bg-black/45 border border-[#DFBF57]/30 text-center relative z-10 shadow-inner my-2">
+              <div className="py-6 px-3 sm:px-5 rounded-xl bg-[#020B1D]/45 border border-[#DFBF57]/25 text-center relative z-10 shadow-inner my-2">
                 <div
-                  className="hieroglyphs-display text-[#DFBF57] font-serif text-lg sm:text-2xl leading-[2.3] tracking-[0.25em] select-all drop-shadow-[0_2px_12px_rgba(223,191,87,0.45)] whitespace-pre-line"
+                  className="hieroglyphs-display text-[#DFBF57] font-serif text-lg sm:text-2xl leading-[2.3] tracking-[0.25em] select-all drop-shadow-[0_2px_12px_rgba(223,191,87,0.5)] whitespace-pre-line"
                   style={{
                     fontFamily: "'Noto Sans Egyptian Hieroglyphs', 'Segoe UI Historic', 'Gardiner', serif",
                   }}
@@ -306,15 +354,18 @@ export function HeritagePlaqueSection({
                 </div>
               </div>
             ) : (
-              <div className="py-5 px-4 rounded-2xl bg-white/[0.05] border border-[#DFBF57]/30 text-start relative z-10 shadow-inner my-2">
+              <div className="py-5 px-4 rounded-xl bg-white/[0.05] border border-[#DFBF57]/30 text-start relative z-10 shadow-inner my-2">
                 <p className="text-white font-display text-xs sm:text-sm leading-loose whitespace-pre-line">
                   {plaque.translation}
                 </p>
               </div>
             )}
 
+            {/* Center Gold Line Accent */}
+            <div className="w-24 h-[1px] bg-gradient-to-r from-transparent via-[#DFBF57]/70 to-transparent mx-auto my-2 relative z-10" />
+
             {/* Bottom Inscription Caption */}
-            <div className="mt-3 pt-3 border-t border-[#DFBF57]/20 flex items-center justify-between text-[10px] sm:text-[11px] font-mono text-[#FAF1DD]/70 relative z-10">
+            <div className="mt-2 pt-3 border-t border-[#DFBF57]/20 flex items-center justify-between text-[10px] sm:text-[11px] font-mono text-[#FAF1DD]/75 relative z-10">
               <span>{tUi("sacredGlyphsCaption")}</span>
               <span className="text-[#DFBF57] font-bold">Magnificent Smile Clinics</span>
             </div>
