@@ -139,6 +139,13 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        {/* Sync html dir/lang from URL before first paint to prevent RTL/LTR flash on refresh */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var p=window.location.pathname.split('/')[1];var l=['en','ar','de','ru','pl','fr','es','cs'];if(l.indexOf(p)!==-1){document.documentElement.lang=p;document.documentElement.dir=p==='ar'?'rtl':'ltr';}}catch(e){}})();`,
+          }}
+        />
+
         {/* Google Tag Manager Init */}
         <Script id="gtm-init" strategy="afterInteractive">
           {`

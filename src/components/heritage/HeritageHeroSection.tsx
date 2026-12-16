@@ -48,33 +48,33 @@ export function HeritageHeroSection() {
         </div>
       </div>
 
-      {/* Desktop Full-Width Hero (>= lg) — Taller full-bleed relief + Pharaonic lotus-framed content */}
-      <div className="relative w-full lg:min-h-[620px] xl:min-h-[680px] flex items-center bg-[#F6EFE0]">
-        <div className="hidden lg:block absolute inset-0 pointer-events-none overflow-hidden">
+      {/* Desktop Full-Bleed Cover Hero (>= lg) + Mobile Stacked Hero (< lg) */}
+      <div className="relative w-full lg:min-h-[600px] xl:min-h-[650px] flex items-center bg-[#FAF1DC] overflow-hidden">
+        {/* Desktop 2.20:1 Full-Bleed Cover Image + Soft Editorial Feather on Text Edge */}
+        <div className="hidden lg:block absolute inset-0 pointer-events-none">
           <Image
-            src="/images/heritage-hesyra-hero.webp"
+            src="/images/heritage-hesyra-hero-desktop.webp"
             alt={t("hesyRaTitle")}
             fill
             sizes="100vw"
-            className={`object-cover object-top ${isRtl ? "scale-x-[-1]" : ""}`}
+            className={`object-cover object-center ${isRtl ? "scale-x-[-1]" : ""}`}
             priority
             loading="eager"
           />
-          {/* Warm Sandstone-Ivory Blend on Text Side (zero gray!) */}
           <div
             className={`absolute inset-0 ${
               isRtl
-                ? "bg-gradient-to-l from-[#FAF1DC] via-[#FAF1DC]/85 via-38% to-transparent"
-                : "bg-gradient-to-r from-[#FAF1DC] via-[#FAF1DC]/85 via-38% to-transparent"
+                ? "bg-gradient-to-l from-[#FDF9EE]/92 via-[#FDF9EE]/55 via-30% to-transparent"
+                : "bg-gradient-to-r from-[#FDF9EE]/92 via-[#FDF9EE]/55 via-30% to-transparent"
             }`}
           />
         </div>
 
-        {/* Foreground Editorial Content with Pharaonic Lotus Frame */}
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-6 pb-12 sm:pb-14 lg:py-16 flex flex-col lg:flex-row items-center">
-          <div className="relative w-full lg:w-[50%] p-7 sm:p-9 rounded-2xl bg-[#FDF9EE]/82 backdrop-blur-sm border-2 border-[#C8A232]/65 shadow-[0_14px_40px_rgba(149,89,4,0.12)] flex flex-col items-center text-center lg:items-start lg:text-start overflow-hidden">
-            {/* Inner Gold Frame & Pharaonic Lotus Corner Ornaments */}
-            <div className="absolute inset-2 rounded-xl border border-[#C8A232]/35 pointer-events-none" />
+        <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pt-6 pb-12 sm:pb-14 lg:py-16 flex flex-col lg:flex-row items-center">
+          {/* Editorial Content — Framed Card on Mobile, Clean Floating Editorial Typography on Desktop */}
+          <div className="relative z-10 w-full lg:w-[39%] xl:w-[37%] shrink-0 p-6 sm:p-8 lg:p-0 rounded-2xl lg:rounded-none bg-[#FDF9EE]/90 lg:bg-transparent border-2 lg:border-0 border-[#C8A232]/65 shadow-[0_14px_40px_rgba(149,89,4,0.12)] lg:shadow-none flex flex-col items-center text-center lg:items-start lg:text-start overflow-hidden lg:overflow-visible">
+            {/* Inner Gold Frame & Pharaonic Lotus Corner Ornaments (Mobile only so Desktop image breathes) */}
+            <div className="lg:hidden absolute inset-2 rounded-xl border border-[#C8A232]/35 pointer-events-none" />
             {[
               "top-2 left-2",
               "top-2 right-2 -scale-x-100",
@@ -85,7 +85,7 @@ export function HeritageHeroSection() {
                 key={idx}
                 aria-hidden="true"
                 viewBox="0 0 48 48"
-                className={`absolute ${pos} w-8 h-8 sm:w-10 sm:h-10 pointer-events-none opacity-85`}
+                className={`lg:hidden absolute ${pos} w-8 h-8 sm:w-10 sm:h-10 pointer-events-none opacity-85`}
               >
                 <defs>
                   <linearGradient id={`hero-lotus-${idx}`} x1="0" y1="0" x2="1" y2="1">
