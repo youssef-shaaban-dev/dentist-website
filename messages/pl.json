@@ -1239,5 +1239,213 @@
     "expertOversight": "Bezpośredni nadzór ekspercki zapewniający mikroprecyzję frezowania CAD/CAM 0,01 mm oraz naturalną, żywą estetykę.",
     "exploreLabCta": "Poznaj laboratorium protetyczne",
     "forDentistsCta": "Dla dentystów i lekarzy"
+  },
+  "privacyPolicy": {
+    "badge": "PRAWO I OCHRONA DANYCH",
+    "title": "Polityka prywatności",
+    "lastUpdated": "Ostatnia aktualizacja: 16 grudnia 2026 r.",
+    "intro1": "Magnificent Smile Group zobowiązuje się do ochrony prywatności osób odwiedzających naszą stronę internetową, pacjentów, klientów oraz partnerów biznesowych i medycznych, a także do zachowania poufności ich danych osobowych oraz informacji medycznych.",
+    "intro2": "Niniejsza Polityka prywatności wyjaśnia, w jaki sposób gromadzimy, wykorzystujemy i chronimy Państwa dane osobowe podczas odwiedzania strony www.magnificentsmilegroup.com, komunikowania się z nami lub korzystania z naszych usług.",
+    "quickNavTitle": "Spis treści",
+    "heroCardTitle": "Poufność danych medycznych i osobowych",
+    "heroCardDesc": "Państwa dane osobowe i informacje medyczne są chronione z zachowaniem ścisłej tajemnicy medycznej oraz zgodnie z obowiązującymi egipskimi przepisami o ochronie danych osobowych.",
+    "contactBtn": "Skontaktuj się z naszymi klinikami",
+    "sections": [
+      {
+        "id": "information-we-collect",
+        "number": "01",
+        "title": "1. Jakie dane gromadzimy",
+        "paragraphs": [
+          "Możemy gromadzić następujące dane:"
+        ],
+        "items": [
+          "Imię i nazwisko.",
+          "Numer telefonu i adres e-mail.",
+          "Miasto i kraj zamieszkania.",
+          "Preferowana placówka kliniki oraz wnioskowany rodzaj leczenia.",
+          "Zgłoszenia wizyt, zapytania oraz prowadzona korespondencja.",
+          "Informacje medyczne i dotyczące zdrowia, związane z opieką stomatologiczną i leczeniem.",
+          "Zdjęcia stomatologiczne, zdjęcia rentgenowskie (RTG), wyniki badań oraz cyfrowe skany stomatologiczne.",
+          "Dane zawodowe przekazane przez lekarzy dentystów oraz kliniki partnerskie.",
+          "Informacje techniczne, w tym adres IP, typ urządzenia, rodzaj przeglądarki oraz dane o korzystaniu ze strony internetowej."
+        ],
+        "outro": "Dane te mogą być zbierane bezpośrednio od Państwa, od lekarza dentysty prowadzącego leczenie lub od innego prawnie upoważnionego podmiotu świadczącego usługi."
+      },
+      {
+        "id": "how-we-use-information",
+        "number": "02",
+        "title": "2. W jaki sposób wykorzystujemy Państwa dane",
+        "paragraphs": [
+          "Wykorzystujemy dane osobowe w następujących celach:"
+        ],
+        "items": [
+          "Zarządzanie zgłoszeniami wizyt oraz ich potwierdzanie.",
+          "Udzielanie odpowiedzi na zapytania oraz zapewnianie wsparcia pacjentom i klientom.",
+          "Świadczenie usług z zakresu opieki stomatologicznej oraz stomatologii estetycznej.",
+          "Opracowywanie planów leczenia oraz zapewnianie medycznej opieki pozabiegowej i kontrolnej.",
+          "Świadczenie usług laboratorium protetycznego oraz leczenia przezroczystymi nakładkami ortodontycznymi.",
+          "Komunikacja z pacjentami, lekarzami dentystami oraz klinikami partnerskimi.",
+          "Doskonalenie naszych usług oraz jakości korzystania ze strony internetowej.",
+          "Przesyłanie informacji marketingowych i promocyjnych w przypadku uzyskania wymaganej zgody.",
+          "Wypełnianie obowiązków prawnych i regulacyjnych."
+        ],
+        "outro": "Dane osobowe są przetwarzane na podstawie zgody, zobowiązań umownych lub prawnych bądź innych zgodnych z prawem podstaw dopuszczonych na mocy prawa egipskiego."
+      },
+      {
+        "id": "protection-of-medical-information",
+        "number": "03",
+        "title": "3. Ochrona informacji medycznych",
+        "paragraphs": [
+          "Dokumentacja medyczna oraz informacje o stanie zdrowia są traktowane jako dane osobowe wrażliwe (szczególnej kategorii) i podlegają wymogom poufności.",
+          "Dostęp do takich informacji jest ograniczony wyłącznie do upoważnionego personelu medycznego, technicznego i administracyjnego w zakresie niezbędnym do świadczenia naszych usług.",
+          "Uzyskujemy wyraźną pisemną zgodę na przetwarzanie informacji medycznych tam, gdzie jest to wymagane prawnie, oraz przestrzegamy obowiązujących wymogów licencyjnych i regulacyjnych."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "patient-photographs-and-videos",
+        "number": "04",
+        "title": "4. Zdjęcia i nagrania wideo pacjentów",
+        "paragraphs": [
+          "Nie publikujemy na naszej stronie internetowej, w mediach społecznościowych ani w materiałach reklamowych zdjęć, nagrań wideo, opinii ani zdjęć efektów leczenia przed i po pozwalających na identyfikację pacjenta bez uprzedniego uzyskania jego wyraźnej, konkretnej zgody.",
+          "Pacjenci mogą w każdej chwili wycofać swoją zgodę na dalsze wykorzystywanie tych materiałów zgodnie z obowiązującymi przepisami prawa."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "sharing-personal-information",
+        "number": "05",
+        "title": "5. Udostępnianie danych osobowych",
+        "paragraphs": [
+          "Nie sprzedajemy danych osobowych pacjentów ani użytkowników naszej strony internetowej.",
+          "W razie potrzeby możemy udostępniać dane następującym podmiotom:"
+        ],
+        "items": [
+          "Lekarzom dentystom oraz pracownikom ochrony zdrowia zaangażowanym w udzielanie świadczeń i prowadzenie leczenia.",
+          "Naszym powiązanym klinikom oraz laboratoriom protetycznym.",
+          "Dostawcom usług medycznych, technicznych, hostingowych oraz systemów zarządzania wizytami.",
+          "Organom państwowym i regulacyjnym, gdy wymagają tego przepisy prawa."
+        ],
+        "outro": "Dane są udostępniane wyłącznie w zakresie niezbędnym do realizacji określonego celu oraz zgodnie z obowiązującymi wymogami poufności i ochrony danych osobowych."
+      },
+      {
+        "id": "cookies-and-tracking",
+        "number": "06",
+        "title": "6. Pliki cookie i technologie śledzące",
+        "paragraphs": [
+          "Nasza strona internetowa może wykorzystywać pliki cookie oraz podobne technologie w celu:"
+        ],
+        "items": [
+          "Zapewnienia prawidłowego funkcjonowania strony internetowej.",
+          "Poprawy komfortu przeglądania strony.",
+          "Zapamiętywania preferencji użytkownika oraz ustawień językowych.",
+          "Analizy wydajności i działania strony internetowej.",
+          "Pomiaru skuteczności kampanii reklamowych i marketingowych."
+        ],
+        "outro": "Mogą Państwo zarządzać plikami cookie za pomocą ustawień swojej przeglądarki lub ustawień prywatności dostępnych na naszej stronie internetowej. Korzystanie z plików cookie innych niż niezbędne wymaga uzyskania stosownej zgody zgodnie z obowiązującymi przepisami prawa."
+      },
+      {
+        "id": "third-party-services",
+        "number": "07",
+        "title": "7. Usługi podmiotów zewnętrznych i linki zewnętrzne",
+        "paragraphs": [
+          "Nasza strona internetowa może zawierać odnośniki do usług podmiotów zewnętrznych lub integrować się z nimi, w tym z WhatsApp, Mapami Google (Google Maps), platformami mediów społecznościowych, usługami analitycznymi oraz platformami reklamy cyfrowej.",
+          "Informacje przekazywane przez Państwa bezpośrednio tym platformom podlegają ich własnym politykom prywatności.",
+          "Zalecamy unikanie przesyłania wrażliwych informacji medycznych za pośrednictwem publicznych kanałów komunikacji, chyba że nasz zespół medyczny wskaże Państwu odpowiedni, dedykowany kanał komunikacji."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-security",
+        "number": "08",
+        "title": "8. Bezpieczeństwo danych",
+        "paragraphs": [
+          "Stosujemy odpowiednie środki techniczne i organizacyjne w celu ochrony danych osobowych przed nieuprawnionym dostępem, utratą, zmianą lub bezprawnym ujawnieniem.",
+          "Należy jednak pamiętać, że żadna metoda przesyłania informacji przez Internet nie gwarantuje całkowitego bezpieczeństwa."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-retention",
+        "number": "09",
+        "title": "9. Okres przechowywania danych",
+        "paragraphs": [
+          "Przechowujemy dane osobowe przez okres niezbędny do realizacji celów, dla których zostały zebrane, z uwzględnieniem obowiązujących wymogów prawnych, medycznych i regulacyjnych dotyczących przechowywania dokumentacji."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "international-data-transfers",
+        "number": "10",
+        "title": "10. Międzynarodowe przekazywanie danych",
+        "paragraphs": [
+          "W przypadku gdy świadczenie usług technicznych lub hostingowych wymaga przekazania lub przechowywania danych osobowych poza terytorium Arabskiej Republiki Egiptu, transfer taki podlega obowiązującym wymogom prawnym, zezwoleniom oraz odpowiednim zabezpieczeniom w zakresie ochrony danych."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "childrens-privacy",
+        "number": "11",
+        "title": "11. Ochrona prywatności dzieci",
+        "paragraphs": [
+          "Przetwarzanie danych osobowych i medycznych dzieci podlega obowiązującym wymogom prawnym, w tym uzyskaniu zgody rodzica lub opiekuna prawnego w przypadkach wymaganych przez prawo."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-protection-rights",
+        "number": "12",
+        "title": "12. Państwa prawa w zakresie ochrony danych",
+        "paragraphs": [
+          "Z zastrzeżeniem obowiązujących przepisów prawa przysługuje Państwu prawo do:"
+        ],
+        "items": [
+          "Uzyskania informacji o swoich danych osobowych oraz dostępu do nich.",
+          "Żądania sprostowania lub aktualizacji swoich danych.",
+          "Żądania usunięcia danych osobowych w przypadkach dopuszczonych przez prawo.",
+          "Ograniczenia przetwarzania danych lub wniesienia sprzeciwu wobec ich przetwarzania zgodnie z przepisami prawa.",
+          "Wycofania uprzednio udzielonej zgody.",
+          "Rezygnacji z otrzymywania komunikatów marketingowych i promocyjnych.",
+          "Otrzymania powiadomienia o naruszeniach ochrony danych osobowych zgodnie z wymogami prawa.",
+          "Złożenia skargi do Egipskiego Centrum Ochrony Danych Osobowych (Egyptian Personal Data Protection Center)."
+        ],
+        "outro": ""
+      },
+      {
+        "id": "changes-to-policy",
+        "number": "13",
+        "title": "13. Zmiany niniejszej Polityki prywatności",
+        "paragraphs": [
+          "Możemy okresowo aktualizować niniejszą Politykę prywatności, aby odzwierciedlić zmiany w naszych usługach, praktykach przetwarzania danych lub wymogach prawnych.",
+          "Zaktualizowana wersja zostanie opublikowana na tej stronie wraz z datą ostatniej aktualizacji."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "contact-us",
+        "number": "14",
+        "title": "14. Kontakt z nami",
+        "paragraphs": [
+          "W przypadku jakichkolwiek pytań dotyczących niniejszej Polityki prywatności lub chęci skorzystania z praw przysługujących Państwu w zakresie ochrony danych osobowych prosimy o kontakt:",
+          "Magnificent Smile Group"
+        ],
+        "items": [
+          "Strona internetowa: www.magnificentsmilegroup.com",
+          "Placówka Sheikh Zayed: +20 111 415 9449",
+          "Placówka Hurghada: +20 112 220 8262",
+          "Placówka Giza: +20 112 433 6636",
+          "Inspektor Ochrony Danych: info@magnificentsmilegroup.com"
+        ],
+        "outro": ""
+      }
+    ]
   }
 }

@@ -1239,5 +1239,213 @@
     "expertOversight": "Direkte fachliche Leitung garantiert 0,01 mm Mikropräzision beim CAD/CAM-Fräsen und eine natürliche, vitale Ästhetik.",
     "exploreLabCta": "Dentallabor entdecken",
     "forDentistsCta": "Für Zahnärzte & Mediziner"
+  },
+  "privacyPolicy": {
+    "badge": "RECHTLICHES & DATENSCHUTZ",
+    "title": "Datenschutzerklärung",
+    "lastUpdated": "Zuletzt aktualisiert: 16. Dezember 2026",
+    "intro1": "Magnificent Smile Group verpflichtet sich zum Schutz der Privatsphäre seiner Website-Besucher, Patienten, Kunden und Fachpartner sowie zur Wahrung der Vertraulichkeit ihrer personenbezogenen und medizinischen Daten.",
+    "intro2": "Diese Datenschutzerklärung erläutert, wie wir Ihre personenbezogenen Daten erheben, verwenden und schützen, wenn Sie www.magnificentsmilegroup.com besuchen, mit uns kommunizieren oder unsere Leistungen in Anspruch nehmen.",
+    "quickNavTitle": "Inhalt der Datenschutzerklärung",
+    "heroCardTitle": "Vertraulichkeit medizinischer und personenbezogener Daten",
+    "heroCardDesc": "Ihre personenbezogenen und medizinischen Daten sind durch strenge ärztliche Schweigepflicht sowie gemäß den geltenden ägyptischen Datenschutzgesetzen geschützt.",
+    "contactBtn": "Unsere Kliniken kontaktieren",
+    "sections": [
+      {
+        "id": "information-we-collect",
+        "number": "01",
+        "title": "1. Welche Daten wir erheben",
+        "paragraphs": [
+          "Wir können folgende Daten erheben:"
+        ],
+        "items": [
+          "Vollständiger Name.",
+          "Telefonnummer und E-Mail-Adresse.",
+          "Wohnort und Wohnsitzland.",
+          "Bevorzugter Klinikstandort und gewünschte Behandlung.",
+          "Terminanfragen, allgemeine Anfragen und Korrespondenz.",
+          "Medizinische und gesundheitsbezogene Daten im Zusammenhang mit zahnmedizinischer Versorgung und Behandlungen.",
+          "Zahnmedizinische Fotografien, Röntgenaufnahmen, Befunde und digitale Zahnscans.",
+          "Berufliche Angaben von Zahnärzten und Partnerkliniken.",
+          "Technische Daten, einschließlich IP-Adresse, Gerätetyp, Browsertyp und Informationen zur Website-Nutzung."
+        ],
+        "outro": "Diese Daten können direkt von Ihnen, von Ihrem behandelnden Zahnarzt oder von einem anderen gesetzlich befugten Leistungserbringer erhoben werden."
+      },
+      {
+        "id": "how-we-use-information",
+        "number": "02",
+        "title": "2. Wie wir Ihre Daten verwenden",
+        "paragraphs": [
+          "Wir verwenden personenbezogene Daten zu folgenden Zwecken:"
+        ],
+        "items": [
+          "Verwaltung und Bestätigung von Terminanfragen.",
+          "Beantwortung von Anfragen und Bereitstellung von Patienten- und Kundenservice.",
+          "Erbringung zahnmedizinischer und ästhetisch-zahnmedizinischer Leistungen.",
+          "Erstellung von Behandlungsplänen und medizinische Nachsorge.",
+          "Erbringung von Dentallabor-Leistungen sowie Leistungen im Bereich transparenter Aligner.",
+          "Kommunikation mit Patienten, Zahnärzten und Partnerkliniken.",
+          "Verbesserung unserer Leistungen und des Website-Erlebnisses.",
+          "Versand von Werbemitteilungen, sofern die erforderliche Einwilligung erteilt wurde.",
+          "Erfüllung gesetzlicher und regulatorischer Verpflichtungen."
+        ],
+        "outro": "Die Verarbeitung personenbezogener Daten erfolgt auf Grundlage einer Einwilligung, zur Erfüllung vertraglicher oder gesetzlicher Verpflichtungen oder auf einer anderen nach ägyptischem Recht zulässigen Rechtsgrundlage."
+      },
+      {
+        "id": "protection-of-medical-information",
+        "number": "03",
+        "title": "3. Schutz medizinischer Daten",
+        "paragraphs": [
+          "Patientenakten und Gesundheitsdaten werden als besonders schützenswerte personenbezogene Daten behandelt und unterliegen strengen Vertraulichkeitspflichten.",
+          "Der Zugriff auf diese Daten ist auf befugtes medizinisches, technisches und administratives Personal beschränkt, soweit dies für die Erbringung unserer Leistungen erforderlich ist.",
+          "Sofern gesetzlich vorgeschrieben, holen wir für die Verarbeitung medizinischer Daten eine ausdrückliche schriftliche Einwilligung ein und halten alle geltenden Zulassungs- und Aufsichtsvorschriften ein."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "patient-photographs-and-videos",
+        "number": "04",
+        "title": "4. Patientenfotografien und -videos",
+        "paragraphs": [
+          "Wir veröffentlichen keine identifizierbaren Patientenfotografien, Videos, Erfahrungsberichte oder Vorher-Nachher-Aufnahmen auf unserer Website, in sozialen Medien oder in Werbematerialien ohne die vorherige, ausdrückliche und zweckgebundene Einwilligung des Patienten.",
+          "Patienten können ihre Einwilligung zur künftigen Verwendung dieser Materialien gemäß geltendem Recht jederzeit widerrufen."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "sharing-personal-information",
+        "number": "05",
+        "title": "5. Weitergabe personenbezogener Daten",
+        "paragraphs": [
+          "Wir verkaufen keine personenbezogenen Daten von Patienten oder Website-Nutzern.",
+          "Soweit erforderlich, können wir Daten weitergeben an:"
+        ],
+        "items": [
+          "Zahnärzte und medizinisches Fachpersonal, die an der Behandlung beteiligt sind.",
+          "Unsere angeschlossenen Kliniken und Dentallabore.",
+          "Dienstleister für medizinische, technische, Hosting- und Terminverwaltungsaufgaben.",
+          "Staatliche und regulatorische Behörden, soweit dies gesetzlich vorgeschrieben ist."
+        ],
+        "outro": "Eine Weitergabe erfolgt ausschließlich im für den jeweiligen Zweck erforderlichen Umfang und unter Einhaltung der geltenden Vertraulichkeits- und Datenschutzvorschriften."
+      },
+      {
+        "id": "cookies-and-tracking",
+        "number": "06",
+        "title": "6. Cookies und Tracking-Technologien",
+        "paragraphs": [
+          "Unsere Website kann Cookies und ähnliche Technologien verwenden, um:"
+        ],
+        "items": [
+          "die ordnungsgemäße Funktionalität der Website sicherzustellen.",
+          "das Nutzungserlebnis beim Surfen zu verbessern.",
+          "Benutzereinstellungen und Spracheinstellungen zu speichern.",
+          "die Leistung der Website zu analysieren.",
+          "die Wirksamkeit von Werbe- und Marketingkampagnen zu messen."
+        ],
+        "outro": "Sie können Cookies über Ihre Browsereinstellungen oder die auf unserer Website verfügbaren Datenschutzeinstellungen verwalten. Nicht unbedingt erforderliche Cookies unterliegen den nach geltendem Recht erforderlichen Einwilligungsanforderungen."
+      },
+      {
+        "id": "third-party-services",
+        "number": "07",
+        "title": "7. Dienste von Drittanbietern und externe Links",
+        "paragraphs": [
+          "Unsere Website kann Links zu Diensten von Drittanbietern enthalten oder solche einbinden, darunter WhatsApp, Google Maps, Social-Media-Plattformen, Analysedienste und digitale Werbeplattformen.",
+          "Daten, die Sie diesen Plattformen direkt zur Verfügung stellen, unterliegen den jeweiligen Datenschutzrichtlinien dieser Anbieter.",
+          "Wir empfehlen, keine sensiblen medizinischen Informationen über öffentliche Kommunikationskanäle zu übermitteln, sofern Sie nicht von unserem medizinischen Team angewiesen wurden, einen geeigneten, hierfür vorgesehenen Kanal zu nutzen."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-security",
+        "number": "08",
+        "title": "8. Datensicherheit",
+        "paragraphs": [
+          "Wir ergreifen geeignete technische und organisatorische Maßnahmen, um personenbezogene Daten vor unbefugtem Zugriff, Verlust, Veränderung oder unrechtmäßiger Offenlegung zu schützen.",
+          "Dennoch kann keine Methode der Datenübertragung über das Internet eine vollständige Sicherheit gewährleisten."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-retention",
+        "number": "09",
+        "title": "9. Datenspeicherung und Aufbewahrungsfristen",
+        "paragraphs": [
+          "Wir speichern personenbezogene Daten nur so lange, wie es zur Erfüllung der Zwecke, für die sie erhoben wurden, erforderlich ist, unter Berücksichtigung der geltenden gesetzlichen, medizinischen und aufsichtsrechtlichen Aufbewahrungspflichten."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "international-data-transfers",
+        "number": "10",
+        "title": "10. Internationale Datenübermittlungen",
+        "paragraphs": [
+          "Sofern technische oder Hosting-Dienste eine Übermittlung oder Speicherung personenbezogener Daten außerhalb der Arabischen Republik Ägypten erfordern, unterliegen solche Übermittlungen den geltenden gesetzlichen Anforderungen, Genehmigungen sowie angemessenen Datenschutzgarantien."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "childrens-privacy",
+        "number": "11",
+        "title": "11. Datenschutz bei Kindern",
+        "paragraphs": [
+          "Die Verarbeitung personenbezogener und medizinischer Daten von Kindern unterliegt den geltenden gesetzlichen Bestimmungen, einschließlich der Einholung der Einwilligung eines Elternteils oder gesetzlichen Vormunds, soweit erforderlich."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-protection-rights",
+        "number": "12",
+        "title": "12. Ihre Datenschutzrechte",
+        "paragraphs": [
+          "Vorbehaltlich der geltenden gesetzlichen Bestimmungen haben Sie das Recht:"
+        ],
+        "items": [
+          "Auskunft über Ihre personenbezogenen Daten zu verlangen und Zugang zu diesen zu erhalten.",
+          "die Berichtigung oder Aktualisierung Ihrer Daten zu verlangen.",
+          "die Löschung personenbezogener Daten zu verlangen, soweit dies gesetzlich zulässig ist.",
+          "die Datenverarbeitung nach Maßgabe der Gesetze einzuschränken oder ihr zu widersprechen.",
+          "eine zuvor erteilte Einwilligung zu widerrufen.",
+          "sich von Werbemitteilungen abzumelden.",
+          "über Verletzungen des Schutzes personenbezogener Daten gemäß den gesetzlichen Vorgaben benachrichtigt zu werden.",
+          "eine Beschwerde beim ägyptischen Zentrum für den Schutz personenbezogener Daten (Egyptian Personal Data Protection Center) einzureichen."
+        ],
+        "outro": ""
+      },
+      {
+        "id": "changes-to-policy",
+        "number": "13",
+        "title": "13. Änderungen dieser Datenschutzerklärung",
+        "paragraphs": [
+          "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren, um Änderungen unserer Leistungen, unserer Datenverarbeitungspraktiken oder gesetzlicher Anforderungen Rechnung zu tragen.",
+          "Die aktualisierte Fassung wird auf dieser Seite zusammen mit dem Datum der letzten Überarbeitung veröffentlicht."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "contact-us",
+        "number": "14",
+        "title": "14. Kontakt",
+        "paragraphs": [
+          "Wenn Sie Fragen zu dieser Datenschutzerklärung haben oder Ihre Rechte zum Schutz personenbezogener Daten ausüben möchten, kontaktieren Sie uns bitte:",
+          "Magnificent Smile Group"
+        ],
+        "items": [
+          "Website: www.magnificentsmilegroup.com",
+          "Standort Sheikh Zayed: +20 111 415 9449",
+          "Standort Hurghada: +20 112 220 8262",
+          "Standort Gizeh: +20 112 433 6636",
+          "Datenschutzbeauftragter: info@magnificentsmilegroup.com"
+        ],
+        "outro": ""
+      }
+    ]
   }
 }

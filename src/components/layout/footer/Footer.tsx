@@ -102,18 +102,18 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar: Legal & Quick Links */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#FDFBF7]/60 font-body">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-ivory/60 font-body">
           <p>{t("legal")}</p>
           <div className="flex items-center gap-6">
-            <Link href={`/${locale}/clinics`} className="hover:text-[#DFBF57] transition-colors">
+            <Link href={`/${locale}/clinics`} className="hover:text-gold-bright transition-colors">
               {t("links.clinics")}
             </Link>
-            <Link href={`/${locale}/for-dentists`} className="hover:text-[#DFBF57] transition-colors">
+            <Link href={`/${locale}/for-dentists`} className="hover:text-gold-bright transition-colors">
               {t("links.forDentists")}
             </Link>
-            {/* <Link href={`/${locale}/privacy-policy`} className="hover:text-[#DFBF57] transition-colors">
+            <Link href={`/${locale}/privacy-policy`} className="hover:text-gold-bright transition-colors">
               {t("links.privacy")}
-            </Link> */}
+            </Link>
           </div>
         </div>
 

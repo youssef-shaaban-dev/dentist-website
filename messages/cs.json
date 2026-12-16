@@ -1239,5 +1239,213 @@
     "expertOversight": "Přímý odborný dohled zajišťující mikropřesné frézování 0,01 mm CAD/CAM a přirozenou vitální estetiku.",
     "exploreLabCta": "Prozkoumat zubní laboratoř",
     "forDentistsCta": "Pro zubní lékaře a doktory"
+  },
+  "privacyPolicy": {
+    "badge": "PRÁVNÍ INFORMACE A OCHRANA ÚDAJŮ",
+    "title": "Zásady ochrany osobních údajů",
+    "lastUpdated": "Poslední aktualizace: 16. prosince 2026",
+    "intro1": "Magnificent Smile Group se zavazuje chránit soukromí návštěvníků svých webových stránek, pacientů, klientů a odborných partnerů a zachovávat důvěrnost jejich osobních a zdravotních údajů.",
+    "intro2": "Tyto zásady ochrany osobních údajů vysvětlují, jak shromažďujeme, používáme a chráníme vaše osobní údaje, když navštívíte stránky www.magnificentsmilegroup.com, komunikujete s námi nebo využíváte naše služby.",
+    "quickNavTitle": "Obsah zásad",
+    "heroCardTitle": "Důvěrnost zdravotních a osobních údajů",
+    "heroCardDesc": "Vaše osobní a zdravotní údaje jsou chráněny přísnou lékařskou mlčenlivostí a platnými egyptskými zákony na ochranu osobních údajů.",
+    "contactBtn": "Kontaktujte naše kliniky",
+    "sections": [
+      {
+        "id": "information-we-collect",
+        "number": "01",
+        "title": "1. Údaje, které shromažďujeme",
+        "paragraphs": [
+          "Můžeme shromažďovat následující údaje:"
+        ],
+        "items": [
+          "Celé jméno.",
+          "Telefonní číslo a e-mailová adresa.",
+          "Město a země pobytu.",
+          "Preferovaná pobočka kliniky a požadované ošetření.",
+          "Žádosti o termín návštěvy, dotazy a související komunikace.",
+          "Zdravotní a lékařské údaje týkající se stomatologické péče a ošetření.",
+          "Dentální fotografie, rentgenové snímky, vyšetření a digitální dentální skeny.",
+          "Odborné údaje poskytnuté zubními lékaři a partnerskými klinikami.",
+          "Technické údaje, včetně IP adresy, typu zařízení, typu prohlížeče a informací o používání webových stránek."
+        ],
+        "outro": "Tyto údaje mohou být získány přímo od vás, od vašeho ošetřujícího zubního lékaře nebo od jiného zákonem oprávněného poskytovatele služeb."
+      },
+      {
+        "id": "how-we-use-information",
+        "number": "02",
+        "title": "2. Jak vaše údaje používáme",
+        "paragraphs": [
+          "Osobní údaje používáme k následujícím účelům:"
+        ],
+        "items": [
+          "Správa a potvrzování žádostí o termíny návštěv.",
+          "Vyřizování dotazů a poskytování klientské podpory.",
+          "Poskytování stomatologické péče a služeb estetické stomatologie.",
+          "Sestavování léčebných plánů a zajišťování následné lékařské péče.",
+          "Poskytování služeb zubní laboratoře a průhledných rovnátek.",
+          "Komunikace s pacienty, zubními lékaři a partnerskými klinikami.",
+          "Zlepšování našich služeb a uživatelského zážitku na webových stránkách.",
+          "Zasílání propagačních sdělení v případech, kdy byl udělen požadovaný souhlas.",
+          "Plnění zákonných a regulatorních povinností."
+        ],
+        "outro": "Osobní údaje jsou zpracovávány na základě souhlasu, smluvních či zákonných povinností nebo jiných právních důvodů přípustných podle egyptského práva."
+      },
+      {
+        "id": "protection-of-medical-information",
+        "number": "03",
+        "title": "3. Ochrana zdravotních údajů",
+        "paragraphs": [
+          "Zdravotnická dokumentace a údaje o zdravotním stavu jsou považovány za citlivé osobní údaje a podléhají přísným požadavkům na mlčenlivost.",
+          "Přístup k těmto údajům je omezen na oprávněné zdravotnické, technické a administrativní pracovníky v rozsahu nezbytném pro poskytování našich služeb.",
+          "Tam, kde to vyžadují právní předpisy, získáváme ke zpracování zdravotních údajů výslovný písemný souhlas a dodržujeme platné licenční a regulatorní požadavky."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "patient-photographs-and-videos",
+        "number": "04",
+        "title": "4. Fotografie a videa pacientů",
+        "paragraphs": [
+          "Na našich webových stránkách, sociálních sítích ani v reklamních materiálech nezveřejňujeme identifikovatelné fotografie pacientů, videa, reference ani snímky před ošetřením a po něm bez získání předchozího, výslovného a konkrétního souhlasu pacienta.",
+          "Pacienti mohou svůj souhlas s budoucím použitím těchto materiálů odvolat v souladu s platnými právními předpisy."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "sharing-personal-information",
+        "number": "05",
+        "title": "5. Sdílení osobních údajů",
+        "paragraphs": [
+          "Osobní údaje pacientů ani uživatelů webových stránek neprodáváme.",
+          "Údaje můžeme v nezbytných případech sdílet s těmito subjekty:"
+        ],
+        "items": [
+          "Zubní lékaři a zdravotničtí pracovníci podílející se na poskytování léčby.",
+          "Naše přidružené kliniky a zubní laboratoře.",
+          "Poskytovatelé zdravotnických, technických, hostingových služeb a služeb pro správu objednávek.",
+          "Státní a regulatorní orgány, pokud to vyžaduje zákon."
+        ],
+        "outro": "Údaje jsou sdíleny pouze v rozsahu nezbytném pro stanovený účel a v souladu s platnými požadavky na důvěrnost a ochranu osobních údajů."
+      },
+      {
+        "id": "cookies-and-tracking",
+        "number": "06",
+        "title": "6. Soubory cookie a sledovací technologie",
+        "paragraphs": [
+          "Naše webové stránky mohou používat soubory cookie a obdobné technologie k těmto účelům:"
+        ],
+        "items": [
+          "Zajištění správné funkčnosti webových stránek.",
+          "Zlepšení uživatelského zážitku při prohlížení webu.",
+          "Zapamatování uživatelských předvoleb a jazykového nastavení.",
+          "Analýza výkonu webových stránek.",
+          "Měření účinnosti reklamních a marketingových kampaní."
+        ],
+        "outro": "Soubory cookie můžete spravovat prostřednictvím nastavení svého prohlížeče nebo v nastavení ochrany soukromí dostupném na našich webových stránkách. Nepovinné soubory cookie podléhají požadavkům na souhlas podle platných právních předpisů."
+      },
+      {
+        "id": "third-party-services",
+        "number": "07",
+        "title": "7. Služby třetích stran a externí odkazy",
+        "paragraphs": [
+          "Naše webové stránky mohou obsahovat odkazy na služby třetích stran nebo s nimi být integrovány, včetně služeb WhatsApp, Google Maps, sociálních sítí, analytických služeb a platforem digitální reklamy.",
+          "Údaje, které těmto platformám poskytnete přímo, se řídí jejich vlastními zásadami ochrany osobních údajů.",
+          "Doporučujeme vyhýbat se zasílání citlivých zdravotních údajů prostřednictvím veřejných komunikačních kanálů, pokud vás náš lékařský tým nevyzve k použití příslušného určeného kanálu."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-security",
+        "number": "08",
+        "title": "8. Zabezpečení údajů",
+        "paragraphs": [
+          "Přijímáme vhodná technická a organizační opatření na ochranu osobních údajů před neoprávněným přístupem, ztrátou, pozměněním nebo neoprávněným zpřístupněním.",
+          "Žádný způsob přenosu informací přes internet však nelze zaručit jako zcela bezpečný."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-retention",
+        "number": "09",
+        "title": "9. Uchovávání údajů",
+        "paragraphs": [
+          "Osobní údaje uchováváme po dobu nezbytnou ke splnění účelů, pro které byly shromážděny, s přihlédnutím k platným zákonným, zdravotnickým a regulatorním povinnostem týkajícím se vedení záznamů."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "international-data-transfers",
+        "number": "10",
+        "title": "10. Mezinárodní předávání údajů",
+        "paragraphs": [
+          "Pokud technické nebo hostingové služby vyžadují předání či uložení osobních údajů mimo Egyptskou arabskou republiku, podléhá takové předání platným zákonným požadavkům, povolením a odpovídajícím zárukám ochrany údajů."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "childrens-privacy",
+        "number": "11",
+        "title": "11. Ochrana soukromí dětí",
+        "paragraphs": [
+          "Zpracování osobních a zdravotních údajů dětí podléhá platným zákonným požadavkům, včetně získání souhlasu rodiče nebo zákonného zástupce v případech, kdy to zákon vyžaduje."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-protection-rights",
+        "number": "12",
+        "title": "12. Vaše práva v oblasti ochrany údajů",
+        "paragraphs": [
+          "V rozsahu stanoveném platnými právními předpisy máte právo:"
+        ],
+        "items": [
+          "Být informováni o svých osobních údajích a mít k nim přístup.",
+          "Požádat o opravu nebo aktualizaci svých údajů.",
+          "Požádat o výmaz osobních údajů v případech, kdy to zákon umožňuje.",
+          "Omezit zpracování údajů nebo vznést proti němu námitku v souladu se zákonem.",
+          "Odvolat dříve udělený souhlas.",
+          "Odhlásit se z odběru propagačních sdělení.",
+          "Být informováni o případech porušení zabezpečení osobních údajů v souladu se zákonem.",
+          "Podat stížnost u Egyptského centra pro ochranu osobních údajů (Egyptian Personal Data Protection Center)."
+        ],
+        "outro": ""
+      },
+      {
+        "id": "changes-to-policy",
+        "number": "13",
+        "title": "13. Změny těchto zásad ochrany osobních údajů",
+        "paragraphs": [
+          "Tyto zásady ochrany osobních údajů můžeme čas od času aktualizovat tak, aby odrážely změny našich služeb, postupů zpracování údajů nebo právních požadavků.",
+          "Aktualizovaná verze bude zveřejněna na této stránce spolu s datem poslední revize."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "contact-us",
+        "number": "14",
+        "title": "14. Kontaktujte nás",
+        "paragraphs": [
+          "Máte-li jakékoli dotazy k těmto zásadám ochrany osobních údajů nebo si přejete uplatnit svá práva v oblasti ochrany osobních údajů, kontaktujte nás:",
+          "Magnificent Smile Group"
+        ],
+        "items": [
+          "Webové stránky: www.magnificentsmilegroup.com",
+          "Pobočka Sheikh Zayed: +20 111 415 9449",
+          "Pobočka Hurghada: +20 112 220 8262",
+          "Pobočka Gíza: +20 112 433 6636",
+          "Pověřenec pro ochranu osobních údajů: info@magnificentsmilegroup.com"
+        ],
+        "outro": ""
+      }
+    ]
   }
 }

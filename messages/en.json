@@ -1239,5 +1239,213 @@
     "expertOversight": "Direct expert oversight ensuring 0.01mm micro-precision CAD/CAM milling and natural vital aesthetics.",
     "exploreLabCta": "Explore Dental Laboratory",
     "forDentistsCta": "For Dentists & Doctors"
+  },
+  "privacyPolicy": {
+    "badge": "LEGAL & DATA PROTECTION",
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: December 16, 2026",
+    "intro1": "Magnificent Smile Group is committed to protecting the privacy of its website visitors, patients, customers, and professional partners, and maintaining the confidentiality of their personal and medical information.",
+    "intro2": "This Privacy Policy explains how we collect, use, and protect your personal information when you visit www.magnificentsmilegroup.com, communicate with us, or use our services.",
+    "quickNavTitle": "Policy Contents",
+    "heroCardTitle": "Medical & Personal Data Confidentiality",
+    "heroCardDesc": "Your personal and medical information is protected under strict clinical confidentiality and applicable Egyptian data protection laws.",
+    "contactBtn": "Contact Our Clinics",
+    "sections": [
+      {
+        "id": "information-we-collect",
+        "number": "01",
+        "title": "1. Information We Collect",
+        "paragraphs": [
+          "We may collect the following information:"
+        ],
+        "items": [
+          "Full name.",
+          "Phone number and email address.",
+          "City and country of residence.",
+          "Preferred clinic branch and requested treatment.",
+          "Appointment requests, enquiries, and communications.",
+          "Medical and health information related to dental care and treatments.",
+          "Dental photographs, X-rays, examinations, and digital dental scans.",
+          "Professional information provided by dentists and partner clinics.",
+          "Technical information, including IP address, device type, browser type, and website usage information."
+        ],
+        "outro": "This information may be collected directly from you, your treating dentist, or another legally authorised service provider."
+      },
+      {
+        "id": "how-we-use-information",
+        "number": "02",
+        "title": "2. How We Use Your Information",
+        "paragraphs": [
+          "We use personal information for the following purposes:"
+        ],
+        "items": [
+          "Managing and confirming appointment requests.",
+          "Responding to enquiries and providing customer support.",
+          "Delivering dental care and cosmetic dentistry services.",
+          "Developing treatment plans and providing medical follow-up.",
+          "Providing dental laboratory and clear aligner services.",
+          "Communicating with patients, dentists, and partner clinics.",
+          "Improving our services and website experience.",
+          "Sending promotional communications where the required consent has been obtained.",
+          "Complying with legal and regulatory obligations."
+        ],
+        "outro": "Personal data is processed based on consent, contractual or legal obligations, or other lawful grounds permitted under Egyptian law."
+      },
+      {
+        "id": "protection-of-medical-information",
+        "number": "03",
+        "title": "3. Protection of Medical Information",
+        "paragraphs": [
+          "Medical records and health information are treated as sensitive personal data and are subject to confidentiality requirements.",
+          "Access to such information is limited to authorised medical, technical, and administrative personnel to the extent necessary for delivering our services.",
+          "We obtain explicit written consent for processing medical information where legally required and comply with applicable licensing and regulatory requirements."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "patient-photographs-and-videos",
+        "number": "04",
+        "title": "4. Patient Photographs and Videos",
+        "paragraphs": [
+          "We do not publish identifiable patient photographs, videos, testimonials, or before-and-after treatment images on our website, social media platforms, or advertising materials without obtaining the patient's prior, explicit, and specific consent.",
+          "Patients may withdraw their consent for future use of these materials in accordance with applicable law."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "sharing-personal-information",
+        "number": "05",
+        "title": "5. Sharing Personal Information",
+        "paragraphs": [
+          "We do not sell the personal information of patients or website users.",
+          "We may share information, where necessary, with:"
+        ],
+        "items": [
+          "Dentists and healthcare professionals involved in providing treatment.",
+          "Our affiliated clinics and dental laboratories.",
+          "Medical, technical, hosting, and appointment management service providers.",
+          "Governmental and regulatory authorities where required by law."
+        ],
+        "outro": "Information is shared only to the extent necessary for the specified purpose and in accordance with applicable confidentiality and data protection requirements."
+      },
+      {
+        "id": "cookies-and-tracking",
+        "number": "06",
+        "title": "6. Cookies and Tracking Technologies",
+        "paragraphs": [
+          "Our website may use cookies and similar technologies to:"
+        ],
+        "items": [
+          "Ensure proper website functionality.",
+          "Improve the browsing experience.",
+          "Remember user preferences and language settings.",
+          "Analyse website performance.",
+          "Measure the effectiveness of advertising and marketing campaigns."
+        ],
+        "outro": "You may manage cookies through your browser settings or the privacy settings available on our website. Non-essential cookies are subject to the necessary consent requirements under applicable law."
+      },
+      {
+        "id": "third-party-services",
+        "number": "07",
+        "title": "7. Third-Party Services and External Links",
+        "paragraphs": [
+          "Our website may contain links to or integrate with third-party services, including WhatsApp, Google Maps, social media platforms, analytics services, and digital advertising platforms.",
+          "Information you provide directly to these platforms is subject to their respective privacy policies.",
+          "We recommend avoiding the transmission of sensitive medical information through public communication channels unless instructed by our medical team to use an appropriate designated channel."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-security",
+        "number": "08",
+        "title": "8. Data Security",
+        "paragraphs": [
+          "We take appropriate technical and organisational measures to protect personal information against unauthorised access, loss, alteration, or unlawful disclosure.",
+          "However, no method of transmitting information over the internet can be guaranteed to be completely secure."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-retention",
+        "number": "09",
+        "title": "9. Data Retention",
+        "paragraphs": [
+          "We retain personal information for as long as necessary to fulfil the purposes for which it was collected, taking into account applicable legal, medical, and regulatory record-keeping obligations."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "international-data-transfers",
+        "number": "10",
+        "title": "10. International Data Transfers",
+        "paragraphs": [
+          "Where technical or hosting services require personal data to be transferred or stored outside the Arab Republic of Egypt, such transfers are subject to applicable legal requirements, authorisations, and appropriate data protection safeguards."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "childrens-privacy",
+        "number": "11",
+        "title": "11. Children's Privacy",
+        "paragraphs": [
+          "The processing of children's personal and medical information is subject to applicable legal requirements, including obtaining consent from a parent or legal guardian where required."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "data-protection-rights",
+        "number": "12",
+        "title": "12. Your Data Protection Rights",
+        "paragraphs": [
+          "Subject to applicable law, you have the right to:"
+        ],
+        "items": [
+          "Be informed about and access your personal information.",
+          "Request correction or updating of your information.",
+          "Request deletion of personal information where legally permitted.",
+          "Restrict or object to data processing in accordance with the law.",
+          "Withdraw previously granted consent.",
+          "Unsubscribe from promotional communications.",
+          "Be notified of personal data breaches as required by law.",
+          "Lodge a complaint with the Egyptian Personal Data Protection Center."
+        ],
+        "outro": ""
+      },
+      {
+        "id": "changes-to-policy",
+        "number": "13",
+        "title": "13. Changes to This Privacy Policy",
+        "paragraphs": [
+          "We may update this Privacy Policy from time to time to reflect changes in our services, data processing practices, or legal requirements.",
+          "The updated version will be published on this page, together with the date of the most recent revision."
+        ],
+        "items": [],
+        "outro": ""
+      },
+      {
+        "id": "contact-us",
+        "number": "14",
+        "title": "14. Contact Us",
+        "paragraphs": [
+          "If you have any questions regarding this Privacy Policy or wish to exercise your personal data protection rights, please contact us:",
+          "Magnificent Smile Group"
+        ],
+        "items": [
+          "Website: www.magnificentsmilegroup.com",
+          "Sheikh Zayed Branch: +20 111 415 9449",
+          "Hurghada Branch: +20 112 220 8262",
+          "Giza Branch: +20 112 433 6636",
+          "Data Protection Officer: info@magnificentsmilegroup.com"
+        ],
+        "outro": ""
+      }
+    ]
   }
 }
