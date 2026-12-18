@@ -946,7 +946,9 @@
     "closingDentistDesc": "تصنيع تقويم شفاف مخصص لعيادتك مع تخطيط رقمي معتمد.",
     "badgeTitle": "تقويم ماغنيفيسنت الشفاف",
     "100PercentClear": "شفاف ١٠٠٪",
-    "exploreSystem": "استكشف النظام"
+    "exploreSystem": "استكشف النظام",
+    "forPatientsBadge": "للمرضى",
+    "forDentistsBadge": "لأطباء الأسنان"
   },
   "labPage": {
     "brandName": "Magnificent Smile Dental Lab",
@@ -1091,7 +1093,8 @@
       ],
       "reviewNotice": "يتم الرد على استفسارات الأطباء ومناقشة تفاصيل الحالات خلال ساعات العمل عبر الإدارة الفنية للمعمل.",
       "badge": "استفسارات الأطباء B2B"
-    }
+    },
+    "loadingForm": "جارٍ تحميل نموذج الاستفسار..."
   },
   "heritagePage": {
     "hero": {

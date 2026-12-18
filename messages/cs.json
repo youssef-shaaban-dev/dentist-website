@@ -946,7 +946,9 @@
     "closingDentistDesc": "Zakázková výroba průhledných rovnátek navržená pro vaši ordinaci s certifikovaným digitálním plánováním.",
     "badgeTitle": "THE MAGNIFICENT ALIGNERS",
     "100PercentClear": "100% průhledné",
-    "exploreSystem": "Prozkoumat systém"
+    "exploreSystem": "Prozkoumat systém",
+    "forPatientsBadge": "PRO PACIENTY",
+    "forDentistsBadge": "PRO ZUBNÍ LÉKAŘE"
   },
   "labPage": {
     "brandName": "Zubní laboratoř Magnificent Smile",
@@ -1091,7 +1093,8 @@
       ],
       "reviewNotice": "Poptávky lékařů a podrobnosti případů jsou naším technickým týmem posuzovány obratem během ordinačních hodin.",
       "badge": "B2B KLINICKÁ POPTÁVKA"
-    }
+    },
+    "loadingForm": "Načítání poptávkového formuláře..."
   },
   "heritagePage": {
     "hero": {

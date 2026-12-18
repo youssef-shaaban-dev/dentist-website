@@ -946,7 +946,9 @@
     "closingDentistDesc": "Индивидуальное производство прозрачных элайнеров для вашей клиники с сертифицированным цифровым планированием.",
     "badgeTitle": "ЭЛАЙНЕРЫ MAGNIFICENT",
     "100PercentClear": "100% Прозрачные",
-    "exploreSystem": "Изучить Систему"
+    "exploreSystem": "Изучить Систему",
+    "forPatientsBadge": "ДЛЯ ПАЦИЕНТОВ",
+    "forDentistsBadge": "ДЛЯ СТОМАТОЛОГОВ"
   },
   "labPage": {
     "brandName": "Magnificent Smile Dental Lab",
@@ -1091,7 +1093,8 @@
       ],
       "reviewNotice": "Запросы врачей и детали случаев оперативно рассматриваются нашей технической командой в рабочие часы.",
       "badge": "КЛИНИЧЕСКИЙ B2B-ЗАПРОС"
-    }
+    },
+    "loadingForm": "Загрузка формы запроса..."
   },
   "heritagePage": {
     "hero": {

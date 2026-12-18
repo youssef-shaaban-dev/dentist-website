@@ -21,7 +21,7 @@ export function AlignersClosingSection() {
           <div>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white text-[10px] font-mono text-[#955904] border border-[#C8A232]/40 mb-3">
               <Smile className="w-3.5 h-3.5" />
-              <span>FOR PATIENTS</span>
+              <span>{t("forPatientsBadge")}</span>
             </div>
             <h3 className="text-xl sm:text-2xl font-bold font-display text-[#0F266A] mb-3">
               {t("closingTitle")}
@@ -45,7 +45,7 @@ export function AlignersClosingSection() {
           <div>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-[10px] font-mono text-[#DFBF57] border border-[#DFBF57]/30 mb-3">
               <Stethoscope className="w-3.5 h-3.5" />
-              <span>FOR DENTAL PROFESSIONALS</span>
+              <span>{t("forDentistsBadge")}</span>
             </div>
             <h3 className="text-xl sm:text-2xl font-bold font-display text-white mb-3">
               {t("dentistPrompt")}

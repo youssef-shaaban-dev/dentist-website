@@ -946,7 +946,9 @@
     "closingDentistDesc": "Indywidualna produkcja przezroczystych nakładek dla Twojej praktyki z certyfikowanym planowaniem cyfrowym.",
     "badgeTitle": "THE MAGNIFICENT ALIGNERS",
     "100PercentClear": "100% przejrzystości",
-    "exploreSystem": "Poznaj system"
+    "exploreSystem": "Poznaj system",
+    "forPatientsBadge": "DLA PACJENTÓW",
+    "forDentistsBadge": "DLA STOMATOLOGÓW"
   },
   "labPage": {
     "brandName": "Magnificent Smile Dental Lab",
@@ -1091,7 +1093,8 @@
       ],
       "reviewNotice": "Zapytania lekarzy i opisy przypadków są sprawnie weryfikowane w godzinach pracy kliniki przez nasz zespół techniczny.",
       "badge": "ZAPYTANIE KLINICZNE B2B"
-    }
+    },
+    "loadingForm": "Ładowanie formularza zapytania..."
   },
   "heritagePage": {
     "hero": {

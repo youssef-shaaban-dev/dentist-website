@@ -946,7 +946,9 @@
     "closingDentistDesc": "Fabrication d'aligneurs transparents sur mesure pour votre clinique avec planification numérique certifiée.",
     "badgeTitle": "LES ALIGNEURS MAGNIFICENT",
     "100PercentClear": "100% Transparent",
-    "exploreSystem": "Découvrir le Système"
+    "exploreSystem": "Découvrir le Système",
+    "forPatientsBadge": "POUR LES PATIENTS",
+    "forDentistsBadge": "POUR LES PROFESSIONNELS DENTAIRES"
   },
   "labPage": {
     "brandName": "Magnificent Smile Dental Lab",
@@ -1091,7 +1093,8 @@
       ],
       "reviewNotice": "Les demandes des praticiens sont examinées rapidement pendant les heures d'ouverture par notre équipe technique.",
       "badge": "DEMANDE CLINIQUE B2B"
-    }
+    },
+    "loadingForm": "Chargement du formulaire de demande..."
   },
   "heritagePage": {
     "hero": {

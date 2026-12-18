@@ -252,7 +252,7 @@ export function DentistsEnquirySection() {
           {/* Enquiry Form (Parchment Side) */}
           <div className="w-full flex justify-center items-center p-4 sm:p-6 lg:p-0 px-4 sm:px-8 lg:px-12 xl:px-16 2xl:px-20">
             <div className="w-full max-w-xl mx-auto">
-              <Suspense fallback={<div className="text-center py-10 font-bold text-[#0F266A]">Loading enquiry form...</div>}>
+              <Suspense fallback={<div className="text-center py-10 font-bold text-[#0F266A]">{t("loadingForm")}</div>}>
                 <DentistEnquiryForm />
               </Suspense>
             </div>
