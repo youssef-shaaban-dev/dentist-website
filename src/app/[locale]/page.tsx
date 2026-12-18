@@ -1,15 +1,34 @@
+import dynamic from "next/dynamic";
 import { HeroSection } from "@/components/hero/HeroSection";
 import { DivisionsSection } from "@/components/home/DivisionsSection";
-import { SmileTransformations } from "@/components/home/SmileTransformations";
-import { OurDoctors } from "@/components/home/OurDoctors";
-import { LocationsBookingSection } from "@/components/home/LocationsBookingSection";
-import { AlignersHomeSection } from "@/components/home/AlignersHomeSection";
-import { LaboratoryHomeSection } from "@/components/home/LaboratoryHomeSection";
+
+const SmileTransformations = dynamic(() =>
+  import("@/components/home/SmileTransformations").then(
+    (m) => m.SmileTransformations
+  )
+);
+const OurDoctors = dynamic(() =>
+  import("@/components/home/OurDoctors").then((m) => m.OurDoctors)
+);
+const LocationsBookingSection = dynamic(() =>
+  import("@/components/home/LocationsBookingSection").then(
+    (m) => m.LocationsBookingSection
+  )
+);
+const AlignersHomeSection = dynamic(() =>
+  import("@/components/home/AlignersHomeSection").then(
+    (m) => m.AlignersHomeSection
+  )
+);
+const LaboratoryHomeSection = dynamic(() =>
+  import("@/components/home/LaboratoryHomeSection").then(
+    (m) => m.LaboratoryHomeSection
+  )
+);
 
 export default function Home() {
   return (
     <>
-
       {/* 1. Section 01: Hero Section */}
       <HeroSection />
 
