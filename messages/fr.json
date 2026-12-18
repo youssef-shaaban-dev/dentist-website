@@ -1,19 +1,19 @@
 {
   "brand": {
     "name": "MAGNIFICENT SMILE",
-    "subname": "Luxe Clinique Moderne & Implantologie",
-    "heritage": "L’Héritage d’Hésy-Rê — Le Premier Dentiste de l’Histoire",
+    "subname": "Différentes Spécialités. Une Vision Magnifique.",
+    "heritage": "Découvrez Magnificent Smile Dental Clinic, The Magnificent Aligners et Magnificent Smile Dental Lab.",
     "badge": "Cliniques · Aligneurs · Lab"
   },
   "nav": {
     "home": "Accueil",
     "treatments": "Traitements",
     "clinics": "Cliniques",
-    "aligners": "Aligneurs",
-    "dentalLab": "Laboratoire",
-    "ourLab": "Our Laboratory",
-    "forDentists": "For Dentists",
-    "bookConsultation": "Book a Consultation",
+    "aligners": "Magnificent Aligners",
+    "dentalLab": "Laboratoire Dentaire",
+    "ourLab": "Notre Laboratoire",
+    "forDentists": "Pour les Dentistes",
+    "bookConsultation": "Réserver une Consultation",
     "welcome": "À Propos",
     "doctors": "Praticiens",
     "transformations": "Résultats",
@@ -24,31 +24,31 @@
     "ourHeritage": "Notre Héritage"
   },
   "hero": {
-    "badge": "L’HÉRITAGE D’HÉSY-RÊ — MAÎTRE DES DENTISTES (2600 AV. J.-C.)",
+    "badge": "MAGNIFICENT SMILE",
     "hieroglyphics": "𓃀𓄿𓎛𓂧𓍿 𓄿𓃀𓏏𓎡𓄿𓂋𓄿𓏏 𓄿𓃭𓏏𓎡𓈖𓅱𓃭𓅱𓎼𓇌𓄿",
-    "headline": "Où l'Art Dentaire Rencontre l'Excellence",
-    "subheadline": "Where Dentistry Meets Excellence",
-    "tagline": "Héritiers d’Hésy-Rê, nous perpétuons l’art du tout premier dentiste de l’humanité. L'alliance de l'excellence ancestrale et de l'implantologie de pointe au sein d'espaces pensés pour votre confort absolu.",
-    "primaryCta": "Réserver une Consultation Royale",
-    "secondaryCta": "Philosophie & Parcours Patient",
+    "headline": "Différentes Spécialités. Une Vision Magnifique.",
+    "subheadline": "Où l'Antiquité Égyptienne Rencontre la Maîtrise Clinique Moderne",
+    "tagline": "Découvrez Magnificent Smile Dental Clinic, The Magnificent Aligners et Magnificent Smile Dental Lab — réunissant soins dentaires, aligneurs transparents et savoir-faire numérique.",
+    "primaryCta": "Réserver une Consultation",
+    "secondaryCta": "Découvrir Nos Services",
     "decoding": "DÉCHIFFREMENT DU CODE ROYAL...",
     "resolved": "CIPHER ROYAL D'HÉSY-RÊ RÉSOLU",
-    "originalPapyrus": "ORIGINAL PAPYRUS CIPHER:",
+    "originalPapyrus": "INSCRIPTION ORIGINALE SUR PAPYRUS :",
     "decoderHint": "Déchiffrer l’inscription hiéroglyphique royale",
     "stats": {
-      "clinicsVal": "3 Cliniques de Prestige",
-      "clinicsLabel": "Suites privées de luxe absolu",
+      "clinicsVal": "3 Sites",
+      "clinicsLabel": "Hurghada · Sheikh Zayed · Gizeh",
       "digitalVal": "100% Numérique",
-      "digitalLabel": "Laboratoire CFAO et aligneurs intégrés",
+      "digitalLabel": "Cliniques · Aligneurs · Laboratoire",
       "patientsVal": "+15 000",
-      "patientsLabel": "Sourires d’exception façonnés sur mesure",
+      "patientsLabel": "Cas Cliniques de Précision",
       "heritageVal": "2600 av. J.-C.",
-      "heritageLabel": "Origine historique de la science dentaire"
+      "heritageLabel": "Héritage Historique d'Excellence"
     },
     "scrollPrompt": "Découvrez la Philosophie et le Parcours Patient",
-    "websiteCopy": "Discover Magnificent Smile Dental Clinic, The Magnificent Aligners, and Magnificent Smile Dental Lab — bringing dental care, clear aligners, and digital craftsmanship together.",
-    "bookCta": "Book a Consultation",
-    "exploreCta": "Explore Our Services",
+    "websiteCopy": "Découvrez Magnificent Smile Dental Clinic, The Magnificent Aligners et Magnificent Smile Dental Lab — réunissant soins dentaires, aligneurs transparents et savoir-faire numérique.",
+    "bookCta": "Réserver une Consultation",
+    "exploreCta": "Découvrir Nos Services",
     "kicker": "TECHNOLOGIE DENTAIRE AVANCÉE & PRÉCISION NUMÉRIQUE",
     "headlineLine1": "Différentes Spécialités.",
     "headlineLine2": "Une Vision Magnifique.",
@@ -63,26 +63,26 @@
       "clinics": "3 Centres Avancés",
       "digital": "100% CAD/CAM Interne",
       "patients": "15 000+ Patients Satisfaits",
-      "precision": "Précision Micron"
+      "precision": "Précision Micronique"
     }
   },
   "welcome": {
     "badge": "PHILOSOPHIE DU LUXE CLINIQUE",
     "title": "Quand l'Antiquité Égyptienne Rencontre la Haute Précision Dentaire",
-    "desc1": "Chez Magnificent Smile, l'art dentaire puise son inspiration auprès d'Hésy-Rê, grand prêtre et médecin de la cour du pharaon Djéser il y a plus de 4600 ans.",
-    "desc2": "Nous allions cette souveraineté historique aux empreintes optiques 3D microniques, à l'anesthésie indolore informatisée et aux chirurgies guidées par ordinateur.",
+    "desc1": "Chez Magnificent Smile Clinics, l'art dentaire n'est pas un simple acte clinique : c'est un savoir-faire sacré enraciné dans la lignée d'Hésy-Rê, Chef des Dentistes et des Scribes du pharaon Djéser il y a plus de 4 600 ans, et premier praticien dentaire connu de l'histoire de l'humanité.",
+    "desc2": "Nous unissons cet héritage majestueux à l'empreinte optique intra-orale de précision micronique, à l'anesthésie informatisée sans douleur et à la chirurgie implantaire guidée par ordinateur 3D au sein de suites privées insonorisées conçues pour les patients les plus exigeants.",
     "points": {
       "p1Title": "Héritage Millénaire",
       "p1Desc": "Une pratique ancrée dans l'histoire et les plus hautes instances académiques.",
       "p2Title": "Précision Micronique",
       "p2Desc": "Scanners 3D numériques sans pâte d'empreinte et planification immédiate.",
-      "p3Title": "Confort Sérenissime",
+      "p3Title": "Confort Sérénissime",
       "p3Desc": "Suites individuelles insonorisées offrant une sérénité totale."
     }
   },
   "treatments": {
     "badge": "EXPERTISE CLINIQUE CERTIFIÉE",
-    "title": "Six Traitements Majeurs",
+    "title": "Traitements Signature",
     "subtitle": "Des restaurations d'élite assurées par nos professeurs et consultants émérites.",
     "items": {
       "implants": {
@@ -120,59 +120,59 @@
     "bookBtn": "Réserver ce Traitement"
   },
   "doctors": {
-    "badge": "OUR DOCTORS",
-    "title": "Our Doctors",
-    "subtitle": "Exceptional care, guided by dedicated specialists.",
-    "cta": "Book Consultation with Specialist",
+    "badge": "NOS MÉDECINS",
+    "title": "Nos Médecins",
+    "subtitle": "Des soins d'exception, guidés par des spécialistes dévoués.",
+    "cta": "Réserver une Consultation avec un Spécialiste",
     "list": [
       {
         "name": "Dr. Amr Khaled",
-        "role": "Consultant Orthodontist & Cosmetic Dentist",
+        "role": "Orthodontiste Consultant & Dentiste Esthétique",
         "experience": "Consultant",
         "credentials": [
-          "Consultant Orthodontist & Cosmetic Dentist",
-          "Clear Aligner Specialist",
+          "Orthodontiste Consultant & Dentiste Esthétique",
+          "Spécialiste en Aligneurs Transparents",
           "Digital Smile Design"
         ]
       },
       {
         "name": "Dr. Sally Mosallam",
-        "role": "Consultant Pediatric Dentist",
+        "role": "Dentiste Pédiatrique Consultant",
         "experience": "Consultant",
         "credentials": [
-          "Consultant Pediatric Dentist",
-          "Child Dental Health Specialist",
-          "Preventive Dentistry"
+          "Dentiste Pédiatrique Consultant",
+          "Spécialiste de la Santé Dentaire de l'Enfant",
+          "Dentisterie Préventive"
         ]
       },
       {
         "name": "Dr. Mohamed Hamdy",
-        "role": "Specialist Prosthodontist",
-        "experience": "Specialist",
+        "role": "Prosthodontiste Spécialiste",
+        "experience": "Spécialiste",
         "credentials": [
-          "Specialist Prosthodontist",
-          "Fixed & Removable Restorations",
-          "Implant Prosthetics"
+          "Prosthodontiste Spécialiste",
+          "Restaurations Fixes & Amovibles",
+          "Prothèses sur Implants"
         ]
       },
       {
         "name": "Dr. Ahmed Magdy",
-        "role": "Consultant Orthodontist",
+        "role": "Orthodontiste Consultant",
         "experience": "Consultant",
         "credentials": [
-          "Consultant Orthodontist",
-          "Advanced Orthodontic Systems",
-          "Facial Aesthetics"
+          "Orthodontiste Consultant",
+          "Systèmes Orthodontiques Avancés",
+          "Esthétique Faciale"
         ]
       },
       {
         "name": "Dr. Ahmed Abdel Halim",
-        "role": "Specialist Endodontist",
-        "experience": "Specialist",
+        "role": "Endodontiste Spécialiste",
+        "experience": "Spécialiste",
         "credentials": [
-          "Specialist Endodontist",
-          "Microscopic Root Canal Therapy",
-          "Tooth Preservation"
+          "Endodontiste Spécialiste",
+          "Traitement Canalaire sous Microscope",
+          "Préservation Dentaire"
         ]
       }
     ]
@@ -270,7 +270,7 @@
         "afterLabel": "Après : Sourire Royal Éclatant",
         "specs": [
           "Matériaux Suisses E.max Authentiques",
-          "Ajustement de Précision Micron",
+          "Ajustement de Précision Micronique",
           "Délais Rapides & Résultats Durables"
         ]
       },
@@ -281,7 +281,7 @@
         "afterLabel": "Après : Sourire Cristallin Symétrique",
         "specs": [
           "Recontourage Gingival au Laser Sans Douleur",
-          "Facettes Céramiques Micron Préparation Minimale",
+          "Facettes Céramiques Microniques à Préparation Minimale",
           "Éclat Naturel & Translucidité Cristalline"
         ]
       },
@@ -435,7 +435,7 @@
     "gizaPhone": "Route des Pyramides — Gizeh : 01124336636",
     "website": "www.magnificentsmilegroup.com",
     "craftedWithLove": "Fièrement conçu en Égypte avec amour",
-    "developedBy": "Website developed by MRCO-Egypt",
+    "developedBy": "Site web développé par MRCO-Egypt",
     "agencyLineBrand": "Magnificent Smile Group",
     "agencyLineRest": "| Growth & Marketing by MRCO-Egypt, agence de marketing digital et de communication de marque en Égypte",
     "agencyTooltipTitle": "CROISSANCE & MARKETING",
@@ -531,29 +531,29 @@
     }
   },
   "locationsBooking": {
-    "badge": "OUR LOCATIONS",
-    "headline": "Three Locations. One Magnificent Smile.",
-    "websiteCopy": "Find your nearest branch and request a consultation.",
-    "bookCta": "Book a Consultation",
+    "badge": "NOS EMPLACEMENTS",
+    "headline": "Trois Sites. Un Sourire Magnifique.",
+    "websiteCopy": "Trouvez la clinique la plus proche et demandez une consultation.",
+    "bookCta": "Réserver une Consultation",
     "branches": {
       "hurghada": {
         "name": "Hurghada",
         "anchor": "hurghada",
-        "address": "Al Kawthar, Metro St., Hurghada, Red Sea",
+        "address": "Al Kawthar, Rue Metro, Hurghada, Mer Rouge",
         "phone": "01122208262",
         "phoneRaw": "+201122208262"
       },
       "zayed": {
         "name": "Beverly Hills — Sheikh Zayed",
         "anchor": "sheikh-zayed",
-        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed",
+        "address": "Icon Mall, Porte 9, Beverly Hills, Sheikh Zayed",
         "phone": "01114159449",
         "phoneRaw": "+201114159449"
       },
       "giza": {
-        "name": "Pyramids Road — Giza",
+        "name": "Route des Pyramides — Gizeh",
         "anchor": "giza",
-        "address": "El Taawun, Haram St., Giza",
+        "address": "El Taawun, Rue Haram, Gizeh",
         "phone": "01124336636",
         "phoneRaw": "+201124336636"
       }
@@ -566,54 +566,54 @@
     "bookAnyCta": "Réserver dans une Clinique"
   },
   "treatmentsPage": {
-    "headline": "Care for Every Part of Your Smile.",
-    "websiteCopy": "Explore our treatment areas and book a consultation to discuss your needs.",
-    "bookCta": "Book a Consultation",
-    "discoverAligners": "Discover Clear Aligners",
-    "galleryHeadline": "Explore Our Results.",
-    "closingCopy": "Not sure where to start? Book a consultation to discuss your smile.",
-    "closingCta": "Book a Consultation",
+    "headline": "Des Soins pour Chaque Aspect de Votre Sourire.",
+    "websiteCopy": "Découvrez nos domaines de traitement et réservez une consultation pour discuter de vos besoins.",
+    "bookCta": "Réserver une Consultation",
+    "discoverAligners": "Découvrir les Aligneurs Transparents",
+    "galleryHeadline": "Découvrez Nos Résultats.",
+    "closingCopy": "Vous ne savez pas par où commencer ? Réservez une consultation pour discuter de votre sourire.",
+    "closingCta": "Réserver une Consultation",
     "cards": [
       {
         "id": "cosmetic",
-        "title": "Smile Design & Cosmetic Dentistry",
-        "desc": "Explore smile design, veneers, and cosmetic treatments tailored to your smile."
+        "title": "Design du Sourire & Dentisterie Esthétique",
+        "desc": "Découvrez le design du sourire, les facettes et les soins esthétiques adaptés à votre sourire."
       },
       {
         "id": "implants",
-        "title": "Dental Implants",
-        "desc": "Discuss implant-based options for replacing missing teeth."
+        "title": "Implants Dentaires",
+        "desc": "Discutez des solutions implantaires pour remplacer les dents manquantes."
       },
       {
         "id": "ortho",
-        "title": "Orthodontics",
-        "desc": "Explore treatment options to improve tooth alignment, including clear aligners.",
+        "title": "Orthodontie",
+        "desc": "Découvrez les options de traitement pour améliorer l'alignement dentaire, y compris les aligneurs transparents.",
         "hasAlignersLink": true
       },
       {
         "id": "crowns",
-        "title": "Crowns & Bridges",
-        "desc": "Restore damaged or missing teeth with individually planned crowns and bridges."
+        "title": "Couronnes & Bridges",
+        "desc": "Restaurez les dents abîmées ou manquantes grâce à des couronnes et bridges planifiés sur mesure."
       },
       {
         "id": "endo",
-        "title": "Root Canal Treatment",
-        "desc": "Treatment focused on preserving teeth affected by problems within the tooth."
+        "title": "Traitement Canalaire",
+        "desc": "Traitement visant à préserver les dents touchées par des atteintes internes de la dent."
       },
       {
         "id": "perio",
-        "title": "Gum Care",
-        "desc": "Assessment and care for the gums supporting your smile."
+        "title": "Soins des Gencives",
+        "desc": "Évaluation et soins des gencives qui soutiennent votre sourire."
       },
       {
         "id": "pediatric",
-        "title": "Pediatric Dentistry",
-        "desc": "Dental care and preventive guidance for growing smiles."
+        "title": "Dentisterie Pédiatrique",
+        "desc": "Soins dentaires et conseils préventifs pour les sourires en pleine croissance."
       },
       {
         "id": "general",
-        "title": "General & Preventive Dentistry",
-        "desc": "Routine examinations and preventive care to support your oral health."
+        "title": "Dentisterie Générale & Préventive",
+        "desc": "Examens de routine et soins préventifs pour préserver votre santé bucco-dentaire."
       }
     ],
     "vipService": {
@@ -749,28 +749,28 @@
     }
   },
   "clinicsPage": {
-    "headline": "Find Your Magnificent Smile Clinic.",
-    "websiteCopy": "Visit us in Hurghada, Sheikh Zayed, or Giza. Choose your branch to contact our team or request an appointment.",
-    "bookBranch": "Book This Branch",
-    "call": "Call Branch",
+    "headline": "Trouvez Votre Clinique Magnificent Smile.",
+    "websiteCopy": "Rendez-nous visite à Hurghada, Sheikh Zayed ou Gizeh. Choisissez votre clinique pour contacter notre équipe ou demander un rendez-vous.",
+    "bookBranch": "Réserver dans Cette Clinique",
+    "call": "Appeler la Clinique",
     "whatsapp": "WhatsApp",
-    "formHeading": "Request an Appointment",
-    "formNotice": "Please note: This is an appointment request. Our team will contact you to confirm availability and your appointment details.",
-    "fullName": "Full Name",
-    "phone": "Phone Number",
-    "preferredBranch": "Preferred Branch",
-    "treatmentOfInterest": "Treatment of Interest",
-    "preferredDateTime": "Preferred Date / Time",
+    "formHeading": "Demander un Rendez-vous",
+    "formNotice": "Veuillez noter : il s’agit d’une demande de rendez-vous. Notre équipe vous contactera pour confirmer les disponibilités et les détails de votre visite.",
+    "fullName": "Nom Complet",
+    "phone": "Numéro de Téléphone",
+    "preferredBranch": "Clinique Souhaitée",
+    "treatmentOfInterest": "Traitement Souhaité",
+    "preferredDateTime": "Date / Heure Souhaitée",
     "message": "Message",
-    "submitButton": "Request My Appointment",
-    "submitting": "Submitting Request...",
-    "success": "Thank you for your request. Our team will contact you to confirm availability and your appointment details.",
-    "error": "We couldn’t send your request. Please try again or call your selected branch.",
+    "submitButton": "Demander Mon Rendez-vous",
+    "submitting": "Envoi de la demande...",
+    "success": "Merci pour votre demande. Notre équipe vous contactera pour confirmer les disponibilités et les détails de votre rendez-vous.",
+    "error": "Nous n'avons pas pu envoyer votre demande. Veuillez réessayer ou appeler la clinique sélectionnée.",
     "branches": [
       {
         "id": "hurghada",
         "name": "Hurghada",
-        "address": "Al Kawthar, Metro St., Hurghada, Red Sea",
+        "address": "Al Kawthar, Rue Metro, Hurghada, Mer Rouge",
         "phone": "01122208262",
         "phoneRaw": "+201122208262",
         "mapUrl": "https://maps.google.com/?q=Al+Kawthar+Metro+St+Hurghada+Egypt"
@@ -778,32 +778,32 @@
       {
         "id": "sheikh-zayed",
         "name": "Beverly Hills — Sheikh Zayed",
-        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed",
+        "address": "Icon Mall, Porte 9, Beverly Hills, Sheikh Zayed",
         "phone": "01114159449",
         "phoneRaw": "+201114159449",
         "mapUrl": "https://maps.google.com/?q=Icon+Mall+Gate+9+Beverly+Hills+Sheikh+Zayed+Egypt"
       },
       {
         "id": "giza",
-        "name": "Pyramids Road — Giza",
-        "address": "El Taawun, Haram St., Giza",
+        "name": "Route des Pyramides — Gizeh",
+        "address": "El Taawun, Rue Haram, Gizeh",
         "phone": "01124336636",
         "phoneRaw": "+201124336636",
         "mapUrl": "https://maps.google.com/?q=El+Taawun+Haram+St+Giza+Egypt"
       }
     ],
     "treatmentOptions": [
-      "Not Sure / General Consultation",
+      "Incertain / Consultation Générale",
       "Service VIP (livraison en 24 heures)",
-      "Clear Aligners",
-      "Smile Design & Cosmetic Dentistry",
-      "Dental Implants",
-      "Orthodontics",
-      "Crowns & Bridges",
-      "Root Canal Treatment",
-      "Gum Care",
-      "Pediatric Dentistry",
-      "General & Preventive Dentistry"
+      "Aligneurs Transparents",
+      "Design du Sourire & Dentisterie Esthétique",
+      "Implants Dentaires",
+      "Orthodontie",
+      "Couronnes & Bridges",
+      "Traitement Canalaire",
+      "Soins des Gencives",
+      "Dentisterie Pédiatrique",
+      "Dentisterie Générale & Préventive"
     ],
     "heroBadge": "NOS CLINIQUES & RÉSERVATION",
     "heroCaption": "3 Cliniques d'Excellence • Hurghada • Zayed • Gizeh",
@@ -855,10 +855,10 @@
     }
   },
   "alignersPage": {
-    "headline": "A Clear Approach to Your Smile.",
-    "websiteCopy": "The Magnificent Aligners offers clear, removable aligners designed around an individual treatment plan.",
-    "bookCta": "Book an Aligner Assessment",
-    "benefitsHeading": "Benefits of The Magnificent Aligners",
+    "headline": "Une Approche Transparente pour Votre Sourire.",
+    "websiteCopy": "The Magnificent Aligners propose des aligneurs transparents et amovibles conçus autour d’un plan de traitement personnalisé.",
+    "bookCta": "Réserver un Bilan Aligneurs",
+    "benefitsHeading": "Les Avantages de The Magnificent Aligners",
     "benefits": [
       {
         "title": "Idéal pour les voyages",
@@ -885,57 +885,57 @@
         "caption": "Un nettoyage facile pour garder vos gouttières parfaitement claires, nettes et fraîches."
       }
     ],
-    "journeyHeading": "Treatment Journey",
+    "journeyHeading": "Parcours de Traitement",
     "journeySteps": [
       {
         "step": "1",
-        "title": "Consultation & Digital Scan",
-        "desc": "Precise 3D optical capture of your teeth."
+        "title": "Consultation & Scan Numérique",
+        "desc": "Capture optique 3D précise de vos dents."
       },
       {
         "step": "2",
-        "title": "Treatment Planning",
-        "desc": "Custom digital simulation of tooth movements."
+        "title": "Planification du Traitement",
+        "desc": "Simulation numérique personnalisée des mouvements dentaires."
       },
       {
         "step": "3",
-        "title": "Aligner Production",
-        "desc": "Precision fabrication of your aligner series."
+        "title": "Fabrication des Aligneurs",
+        "desc": "Fabrication de haute précision de votre série d’aligneurs."
       },
       {
         "step": "4",
-        "title": "Wear & Follow-Up",
-        "desc": "Wear your aligners daily with periodic checkups."
+        "title": "Port & Suivi",
+        "desc": "Portez vos aligneurs quotidiennement avec des contrôles périodiques."
       },
       {
         "step": "5",
-        "title": "Retention",
-        "desc": "Maintain your newly aligned smile long term."
+        "title": "Contention",
+        "desc": "Maintenez durablement votre nouveau sourire aligné."
       }
     ],
-    "galleryHeading": "Discover Aligner Transformations",
-    "faqsHeading": "Frequently Asked Questions",
+    "galleryHeading": "Découvrez les Transformations par Aligneurs",
+    "faqsHeading": "Questions Fréquentes",
     "faqs": [
       {
-        "q": "Is this suitable for me?",
-        "a": "Suitability is determined after a clinical assessment of your teeth and bite."
+        "q": "Ce traitement me convient-il ?",
+        "a": "L’éligibilité est déterminée après une évaluation clinique de vos dents et de votre occlusion."
       },
       {
-        "q": "How long will treatment take?",
-        "a": "Your clinician will explain the expected duration after assessing your case."
+        "q": "Combien de temps durera le traitement ?",
+        "a": "Votre praticien vous expliquera la durée estimée après avoir évalué votre cas."
       },
       {
-        "q": "How do I wear and care for my aligners?",
-        "a": "Follow your clinician’s instructions for wear, cleaning, and changing aligners."
+        "q": "Comment porter et entretenir mes aligneurs ?",
+        "a": "Suivez les instructions de votre praticien concernant le port, le nettoyage et le changement des aligneurs."
       },
       {
-        "q": "Will I need follow-up?",
-        "a": "Professional follow-up is part of your treatment plan."
+        "q": "Aurai-je besoin d’un suivi ?",
+        "a": "Le suivi professionnel fait partie intégrante de votre plan de traitement."
       }
     ],
-    "patientCta": "Book an Assessment",
-    "dentistPrompt": "Are you a dentist interested in working with The Magnificent Aligners?",
-    "dentistCta": "Explore Collaboration",
+    "patientCta": "Réserver un Bilan",
+    "dentistPrompt": "Vous êtes dentiste et souhaitez collaborer avec The Magnificent Aligners ?",
+    "dentistCta": "Découvrir la Collaboration",
     "heroCaption": "Transparence Cristalline • Technologie Polymère Avancée",
     "advantagesBadge": "AVANTAGES DE NOS ALIGNEURS",
     "advantagesCaption": "Quasi Invisibles • Confort Quotidien Sans Effort",
@@ -954,51 +954,51 @@
     "websiteCopy": "Là où la précision rencontre l'art créatif.\nAu Magnificent Smile Dental Lab, nous croyons que l'excellence réside dans les moindres détails et que créer le sourire idéal est un art mariant expertise, savoir-faire artisanal et technologies numériques de pointe.\nNous associons des matériaux de premier ordre à une technologie avancée pour offrir des solutions intégrées : lentilles et facettes dentaires, couronnes, bridges, réhabilitations sur implants et aligneurs transparents.\nLa maîtrise dans chaque détail... l'excellence dans chaque sourire.",
     "techBadge": "TECHNOLOGIE CAD/CAM 5-AXES • LA PLUS AVANCÉE AU MONDE",
     "managerName": "Mr. Abdulkader Dorgham",
-    "managerTitle": "Dental Laboratory General Manager",
-    "servicesHeading": "Laboratory Services",
+    "managerTitle": "Directeur Général du Laboratoire Dentaire",
+    "servicesHeading": "Services du Laboratoire",
     "services": [
       {
         "title": "Aperçu Numérique de la Prothèse",
         "desc": "Visualisation de la prothèse dentaire prévue pour affiner la discussion et valider le design."
       },
       {
-        "title": "Ultra-Thin Highly Aesthetic Swiss Veneers",
-        "desc": "Veneer solutions with a focus on fine detail and aesthetics."
+        "title": "Facettes Suisses Ultrafines Haute Esthétique",
+        "desc": "Solutions de facettes axées sur la finesse des détails et l’esthétique."
       },
       {
-        "title": "Multilayer E.max & Zirconia",
-        "desc": "Restorative options selected according to case requirements."
+        "title": "E.max & Zircone Multicouches",
+        "desc": "Options restauratrices sélectionnées selon les exigences de chaque cas."
       },
       {
-        "title": "High-Strength Zirconia",
-        "desc": "Zirconia restorations for cases requiring strength and function."
+        "title": "Zircone Haute Résistance",
+        "desc": "Restaurations en zircone pour les cas exigeant robustesse et fonctionnalité."
       },
       {
         "title": "Prothèses sur Barres Titane (Titanium Bar)",
         "desc": "Solutions prothétiques avancées sur implants avec barres en titane usinées avec précision."
       },
       {
-        "title": "Flexible Removable Dentures",
-        "desc": "Flexible removable prosthetic options for appropriate cases."
+        "title": "Prothèses Amovibles Flexibles",
+        "desc": "Options prothétiques amovibles flexibles pour les cas adaptés."
       },
       {
         "title": "Aligneurs Transparents Directs (Graphy)",
         "desc": "Nous collaborons pour concevoir la dernière génération d'aligneurs transparents directs via les imprimantes Graphy."
       }
     ],
-    "galleryHeading": "Crafted in Detail",
-    "gallerySub": "Genuine veneers, crowns, bridges, implant restorations and other laboratory work.",
-    "techHeading": "Technology and Materials",
+    "galleryHeading": "Façonné dans le Détail",
+    "gallerySub": "Facettes authentiques, couronnes, bridges, restaurations sur implants et autres travaux de laboratoire.",
+    "techHeading": "Technologie et Matériaux",
     "techList": [
-      "CAD/CAM",
+      "CFAO (CAD/CAM)",
       "Digital Smile Design",
-      "3D Printing",
+      "Impression 3D",
       "E.max",
-      "Zirconia",
-      "Titanium Bar"
+      "Zircone",
+      "Barre en Titane"
     ],
-    "closingCopy": "Let’s discuss your next case.",
-    "closingCta": "Work With Our Lab",
+    "closingCopy": "Discutons de votre prochain cas.",
+    "closingCta": "Collaborer avec Notre Laboratoire",
     "servicesBadge": "SERVICES DE NOTRE LABORATOIRE",
     "servicesTagline": "Façonné avec Précision. Conçu pour l'Excellence.",
     "dualShowcase": "Double Vitrine",
@@ -1018,51 +1018,51 @@
     ]
   },
   "forDentistsPage": {
-    "headline": "Your Cases. Our Craftsmanship.",
-    "websiteCopy": "Connect with Magnificent Smile Dental Lab to discuss restorative work, digital design, and clear aligner services for your practice.",
-    "caseRequirementsHeading": "Case Requirements",
-    "caseRequirementsQ": "What do I need to submit?",
-    "caseRequirementsA": "Requirements depend on the service requested. Contact our team to confirm the scans or impressions, clinical photographs, shade information, and prescription needed for your case.",
-    "faqsHeading": "Frequently Asked Questions",
+    "headline": "Vos Cas. Notre Savoir-Faire.",
+    "websiteCopy": "Contactez Magnificent Smile Dental Lab pour discuter des travaux prothétiques, de la conception numérique et des services d’aligneurs transparents pour votre cabinet.",
+    "caseRequirementsHeading": "Exigences de Cas",
+    "caseRequirementsQ": "Que dois-je soumettre ?",
+    "caseRequirementsA": "Les exigences dépendent du service demandé. Contactez notre équipe pour confirmer les scans ou empreintes, photographies cliniques, informations de teinte et prescription nécessaires à votre cas.",
+    "faqsHeading": "Questions Fréquentes",
     "faqs": [
       {
-        "q": "Which services can I enquire about?",
-        "a": "Veneers, crowns and bridges, implant prosthetics, removable dentures, digital design, and clear aligners."
+        "q": "Pour quels services puis-je faire une demande ?",
+        "a": "Facettes, couronnes et bridges, prothèses sur implants, prothèses amovibles, conception numérique et aligneurs transparents."
       },
       {
-        "q": "How do I obtain a quotation?",
-        "a": "Send your case requirements so our team can confirm the scope and quotation."
+        "q": "Comment obtenir un devis ?",
+        "a": "Envoyez les détails de votre cas afin que notre équipe puisse confirmer la portée des travaux et le devis."
       },
       {
-        "q": "What is the turnaround time?",
-        "a": "Production and delivery timing will be confirmed for each case."
+        "q": "Quel est le délai de réalisation ?",
+        "a": "Les délais de fabrication et de livraison sont confirmés pour chaque cas."
       },
       {
-        "q": "How do I send digital files?",
-        "a": "Contact the laboratory to confirm supported formats and the submission method."
+        "q": "Comment envoyer des fichiers numériques ?",
+        "a": "Contactez le laboratoire pour confirmer les formats pris en charge et le mode d’envoi."
       }
     ],
-    "formHeading": "Professional Enquiry Form",
-    "formNotice": "Connect with our laboratory team to discuss restorative work, digital design, and clear aligner services.",
-    "dentistName": "Dentist’s Name",
-    "clinicName": "Clinic Name",
-    "cityCountry": "City / Country",
-    "phone": "Phone Number",
-    "requiredService": "Required Service",
-    "email": "Email (Optional)",
-    "enquiryDetails": "Enquiry Details (Optional)",
-    "submitButton": "Send an Enquiry",
-    "submitting": "Sending Enquiry...",
-    "success": "Thank you for your enquiry. Our laboratory team will contact you to discuss your requirements.",
-    "error": "We couldn’t send your enquiry. Please try again.",
+    "formHeading": "Formulaire de Demande Professionnelle",
+    "formNotice": "Contactez notre équipe de laboratoire pour discuter des travaux restaurateurs, de la conception numérique et des services d’aligneurs transparents.",
+    "dentistName": "Nom du Dentiste",
+    "clinicName": "Nom de la Clinique",
+    "cityCountry": "Ville / Pays",
+    "phone": "Numéro de Téléphone",
+    "requiredService": "Service Requis",
+    "email": "E-mail (Optionnel)",
+    "enquiryDetails": "Détails de la Demande (Optionnel)",
+    "submitButton": "Envoyer une Demande",
+    "submitting": "Envoi de la demande...",
+    "success": "Merci pour votre demande. Notre équipe de laboratoire vous contactera pour discuter de vos besoins.",
+    "error": "Nous n'avons pas pu envoyer votre demande. Veuillez réessayer.",
     "serviceOptions": [
-      "Veneers",
-      "Crowns & Bridges",
-      "Implant Restorations",
-      "Removable Dentures",
-      "Digital Design",
-      "Clear Aligners",
-      "Other"
+      "Facettes",
+      "Couronnes & Bridges",
+      "Restaurations sur Implants",
+      "Prothèses Amovibles",
+      "Conception Numérique",
+      "Aligneurs Transparents",
+      "Autre"
     ],
     "heroBadge": "POUR LES CHIRURGIENS-DENTISTES",
     "submitEnquiryBtn": "Soumettre une Demande de Cas",

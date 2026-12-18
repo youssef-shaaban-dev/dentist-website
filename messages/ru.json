@@ -1,8 +1,8 @@
 {
   "brand": {
     "name": "MAGNIFICENT SMILE",
-    "subname": "Премиальная Стоматология и Имплантология",
-    "heritage": "Наследие Хеси-Ра — Первого Стоматолога в Истории",
+    "subname": "Разные специализации. Единое великолепное видение.",
+    "heritage": "Откройте для себя стоматологическую клинику Magnificent Smile, элайнеры The Magnificent Aligners и зуботехническую лабораторию Magnificent Smile Dental Lab.",
     "badge": "Клиники · Элайнеры · Лаборатория"
   },
   "nav": {
@@ -11,9 +11,9 @@
     "clinics": "Клиники",
     "aligners": "Элайнеры",
     "dentalLab": "Лаборатория",
-    "ourLab": "Our Laboratory",
-    "forDentists": "For Dentists",
-    "bookConsultation": "Book a Consultation",
+    "ourLab": "Наша лаборатория",
+    "forDentists": "Для стоматологов",
+    "bookConsultation": "Записаться на консультацию",
     "welcome": "О клинике",
     "doctors": "Врачи",
     "transformations": "Результаты",
@@ -24,31 +24,31 @@
     "ourHeritage": "Наше Наследие"
   },
   "hero": {
-    "badge": "НАСЛЕДИЕ ХЕСИ-РА — ГЛАВНОГО СТОМАТОЛОГА ФАРАОНОВ (2600 ДО Н.Э.)",
+    "badge": "MAGNIFICENT SMILE",
     "hieroglyphics": "𓃀𓄿𓎛𓂧𓍿 𓄿𓃀𓏏𓎡𓄿𓂋𓄿𓏏 𓄿𓃭𓏏𓎡𓈖𓅱𓃭𓅱𓎼𓇌𓄿",
-    "headline": "Где Стоматология Встречает Совершенство",
-    "subheadline": "Where Dentistry Meets Excellence",
-    "tagline": "Потомки Хеси-Ра, мы продолжаем традиции первого задокументированного стоматолога человечества. Единство египетской точности и передовой цифровой имплантологии в атмосфере абсолютного комфорта.",
+    "headline": "Разные специализации. Единое великолепное видение.",
+    "subheadline": "Где египетская древность встречается с современным клиническим мастерством",
+    "tagline": "Откройте для себя стоматологическую клинику Magnificent Smile, элайнеры The Magnificent Aligners и зуботехническую лабораторию Magnificent Smile Dental Lab — объединяя стоматологическую помощь, прозрачные элайнеры и цифровое мастерство.",
     "primaryCta": "Записаться на Царский Приём",
     "secondaryCta": "Философия Клиники и Путь Пациента",
     "decoding": "РАСШИФРОВКА ЦАРСКОЙ НАДПИСИ...",
     "resolved": "ЦАРСКИЙ КОД ХЕСИ-РА РАСШИФРОВАН",
-    "originalPapyrus": "ORIGINAL PAPYRUS CIPHER:",
+    "originalPapyrus": "ОРИГИНАЛЬНЫЙ ШИФР НА ПАПИРУСЕ:",
     "decoderHint": "Расшифровать царские иероглифы",
     "stats": {
-      "clinicsVal": "3 Премиальные Клиники",
-      "clinicsLabel": "Индивидуальные сьюты высшего комфорта",
+      "clinicsVal": "3 локации",
+      "clinicsLabel": "Хургада · Шейх-Заид · Гиза",
       "digitalVal": "100% Цифровой Процесс",
-      "digitalLabel": "Собственная CAD/CAM лаборатория и элайнеры",
+      "digitalLabel": "Клиники · Элайнеры · Лаборатория",
       "patientsVal": "15 000+",
       "patientsLabel": "Идеальных преображений улыбок",
       "heritageVal": "2600 до н.э.",
       "heritageLabel": "Истоки врачевания зубов"
     },
     "scrollPrompt": "Откройте Философию и Путь Пациента",
-    "websiteCopy": "Discover Magnificent Smile Dental Clinic, The Magnificent Aligners, and Magnificent Smile Dental Lab — bringing dental care, clear aligners, and digital craftsmanship together.",
-    "bookCta": "Book a Consultation",
-    "exploreCta": "Explore Our Services",
+    "websiteCopy": "Откройте для себя стоматологическую клинику Magnificent Smile, элайнеры The Magnificent Aligners и зуботехническую лабораторию Magnificent Smile Dental Lab — объединяя стоматологическую помощь, прозрачные элайнеры и цифровое мастерство.",
+    "bookCta": "Записаться на консультацию",
+    "exploreCta": "Изучить наши услуги",
     "kicker": "ПЕРЕДОВЫЕ СТОМАТОЛОГИЧЕСКИЕ ТЕХНОЛОГИИ И ЦИФРОВАЯ ТОЧНОСТЬ",
     "headlineLine1": "Разные Специализации.",
     "headlineLine2": "Единое Безупречное Видение.",
@@ -69,8 +69,8 @@
   "welcome": {
     "badge": "ФИЛОСОФИЯ МЕДИЦИНСКОЙ РОСКОШИ",
     "title": "Где Древнеегипетское Величие Встречает Цифровые Технологии",
-    "desc1": "В клиниках Magnificent Smile стоматология — это высокое искусство, берущее истоки от Хеси-Ра, главного стоматолога и царского писца фараона Джосера более 4600 лет назад.",
-    "desc2": "Мы объединили историческое признание с микронным 3D-сканированием, компьютерной анестезией без уколов и роботизированной имплантацией в премиальных персональных кабинетах.",
+    "desc1": "В клиниках Magnificent Smile стоматология — это не просто клиническая процедура, а священное искусство, уходящее корнями в наследие Хеси-Ра, главного стоматолога и писца фараона Джосера более 4600 лет назад, первого задокументированного стоматолога в истории человечества.",
+    "desc2": "Мы объединяем это величественное наследие с микронным цифровым интраоральным сканированием, безболезненной компьютерной анестезией и 3D-имплантацией с компьютерной навигацией в звукоизолированных приватных лечебных кабинетах, созданных для взыскательных пациентов.",
     "points": {
       "p1Title": "Историческое Наследие",
       "p1Desc": "Опыт тысячелетий в сочетании с исследованиями ведущих мировых академий.",
@@ -112,7 +112,7 @@
       },
       "rootCanal": {
         "title": "Микроскопическая Эндодонтия",
-        "desc": "Лечение каналов под хирургическим микроскопом для спасения зуба с гарантией 99%.",
+        "desc": "Современное лечение корневых каналов под хирургическим микроскопом высокого увеличения для сохранения естественных зубов.",
         "tag": "Один Визит"
       }
     },
@@ -120,59 +120,59 @@
     "bookBtn": "Записаться на Процедуру"
   },
   "doctors": {
-    "badge": "OUR DOCTORS",
-    "title": "Our Doctors",
-    "subtitle": "Exceptional care, guided by dedicated specialists.",
-    "cta": "Book Consultation with Specialist",
+    "badge": "НАШИ ВРАЧИ",
+    "title": "Наши врачи",
+    "subtitle": "Исключительная забота под руководством преданных своему делу специалистов.",
+    "cta": "Записаться на консультацию к специалисту",
     "list": [
       {
         "name": "Dr. Amr Khaled",
-        "role": "Consultant Orthodontist & Cosmetic Dentist",
-        "experience": "Consultant",
+        "role": "Консультант-ортодонт и эстетический стоматолог",
+        "experience": "Консультант",
         "credentials": [
-          "Consultant Orthodontist & Cosmetic Dentist",
-          "Clear Aligner Specialist",
-          "Digital Smile Design"
+          "Консультант-ортодонт и эстетический стоматолог",
+          "Специалист по прозрачным элайнерам",
+          "Цифровой дизайн улыбки"
         ]
       },
       {
         "name": "Dr. Sally Mosallam",
-        "role": "Consultant Pediatric Dentist",
-        "experience": "Consultant",
+        "role": "Консультант по детской стоматологии",
+        "experience": "Консультант",
         "credentials": [
-          "Consultant Pediatric Dentist",
-          "Child Dental Health Specialist",
-          "Preventive Dentistry"
+          "Консультант по детской стоматологии",
+          "Специалист по здоровью зубов у детей",
+          "Профилактическая стоматология"
         ]
       },
       {
         "name": "Dr. Mohamed Hamdy",
-        "role": "Specialist Prosthodontist",
-        "experience": "Specialist",
+        "role": "Специалист-ортопед",
+        "experience": "Специалист",
         "credentials": [
-          "Specialist Prosthodontist",
-          "Fixed & Removable Restorations",
-          "Implant Prosthetics"
+          "Специалист-ортопед",
+          "Несъёмное и съёмное протезирование",
+          "Протезирование на имплантах"
         ]
       },
       {
         "name": "Dr. Ahmed Magdy",
-        "role": "Consultant Orthodontist",
-        "experience": "Consultant",
+        "role": "Консультант-ортодонт",
+        "experience": "Консультант",
         "credentials": [
-          "Consultant Orthodontist",
-          "Advanced Orthodontic Systems",
-          "Facial Aesthetics"
+          "Консультант-ортодонт",
+          "Передовые ортодонтические системы",
+          "Эстетика лица"
         ]
       },
       {
         "name": "Dr. Ahmed Abdel Halim",
-        "role": "Specialist Endodontist",
-        "experience": "Specialist",
+        "role": "Специалист-эндодонтист",
+        "experience": "Специалист",
         "credentials": [
-          "Specialist Endodontist",
-          "Microscopic Root Canal Therapy",
-          "Tooth Preservation"
+          "Специалист-эндодонтист",
+          "Микроскопическое лечение корневых каналов",
+          "Сохранение зубов"
         ]
       }
     ]
@@ -217,7 +217,7 @@
       {
         "id": "aligners",
         "tag": "Элайнеры Magnificent",
-        "title": "Исправление выраженной скученности элайнерами Magnificent",
+        "title": "Исправление выраженной скученности и перекрёстного прикуса прозрачными элайнерами",
         "beforeDiagnosis": "Выраженная скученность передних резцов и перекрёстный прикус",
         "afterResult": "Идеальное 3D-выравнивание зубного ряда за 8 месяцев без брекетов",
         "specs": [
@@ -339,11 +339,11 @@
     "locationsSubtitle": "КЛИНИКИ • ЛАБОРАТОРНЫЕ УСЛУГИ • ЭЛАЙНЕРЫ",
     "website": "www.magnificentsmilegroup.com",
     "branch1": {
-      "name": "Беверли-Хиллз - Шейх Заед",
+      "name": "Беверли-Хиллз — Шейх-Заид",
       "area": "Айкон Молл, Врата 9",
       "hours": "Сб - Чт: 9:00 - 22:00",
       "phone": "01114159449",
-      "cta": "Запись в Шейх Заед"
+      "cta": "Запись в Шейх-Заид"
     },
     "branch2": {
       "name": "Пирамидс Роуд - Гиза",
@@ -372,7 +372,7 @@
         "rating": "5.0 / 5"
       },
       {
-        "text": "Виниры выглядят поразительно естественно благодаря их собственной лаборатории. Спасибо д-ру Рим.",
+        "text": "Виниры выглядят поразительно естественно благодаря их собственной лаборатории. Эстетический вкус д-ра Рим просто непревзойдён.",
         "author": "Нур Эль-Хода Эль-Сави",
         "role": "Медиа-менеджер · Дубай",
         "rating": "5.0 / 5"
@@ -423,7 +423,7 @@
     "benefit3Desc": "Европейские паспорта подлинности для каждой конструкции собственного производства."
   },
   "footer": {
-    "manifesto": "Magnificent Smile объединяет стоматологическую помощь, элайнеры и цифровое мастерство в наших клиниках в Хургаде, Шейх-Зайде и Гизе.",
+    "manifesto": "Magnificent Smile объединяет стоматологическую помощь, прозрачные элайнеры и цифровое мастерство в наших клиниках в Хургаде, Шейх-Заиде и Гизе.",
     "quickLinks": "Быстрые ссылки",
     "branches": "Наши клиники",
     "legal": "© 2027 Magnificent Smile Group. Все права защищены.",
@@ -435,7 +435,7 @@
     "gizaPhone": "Дорога к пирамидам — Гиза: 01124336636",
     "website": "www.magnificentsmilegroup.com",
     "craftedWithLove": "С любовью создано в Египте",
-    "developedBy": "Website developed by MRCO-Egypt",
+    "developedBy": "Разработка сайта: MRCO-Egypt",
     "agencyLineBrand": "Magnificent Smile Group",
     "agencyLineRest": "| Growth & Marketing by MRCO-Egypt — агентство цифрового маркетинга и брендинга в Египте",
     "agencyTooltipTitle": "РОСТ И МАРКЕТИНГ",
@@ -531,29 +531,29 @@
     }
   },
   "locationsBooking": {
-    "badge": "OUR LOCATIONS",
-    "headline": "Three Locations. One Magnificent Smile.",
-    "websiteCopy": "Find your nearest branch and request a consultation.",
-    "bookCta": "Book a Consultation",
+    "badge": "НАШИ ЛОКАЦИИ",
+    "headline": "Три локации. Одна великолепная улыбка.",
+    "websiteCopy": "Найдите ближайший филиал и оставьте заявку на консультацию.",
+    "bookCta": "Записаться на консультацию",
     "branches": {
       "hurghada": {
-        "name": "Hurghada",
+        "name": "Хургада",
         "anchor": "hurghada",
-        "address": "Al Kawthar, Metro St., Hurghada, Red Sea",
+        "address": "Эль-Каусер, ул. Метро, Хургада, Красное море",
         "phone": "01122208262",
         "phoneRaw": "+201122208262"
       },
       "zayed": {
-        "name": "Beverly Hills — Sheikh Zayed",
+        "name": "Беверли-Хиллз — Шейх-Заид",
         "anchor": "sheikh-zayed",
-        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed",
+        "address": "Icon Mall, Врата 9, Беверли-Хиллз, Шейх-Заид",
         "phone": "01114159449",
         "phoneRaw": "+201114159449"
       },
       "giza": {
-        "name": "Pyramids Road — Giza",
+        "name": "Пирамидс Роуд — Гиза",
         "anchor": "giza",
-        "address": "El Taawun, Haram St., Giza",
+        "address": "Эль-Таавун, ул. Харам, Гиза",
         "phone": "01124336636",
         "phoneRaw": "+201124336636"
       }
@@ -566,54 +566,54 @@
     "bookAnyCta": "Записаться в Любой Филиал"
   },
   "treatmentsPage": {
-    "headline": "Care for Every Part of Your Smile.",
-    "websiteCopy": "Explore our treatment areas and book a consultation to discuss your needs.",
-    "bookCta": "Book a Consultation",
-    "discoverAligners": "Discover Clear Aligners",
-    "galleryHeadline": "Explore Our Results.",
-    "closingCopy": "Not sure where to start? Book a consultation to discuss your smile.",
-    "closingCta": "Book a Consultation",
+    "headline": "Забота о каждой детали вашей улыбки.",
+    "websiteCopy": "Изучите наши направления лечения и запишитесь на консультацию, чтобы обсудить ваши потребности.",
+    "bookCta": "Записаться на консультацию",
+    "discoverAligners": "Узнать о прозрачных элайнерах",
+    "galleryHeadline": "Оцените наши результаты.",
+    "closingCopy": "Не знаете, с чего начать? Запишитесь на консультацию, чтобы обсудить вашу улыбку.",
+    "closingCta": "Записаться на консультацию",
     "cards": [
       {
         "id": "cosmetic",
-        "title": "Smile Design & Cosmetic Dentistry",
-        "desc": "Explore smile design, veneers, and cosmetic treatments tailored to your smile."
+        "title": "Дизайн улыбки и эстетическая стоматология",
+        "desc": "Изучите дизайн улыбки, виниры и эстетические процедуры, подобранные индивидуально для вас."
       },
       {
         "id": "implants",
-        "title": "Dental Implants",
-        "desc": "Discuss implant-based options for replacing missing teeth."
+        "title": "Дентальная имплантация",
+        "desc": "Обсудите варианты восстановления утраченных зубов с помощью имплантов."
       },
       {
         "id": "ortho",
-        "title": "Orthodontics",
-        "desc": "Explore treatment options to improve tooth alignment, including clear aligners.",
+        "title": "Ортодонтия",
+        "desc": "Изучите варианты выравнивания зубов, включая прозрачные элайнеры.",
         "hasAlignersLink": true
       },
       {
         "id": "crowns",
-        "title": "Crowns & Bridges",
-        "desc": "Restore damaged or missing teeth with individually planned crowns and bridges."
+        "title": "Коронки и мосты",
+        "desc": "Восстановите повреждённые или утраченные зубы с помощью индивидуально спланированных коронок и мостов."
       },
       {
         "id": "endo",
-        "title": "Root Canal Treatment",
-        "desc": "Treatment focused on preserving teeth affected by problems within the tooth."
+        "title": "Лечение корневых каналов",
+        "desc": "Лечение, направленное на сохранение зубов при внутренних поражениях."
       },
       {
         "id": "perio",
-        "title": "Gum Care",
-        "desc": "Assessment and care for the gums supporting your smile."
+        "title": "Уход за дёснами",
+        "desc": "Диагностика и лечение дёсен, поддерживающих вашу улыбку."
       },
       {
         "id": "pediatric",
-        "title": "Pediatric Dentistry",
-        "desc": "Dental care and preventive guidance for growing smiles."
+        "title": "Детская стоматология",
+        "desc": "Стоматологическая помощь и профилактические рекомендации для растущих улыбок."
       },
       {
         "id": "general",
-        "title": "General & Preventive Dentistry",
-        "desc": "Routine examinations and preventive care to support your oral health."
+        "title": "Терапевтическая и профилактическая стоматология",
+        "desc": "Регулярные осмотры и профилактический уход для поддержания здоровья полости рта."
       }
     ],
     "vipService": {
@@ -749,61 +749,61 @@
     }
   },
   "clinicsPage": {
-    "headline": "Find Your Magnificent Smile Clinic.",
-    "websiteCopy": "Visit us in Hurghada, Sheikh Zayed, or Giza. Choose your branch to contact our team or request an appointment.",
-    "bookBranch": "Book This Branch",
-    "call": "Call Branch",
+    "headline": "Найдите вашу клинику Magnificent Smile.",
+    "websiteCopy": "Посетите нас в Хургаде, Шейх-Заиде или Гизе. Выберите филиал, чтобы связаться с нашей командой или записаться на приём.",
+    "bookBranch": "Записаться в этот филиал",
+    "call": "Позвонить в филиал",
     "whatsapp": "WhatsApp",
-    "formHeading": "Request an Appointment",
-    "formNotice": "Please note: This is an appointment request. Our team will contact you to confirm availability and your appointment details.",
-    "fullName": "Full Name",
-    "phone": "Phone Number",
-    "preferredBranch": "Preferred Branch",
-    "treatmentOfInterest": "Treatment of Interest",
-    "preferredDateTime": "Preferred Date / Time",
-    "message": "Message",
-    "submitButton": "Request My Appointment",
-    "submitting": "Submitting Request...",
-    "success": "Thank you for your request. Our team will contact you to confirm availability and your appointment details.",
-    "error": "We couldn’t send your request. Please try again or call your selected branch.",
+    "formHeading": "Запись на приём",
+    "formNotice": "Обратите внимание: это заявка на приём. Наша команда свяжется с вами для подтверждения свободного времени и деталей визита.",
+    "fullName": "Полное имя",
+    "phone": "Номер телефона",
+    "preferredBranch": "Предпочтительный филиал",
+    "treatmentOfInterest": "Интересующее лечение",
+    "preferredDateTime": "Предпочтительная дата / время",
+    "message": "Сообщение",
+    "submitButton": "Отправить заявку на приём",
+    "submitting": "Отправка заявки...",
+    "success": "Спасибо за вашу заявку. Наша команда свяжется с вами для подтверждения свободного времени и деталей визита.",
+    "error": "Не удалось отправить заявку. Пожалуйста, попробуйте ещё раз или позвоните в выбранный филиал.",
     "branches": [
       {
         "id": "hurghada",
-        "name": "Hurghada",
-        "address": "Al Kawthar, Metro St., Hurghada, Red Sea",
+        "name": "Хургада",
+        "address": "Эль-Каусер, ул. Метро, Хургада, Красное море",
         "phone": "01122208262",
         "phoneRaw": "+201122208262",
         "mapUrl": "https://maps.google.com/?q=Al+Kawthar+Metro+St+Hurghada+Egypt"
       },
       {
         "id": "sheikh-zayed",
-        "name": "Beverly Hills — Sheikh Zayed",
-        "address": "Icon Mall, Gate 9, Beverly Hills, Sheikh Zayed",
+        "name": "Беверли-Хиллз — Шейх-Заид",
+        "address": "Icon Mall, Врата 9, Беверли-Хиллз, Шейх-Заид",
         "phone": "01114159449",
         "phoneRaw": "+201114159449",
         "mapUrl": "https://maps.google.com/?q=Icon+Mall+Gate+9+Beverly+Hills+Sheikh+Zayed+Egypt"
       },
       {
         "id": "giza",
-        "name": "Pyramids Road — Giza",
-        "address": "El Taawun, Haram St., Giza",
+        "name": "Пирамидс Роуд — Гиза",
+        "address": "Эль-Таавун, ул. Харам, Гиза",
         "phone": "01124336636",
         "phoneRaw": "+201124336636",
         "mapUrl": "https://maps.google.com/?q=El+Taawun+Haram+St+Giza+Egypt"
       }
     ],
     "treatmentOptions": [
-      "Not Sure / General Consultation",
+      "Не уверен(а) / Общая консультация",
       "VIP-услуга (доставка за 24 часа)",
-      "Clear Aligners",
-      "Smile Design & Cosmetic Dentistry",
-      "Dental Implants",
-      "Orthodontics",
-      "Crowns & Bridges",
-      "Root Canal Treatment",
-      "Gum Care",
-      "Pediatric Dentistry",
-      "General & Preventive Dentistry"
+      "Прозрачные элайнеры",
+      "Дизайн улыбки и эстетическая стоматология",
+      "Дентальная имплантация",
+      "Ортодонтия",
+      "Коронки и мосты",
+      "Лечение корневых каналов",
+      "Уход за дёснами",
+      "Детская стоматология",
+      "Терапевтическая и профилактическая стоматология"
     ],
     "heroBadge": "НАШИ КЛИНИКИ И ЗАПИСЬ",
     "heroCaption": "3 Премиальные Клиники • Хургада • Зайед • Гиза",
@@ -855,10 +855,10 @@
     }
   },
   "alignersPage": {
-    "headline": "A Clear Approach to Your Smile.",
-    "websiteCopy": "The Magnificent Aligners offers clear, removable aligners designed around an individual treatment plan.",
-    "bookCta": "Book an Aligner Assessment",
-    "benefitsHeading": "Benefits of The Magnificent Aligners",
+    "headline": "Прозрачный подход к вашей улыбке.",
+    "websiteCopy": "The Magnificent Aligners предлагает прозрачные съёмные элайнеры, разработанные по индивидуальному плану лечения.",
+    "bookCta": "Записаться на диагностику для элайнеров",
+    "benefitsHeading": "Преимущества The Magnificent Aligners",
     "benefits": [
       {
         "title": "Идеально для путешествий",
@@ -885,57 +885,57 @@
         "caption": "Быстрый ежедневный уход сохраняет элайнеры безупречно прозрачными и свежими."
       }
     ],
-    "journeyHeading": "Treatment Journey",
+    "journeyHeading": "Путь лечения",
     "journeySteps": [
       {
         "step": "1",
-        "title": "Consultation & Digital Scan",
-        "desc": "Precise 3D optical capture of your teeth."
+        "title": "Консультация и цифровое сканирование",
+        "desc": "Точное 3D-оптическое сканирование ваших зубов."
       },
       {
         "step": "2",
-        "title": "Treatment Planning",
-        "desc": "Custom digital simulation of tooth movements."
+        "title": "Планирование лечения",
+        "desc": "Индивидуальная цифровая симуляция перемещения зубов."
       },
       {
         "step": "3",
-        "title": "Aligner Production",
-        "desc": "Precision fabrication of your aligner series."
+        "title": "Производство элайнеров",
+        "desc": "Точное изготовление вашей серии элайнеров."
       },
       {
         "step": "4",
-        "title": "Wear & Follow-Up",
-        "desc": "Wear your aligners daily with periodic checkups."
+        "title": "Ношение и наблюдение",
+        "desc": "Ежедневное ношение элайнеров с периодическими осмотрами."
       },
       {
         "step": "5",
-        "title": "Retention",
-        "desc": "Maintain your newly aligned smile long term."
+        "title": "Ретенция",
+        "desc": "Сохранение вашей новой ровной улыбки на долгие годы."
       }
     ],
-    "galleryHeading": "Discover Aligner Transformations",
-    "faqsHeading": "Frequently Asked Questions",
+    "galleryHeading": "Оцените преображения с элайнерами",
+    "faqsHeading": "Часто задаваемые вопросы",
     "faqs": [
       {
-        "q": "Is this suitable for me?",
-        "a": "Suitability is determined after a clinical assessment of your teeth and bite."
+        "q": "Подходит ли это мне?",
+        "a": "Возможность лечения определяется после клинической оценки ваших зубов и прикуса."
       },
       {
-        "q": "How long will treatment take?",
-        "a": "Your clinician will explain the expected duration after assessing your case."
+        "q": "Сколько времени займёт лечение?",
+        "a": "Ваш врач объяснит ожидаемую продолжительность после оценки вашего случая."
       },
       {
-        "q": "How do I wear and care for my aligners?",
-        "a": "Follow your clinician’s instructions for wear, cleaning, and changing aligners."
+        "q": "Как носить элайнеры и ухаживать за ними?",
+        "a": "Следуйте инструкциям вашего врача по ношению, очистке и смене элайнеров."
       },
       {
-        "q": "Will I need follow-up?",
-        "a": "Professional follow-up is part of your treatment plan."
+        "q": "Потребуется ли мне наблюдение?",
+        "a": "Профессиональное наблюдение является частью вашего плана лечения."
       }
     ],
-    "patientCta": "Book an Assessment",
-    "dentistPrompt": "Are you a dentist interested in working with The Magnificent Aligners?",
-    "dentistCta": "Explore Collaboration",
+    "patientCta": "Записаться на диагностику",
+    "dentistPrompt": "Вы стоматолог и хотите работать с The Magnificent Aligners?",
+    "dentistCta": "Узнать о сотрудничестве",
     "heroCaption": "Кристальная Прозрачность • Передовые Полимеры",
     "advantagesBadge": "ПРЕИМУЩЕСТВА НАШИХ ЭЛАЙНЕРОВ",
     "advantagesCaption": "Практически Незаметны • Легкость в Повседневной Жизни",
@@ -954,51 +954,51 @@
     "websiteCopy": "Где безупречная точность встречается с искусством.\nВ лаборатории Magnificent Smile Dental Lab мы уверены: совершенство кроется в деталях, а создание идеальной улыбки — это искусство, объединяющее опыт, мастерство и передовые цифровые технологии.\nМы сочетаем первоклассные материалы и новейшие технологии, предлагая комплексные решения: ультратонкие виниры и дентальные линзы, коронки, мостовидные протезы, протезирование на имплантах и прозрачные элайнеры.\nМастерство в каждой детали... непревзойденность в каждой улыбке.",
     "techBadge": "ТЕХНОЛОГИЯ 5-AXIS CAD/CAM • САМАЯ ПЕРЕДОВАЯ В МИРЕ",
     "managerName": "Mr. Abdulkader Dorgham",
-    "managerTitle": "Dental Laboratory General Manager",
-    "servicesHeading": "Laboratory Services",
+    "managerTitle": "Генеральный директор зуботехнической лаборатории",
+    "servicesHeading": "Услуги лаборатории",
     "services": [
       {
         "title": "Цифровое моделирование конструкции",
         "desc": "Предварительный просмотр конструкции для детального обсуждения и утверждения дизайна."
       },
       {
-        "title": "Ultra-Thin Highly Aesthetic Swiss Veneers",
-        "desc": "Veneer solutions with a focus on fine detail and aesthetics."
+        "title": "Ультратонкие высокоэстетичные швейцарские виниры",
+        "desc": "Виниры с особым вниманием к тончайшим деталям и эстетике."
       },
       {
-        "title": "Multilayer E.max & Zirconia",
-        "desc": "Restorative options selected according to case requirements."
+        "title": "Многослойный E.max и диоксид циркония",
+        "desc": "Ортопедические решения, подбираемые в соответствии с требованиями клинического случая."
       },
       {
-        "title": "High-Strength Zirconia",
-        "desc": "Zirconia restorations for cases requiring strength and function."
+        "title": "Высокопрочный диоксид циркония",
+        "desc": "Циркониевые реставрации для случаев, требующих высокой прочности и функциональности."
       },
       {
         "title": "Протезирование на имплантах с Titanium Bar",
         "desc": "Высокоточные ортопедические решения на имплантах с использованием титановых балок."
       },
       {
-        "title": "Flexible Removable Dentures",
-        "desc": "Flexible removable prosthetic options for appropriate cases."
+        "title": "Гибкие съёмные протезы",
+        "desc": "Гибкие съёмные ортопедические конструкции для соответствующих клинических случаев."
       },
       {
         "title": "Прямая 3D-печать элайнеров (Graphy)",
         "desc": "Сотрудничаем для создания новейших прямых элайнеров с использованием оборудования Graphy мирового уровня."
       }
     ],
-    "galleryHeading": "Crafted in Detail",
-    "gallerySub": "Genuine veneers, crowns, bridges, implant restorations and other laboratory work.",
-    "techHeading": "Technology and Materials",
+    "galleryHeading": "Создано с вниманием к деталям",
+    "gallerySub": "Подлинные виниры, коронки, мосты, реставрации на имплантах и другие лабораторные работы.",
+    "techHeading": "Технологии и материалы",
     "techList": [
       "CAD/CAM",
-      "Digital Smile Design",
-      "3D Printing",
+      "Цифровой дизайн улыбки (DSD)",
+      "3D-печать",
       "E.max",
-      "Zirconia",
-      "Titanium Bar"
+      "Диоксид циркония",
+      "Титановая балка"
     ],
-    "closingCopy": "Let’s discuss your next case.",
-    "closingCta": "Work With Our Lab",
+    "closingCopy": "Давайте обсудим ваш следующий клинический случай.",
+    "closingCta": "Сотрудничать с нашей лабораторией",
     "servicesBadge": "УСЛУГИ НАШЕЙ ЛАБОРАТОРИИ",
     "servicesTagline": "Создано с Точностью. Разработано для Совершенства.",
     "dualShowcase": "Двойная Витрина",
@@ -1018,51 +1018,51 @@
     ]
   },
   "forDentistsPage": {
-    "headline": "Your Cases. Our Craftsmanship.",
-    "websiteCopy": "Connect with Magnificent Smile Dental Lab to discuss restorative work, digital design, and clear aligner services for your practice.",
-    "caseRequirementsHeading": "Case Requirements",
-    "caseRequirementsQ": "What do I need to submit?",
-    "caseRequirementsA": "Requirements depend on the service requested. Contact our team to confirm the scans or impressions, clinical photographs, shade information, and prescription needed for your case.",
-    "faqsHeading": "Frequently Asked Questions",
+    "headline": "Ваши клинические случаи. Наше мастерство.",
+    "websiteCopy": "Свяжитесь с зуботехнической лабораторией Magnificent Smile Dental Lab, чтобы обсудить ортопедические работы, цифровой дизайн и услуги по изготовлению прозрачных элайнеров для вашей практики.",
+    "caseRequirementsHeading": "Требования к заказу",
+    "caseRequirementsQ": "Что необходимо предоставить?",
+    "caseRequirementsA": "Требования зависят от запрашиваемой услуги. Свяжитесь с нашей командой, чтобы уточнить необходимые сканы или слепки, клинические фотографии, данные о цвете и заказ-наряд для вашего случая.",
+    "faqsHeading": "Часто задаваемые вопросы",
     "faqs": [
       {
-        "q": "Which services can I enquire about?",
-        "a": "Veneers, crowns and bridges, implant prosthetics, removable dentures, digital design, and clear aligners."
+        "q": "По каким услугам я могу обратиться?",
+        "a": "Виниры, коронки и мосты, протезирование на имплантах, съёмные протезы, цифровой дизайн и прозрачные элайнеры."
       },
       {
-        "q": "How do I obtain a quotation?",
-        "a": "Send your case requirements so our team can confirm the scope and quotation."
+        "q": "Как получить расчёт стоимости?",
+        "a": "Отправьте требования по вашему случаю, чтобы наша команда могла подтвердить объём работ и стоимость."
       },
       {
-        "q": "What is the turnaround time?",
-        "a": "Production and delivery timing will be confirmed for each case."
+        "q": "Каковы сроки изготовления?",
+        "a": "Сроки производства и доставки подтверждаются индивидуально для каждого случая."
       },
       {
-        "q": "How do I send digital files?",
-        "a": "Contact the laboratory to confirm supported formats and the submission method."
+        "q": "Как отправить цифровые файлы?",
+        "a": "Свяжитесь с лабораторией, чтобы уточнить поддерживаемые форматы и способ передачи файлов."
       }
     ],
-    "formHeading": "Professional Enquiry Form",
-    "formNotice": "Connect with our laboratory team to discuss restorative work, digital design, and clear aligner services.",
-    "dentistName": "Dentist’s Name",
-    "clinicName": "Clinic Name",
-    "cityCountry": "City / Country",
-    "phone": "Phone Number",
-    "requiredService": "Required Service",
-    "email": "Email (Optional)",
-    "enquiryDetails": "Enquiry Details (Optional)",
-    "submitButton": "Send an Enquiry",
-    "submitting": "Sending Enquiry...",
-    "success": "Thank you for your enquiry. Our laboratory team will contact you to discuss your requirements.",
-    "error": "We couldn’t send your enquiry. Please try again.",
+    "formHeading": "Форма профессионального запроса",
+    "formNotice": "Свяжитесь с командой нашей лаборатории, чтобы обсудить ортопедические работы, цифровой дизайн и услуги по изготовлению прозрачных элайнеров.",
+    "dentistName": "Имя врача",
+    "clinicName": "Название клиники",
+    "cityCountry": "Город / Страна",
+    "phone": "Номер телефона",
+    "requiredService": "Требуемая услуга",
+    "email": "Email (необязательно)",
+    "enquiryDetails": "Детали запроса (необязательно)",
+    "submitButton": "Отправить запрос",
+    "submitting": "Отправка запроса...",
+    "success": "Спасибо за ваш запрос. Команда нашей лаборатории свяжется с вами для обсуждения деталей.",
+    "error": "Не удалось отправить запрос. Пожалуйста, попробуйте ещё раз.",
     "serviceOptions": [
-      "Veneers",
-      "Crowns & Bridges",
-      "Implant Restorations",
-      "Removable Dentures",
-      "Digital Design",
-      "Clear Aligners",
-      "Other"
+      "Виниры",
+      "Коронки и мосты",
+      "Реставрации на имплантах",
+      "Съёмные протезы",
+      "Цифровой дизайн",
+      "Прозрачные элайнеры",
+      "Другое"
     ],
     "heroBadge": "ДЛЯ ВРАЧЕЙ-СТОМАТОЛОГОВ",
     "submitEnquiryBtn": "Отправить Заявку на Кейс",

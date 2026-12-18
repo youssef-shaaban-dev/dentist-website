@@ -73,7 +73,7 @@
     "desc2": "We unite this majestic heritage with micron-level digital intraoral scanning, pain-free computer anesthesia, and 3D computer-guided implant surgery within acoustic private treatment sanctuaries crafted for discerning patients.",
     "points": {
       "p1Title": "Historic Lineage",
-      "p1Desc": "Care guided by millenia of heritage and international academic research.",
+      "p1Desc": "Care guided by millennia of heritage and international academic research.",
       "p2Title": "Micron Precision",
       "p2Desc": "3D intraoral digital impressions without messy putty and instant simulation.",
       "p3Title": "Sanctuary Comfort",
@@ -298,12 +298,12 @@
       }
     ],
     "videoStory": {
-      "title": "Swiss Emax Veneers",
+      "title": "Swiss E.max Veneers",
       "description": "Our patient shares her personal journey of restoring complete chewing function and confident smile after severe tooth wear.",
-      "patientTag": "Verified Patient • Swiss Emax Veneers",
+      "patientTag": "Verified Patient • Swiss E.max Veneers",
       "specs": [
         "Restored full pain-free chewing ability",
-        "100% natural looking Emax Veneers",
+        "100% natural looking E.max Veneers",
         "Attentive post-procedure clinical care"
       ]
     }
@@ -437,9 +437,9 @@
     "craftedWithLove": "Proudly Crafted in Egypt with Love",
     "developedBy": "Website developed by MRCO-Egypt",
     "agencyLineBrand": "Magnificent Smile Group",
-    "agencyLineRest": "| Growth & Marketing by MRCO-Egypt a strategy-driven digital marketing and brand communication agency in Egypt",
+    "agencyLineRest": "| Growth & Marketing by MRCO-Egypt, a strategy-driven digital marketing and brand communication agency in Egypt",
     "agencyTooltipTitle": "GROWTH & MARKETING",
-    "agencyTooltipBody1": "Magnificent Smile Group - Growth & Marketing by MRCO-Egypt , a strategy-driven digital marketing and brand communication agency in Egypt, for brand strategy, digital marketing, and web development.",
+    "agencyTooltipBody1": "Magnificent Smile Group - Growth & Marketing by MRCO-Egypt, a strategy-driven digital marketing and brand communication agency in Egypt, for brand strategy, digital marketing, and web development.",
     "agencyTooltipBody2": "MRCO-Egypt specializes in brand strategy, brand identity, web development, SEO, Generative Engine Optimization (GEO), and AI Optimization (AIO), helping businesses build distinctive brands and achieve measurable digital growth.",
     "links": {
       "clinics": "Our Clinics",
@@ -675,7 +675,7 @@
           "tag": "Hollywood Smile"
         },
         "case-emax-veneers": {
-          "label": "Swiss Emax Veneers",
+          "label": "Swiss E.max Veneers",
           "tag": "Ceramic Veneers / Contact Lenses"
         },
         "case-crowns-rehab": {
@@ -716,12 +716,12 @@
       "desc": "Watch real patient testimonials discussing their smile journey, clinical experience, and before & after results.",
       "items": [
         {
-          "title": "Swiss Emax Veneers",
+          "title": "Swiss E.max Veneers",
           "description": "Our patient shares her personal journey of restoring complete chewing function and confident smile after severe tooth wear.",
-          "patientTag": "Verified Patient • Swiss Emax Veneers",
+          "patientTag": "Verified Patient • Swiss E.max Veneers",
           "specs": [
             "Restored full pain-free chewing ability",
-            "100% natural looking Swiss Emax Veneers",
+            "100% natural looking Swiss E.max Veneers",
             "Attentive post-procedure clinical care"
           ]
         },
@@ -1087,7 +1087,7 @@
         "Direct line to Lab Manager Abdulkader Dorgham",
         "Digital preview and shade simulation prior to milling",
         "Swiss E.max & German certified zirconia materials",
-        "Secure nationwide courier dispatch across all governates"
+        "Secure nationwide courier dispatch across all governorates"
       ],
       "reviewNotice": "Doctor enquiries and case details are reviewed promptly during clinic hours by our technical team.",
       "badge": "B2B CLINICAL ENQUIRY"
