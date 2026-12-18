@@ -1107,7 +1107,12 @@
       "hesyRaTitle": "WER-IBEH-SENJW",
       "hesyRaSub": "Jefe de Dentistas y Médicos • Rey Zoser 2600 a. C.",
       "hesyRaCaption": "Primer Odontólogo Registrado en la Historia Humana • Saqqara",
-      "viewPlaqueBtn": "Ver Placa"
+      "viewPlaqueBtn": "Ver Placa",
+      "pageTitle": "Nuestro Legado",
+      "question": "¿Quién fue Hesy-Ra?",
+      "lead": "¿Por qué el nombre de un dentista que vivió hace 4.600 años está tallado en nuestra pared?",
+      "hisStoryBtn": "SU HISTORIA",
+      "ourCraftBtn": "NUESTRO ARTE"
     },
     "plaque1": {
       "id": "hesy-ra",
@@ -1133,7 +1138,10 @@
           "title": "Continuidad Digital de Alta Tecnología",
           "desc": "En Magnificent Smile, fusionamos 4,600 años de civilización con la precisión robótica moderna 5-Axis y la estética suiza."
         }
-      ]
+      ],
+      "eyebrow": "PLACA MURAL / I",
+      "titleLead": "Un Legado",
+      "titleAccent": "Tallado en el Tiempo"
     },
     "plaque2": {
       "id": "royal-masterpiece",
@@ -1159,7 +1167,10 @@
           "title": "Confianza Invencible",
           "desc": "Tu sonrisa con nosotros no es solo cuidado dental; es un aura de fuerza regia y presencia magnética que inspira respeto."
         }
-      ]
+      ],
+      "eyebrow": "PLACA MURAL / II",
+      "titleLead": "El Arte de una",
+      "titleAccent": "Sonrisa Real"
     },
     "qrBanner": {
       "scannedBadge": "EXHIBICIÓN EN VIVO DE PLACA MURAL EN CLÍNICA",
@@ -1174,7 +1185,10 @@
       "labBtn": "Explorar Nuestro Laboratorio Digital",
       "labCardTitle": "Laboratorio Dental Digital Suizo",
       "labCardDesc": "La continuación moderna de Hesy-Ra con la precisión robótica 5-Axis líder en el mundo.",
-      "vipWhatsappMsg": "Hola, me gustaría consultar sobre el Legado de Hesy-Ra y reservar una consulta en Magnificent Smile."
+      "vipWhatsappMsg": "Hola, me gustaría consultar sobre el Legado de Hesy-Ra y reservar una consulta en Magnificent Smile.",
+      "sloganPart1": "Inspirado en Egipto.",
+      "sloganPart2": "Creado para Ti.",
+      "backToTop": "VOLVER ARRIBA"
     },
     "nextPlaqueBtn": "Explorar Placa II (Obra Maestra Real)",
     "prevPlaqueBtn": "Volver a la Placa I (Hesy-Ra)",
@@ -1215,7 +1229,22 @@
       "qrModalTitle": "Código QR: {plaqueNumber}",
       "qrModalDesc": "Imprime o graba este código QR junto a la placa mural en la clínica para dirigir a los visitantes directamente a esta sección.",
       "qrCopied": "¡Enlace Copiado!",
-      "copyQrLink": "Copiar Enlace QR"
+      "copyQrLink": "Copiar Enlace QR",
+      "tapToEnlarge": "Toca la inscripción para ampliar",
+      "exploreInscription": "Explorar la inscripción",
+      "translationHeading": "TRADUCCIÓN AL ESPAÑOL"
+    },
+    "hisStory": {
+      "eyebrow": "SU HISTORIA",
+      "headingPart1": "Antes de que la odontología tuviera nombre…",
+      "headingPart2": "existió Hesy-Ra.",
+      "paragraphs": [
+        "Hace más de 4.600 años, en la edad de oro del antiguo Egipto, un hombre alcanzó una distinción extraordinaria cuyo eco resonaría a través de los milenios. Su nombre era Hesy-Ra.",
+        "Ocupó una posición distinguida en la corte real del faraón Zoser y ostentó un título único… «Jefe de Dentistas». Pasaron los siglos, surgieron y cayeron reinos, pero su nombre permaneció inmortal, exquisitamente tallado en paneles de madera dentro de su tumba en Saqqara. Hoy, la historia lo recuerda como el primer dentista de la humanidad.",
+        "Pero… ¿por qué está tallado su nombre en nuestras paredes? Porque creemos que cada sonrisa merece la misma atención al detalle que hizo eterno al arte del antiguo Egipto.",
+        "En Magnificent Smile, tallamos el legado de Hesy-Ra con la tecnología dental más avanzada del mundo, creando las sonrisas de hoy con la gloria atemporal de una gran civilización. 4.600 años de distancia… unidos por una misma pasión por la perfección."
+      ],
+      "ctaBtn": "Descubre nuestro legado"
     }
   },
   "common": {

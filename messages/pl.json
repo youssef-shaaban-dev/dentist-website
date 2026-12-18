@@ -1107,7 +1107,12 @@
       "hesyRaTitle": "WER-IBEH-SENJW",
       "hesyRaSub": "Przełożony Dentystów i Lekarzy • Król Dżoser 2600 p.n.e.",
       "hesyRaCaption": "Pierwszy udokumentowany dentysta w historii ludzkości • Sakkara",
-      "viewPlaqueBtn": "Zobacz tablicę"
+      "viewPlaqueBtn": "Zobacz tablicę",
+      "pageTitle": "Nasze Dziedzictwo",
+      "question": "Kim był Hesy-Ra?",
+      "lead": "Dlaczego imię dentysty, który żył 4600 lat temu, jest wykute na naszej ścianie?",
+      "hisStoryBtn": "JEGO HISTORIA",
+      "ourCraftBtn": "NASZE RZEMIOSŁO"
     },
     "plaque1": {
       "id": "hesy-ra",
@@ -1133,7 +1138,10 @@
           "title": "Cyfrowa ciągłość zaawansowanych technologii",
           "desc": "W Magnificent Smile łączymy 4600 lat cywilizacji ze współczesną 5-osiową precyzją robotyczną (5-Axis) i szwajcarską estetyką."
         }
-      ]
+      ],
+      "eyebrow": "TABLICA ŚCIENNA / I",
+      "titleLead": "Dziedzictwo",
+      "titleAccent": "wykute w czasie"
     },
     "plaque2": {
       "id": "royal-masterpiece",
@@ -1159,7 +1167,10 @@
           "title": "Niezłomna pewność siebie",
           "desc": "Uśmiech stworzony u nas to nie tylko opieka stomatologiczna — to aura królewskiej siły i magnetycznej obecności, która budzi szacunek."
         }
-      ]
+      ],
+      "eyebrow": "TABLICA ŚCIENNA / II",
+      "titleLead": "Sztuka",
+      "titleAccent": "królewskiego uśmiechu"
     },
     "qrBanner": {
       "scannedBadge": "INTERAKTYWNA TABLICA ŚCIENNA KLINIKI",
@@ -1174,7 +1185,10 @@
       "labBtn": "Poznaj nasze laboratorium cyfrowe",
       "labCardTitle": "Szwajcarskie cyfrowe laboratorium protetyczne",
       "labCardDesc": "Współczesna kontynuacja dziedzictwa Hesy-Ra ze światowej klasy 5-osiową precyzją robotyczną (5-Axis).",
-      "vipWhatsappMsg": "Dzień dobry, chciałbym/chciałabym dowiedzieć się więcej o dziedzictwie Hesy-Ra i umówić konsultację w Magnificent Smile."
+      "vipWhatsappMsg": "Dzień dobry, chciałbym/chciałabym dowiedzieć się więcej o dziedzictwie Hesy-Ra i umówić konsultację w Magnificent Smile.",
+      "sloganPart1": "Zainspirowane Egiptem.",
+      "sloganPart2": "Stworzone dla Ciebie.",
+      "backToTop": "DO GÓRY"
     },
     "nextPlaqueBtn": "Poznaj Tablicę II (Królewskie arcydzieło)",
     "prevPlaqueBtn": "Powrót do Tablicy I (Hesy-Ra)",
@@ -1215,7 +1229,22 @@
       "qrModalTitle": "Kod QR: {plaqueNumber}",
       "qrModalDesc": "Wydrukuj lub wygraweruj ten kod QR obok tablicy ściennej w klinice, aby kierować odwiedzających bezpośrednio do tej sekcji.",
       "qrCopied": "Link skopiowany!",
-      "copyQrLink": "Kopiuj link QR"
+      "copyQrLink": "Kopiuj link QR",
+      "tapToEnlarge": "Dotknij inskrypcji, aby powiększyć",
+      "exploreInscription": "Odkryj inskrypcję",
+      "translationHeading": "POLSKIE TŁUMACZENIE"
+    },
+    "hisStory": {
+      "eyebrow": "JEGO HISTORIA",
+      "headingPart1": "Zanim stomatologia otrzymała imię…",
+      "headingPart2": "był Hesy-Ra.",
+      "paragraphs": [
+        "Ponad 4600 lat temu, w złotym wieku starożytnego Egiptu, pewien człowiek osiągnął niezwykłą pozycję, której echo rozbrzmiewa przez tysiąclecia. Nazywał się Hesy-Ra.",
+        "Pełnił zaszczytną funkcję na królewskim dworze faraona Dżosera i nosił wyjątkowy tytuł… „Naczelnego Dentysty”. Mijały wieki, królestwa powstawały i upadały, lecz jego imię pozostało nieśmiertelne, misternie wyrzeźbione na drewnianych panelach w jego grobowcu w Sakkarze. Dziś historia pamięta go jako pierwszego dentystę w dziejach ludzkości.",
+        "Ale… dlaczego jego imię jest wykute na naszych ścianach? Ponieważ wierzymy, że każdy uśmiech zasługuje na tę samą dbałość o detale, która uczyniła sztukę starożytnego Egiptu ponadczasową.",
+        "W Magnificent Smile kultywujemy dziedzictwo Hesy-Ra za pomocą najnowocześniejszych światowych technologii stomatologicznych, tworząc współczesne uśmiechy z ponadczasowym blaskiem wielkiej cywilizacji. Dzieli nas 4600 lat… łączy jedna pasja do perfekcji."
+      ],
+      "ctaBtn": "Odkryj nasze dziedzictwo"
     }
   },
   "common": {

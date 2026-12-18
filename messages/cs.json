@@ -1107,7 +1107,12 @@
       "hesyRaTitle": "WER-IBEH-SENJW",
       "hesyRaSub": "Vrchní zubní lékař a lékař krále Džosera • 2600 př. n. l.",
       "hesyRaCaption": "První zaznamenaný zubní lékař v dějinách lidstva • Sakkára",
-      "viewPlaqueBtn": "Zobrazit desku"
+      "viewPlaqueBtn": "Zobrazit desku",
+      "pageTitle": "Naše Dědictví",
+      "question": "Kdo byl Hesy-Ra?",
+      "lead": "Proč je jméno zubního lékaře, který žil před 4 600 lety, vytesáno na naší zdi?",
+      "hisStoryBtn": "JEHO PŘÍBĚH",
+      "ourCraftBtn": "NAŠE ŘEMESLO"
     },
     "plaque1": {
       "id": "hesy-ra",
@@ -1133,7 +1138,10 @@
           "title": "Digitální špičková kontinuita",
           "desc": "V Magnificent Smile spojujeme 4 600 let civilizace s moderní robotickou přesností 5-Axis a švýcarskou estetikou."
         }
-      ]
+      ],
+      "eyebrow": "NÁSTĚNNÁ DESKA / I",
+      "titleLead": "Odkaz",
+      "titleAccent": "vytesaný v čase"
     },
     "plaque2": {
       "id": "royal-masterpiece",
@@ -1159,7 +1167,10 @@
           "title": "Nepřemožitelné sebevědomí",
           "desc": "Váš úsměv u nás není jen zubní péčí; je to aura královské síly a magnetické přítomnosti, která budí respekt."
         }
-      ]
+      ],
+      "eyebrow": "NÁSTĚNNÁ DESKA / II",
+      "titleLead": "Umění",
+      "titleAccent": "královského úsměvu"
     },
     "qrBanner": {
       "scannedBadge": "ŽIVÉ ZOBRAZENÍ NÁSTĚNNÉ DESKY KLINIKY",
@@ -1174,7 +1185,10 @@
       "labBtn": "Prozkoumat naši digitální laboratoř",
       "labCardTitle": "Švýcarská digitální zubní laboratoř",
       "labCardDesc": "Moderní pokračování odkazu Hesy-Ra se světovou robotickou přesností 5-Axis.",
-      "vipWhatsappMsg": "Dobrý den, rád(a) bych se informoval(a) o odkazu Hesy-Ra a objednal(a) si konzultaci v Magnificent Smile."
+      "vipWhatsappMsg": "Dobrý den, rád(a) bych se informoval(a) o odkazu Hesy-Ra a objednal(a) si konzultaci v Magnificent Smile.",
+      "sloganPart1": "Inspirováno Egyptem.",
+      "sloganPart2": "Stvořeno pro vás.",
+      "backToTop": "ZPĚT NAHORU"
     },
     "nextPlaqueBtn": "Prozkoumat Desku II (Královské mistrovské dílo)",
     "prevPlaqueBtn": "Zpět na Desku I (Hesy-Ra)",
@@ -1215,7 +1229,22 @@
       "qrModalTitle": "QR kód: {plaqueNumber}",
       "qrModalDesc": "Vytiskněte nebo vyryjte tento QR kód vedle nástěnné desky na klinice a nasměrujte návštěvníky přímo do této sekce.",
       "qrCopied": "Odkaz zkopírován!",
-      "copyQrLink": "Kopírovat odkaz QR"
+      "copyQrLink": "Kopírovat odkaz QR",
+      "tapToEnlarge": "Klepnutím zvětšíte nápis",
+      "exploreInscription": "Prozkoumat nápis",
+      "translationHeading": "ČESKÝ PŘEKLAD"
+    },
+    "hisStory": {
+      "eyebrow": "JEHO PŘÍBĚH",
+      "headingPart1": "Než měla stomatologie jméno…",
+      "headingPart2": "byl tu Hesy-Ra.",
+      "paragraphs": [
+        "Před více než 4 600 lety, ve zlatém věku starověkého Egypta, dosáhl jeden muž mimořádného postavení, jehož ozvěna přetrvává tisíciletí. Jmenoval se Hesy-Ra.",
+        "Zastával významné místo na královském dvoře faraona Džosera a nesl jedinečný titul… „Hlavní zubní lékař“. Uplynula staletí, říše vznikaly a zanikaly, ale jeho jméno zůstalo nesmrtelné, mistrně vyřezané do dřevěných panelů v jeho hrobce v Sakkáře. Dnes si jej historie připomíná jako prvního zubního lékaře v dějinách lidstva.",
+        "Ale… proč je jeho jméno vytesáno na našich zdech? Protože věříme, že každý úsměv si zaslouží stejnou péči o detail, která učinila staroegyptské umění nadčasovým.",
+        "V Magnificent Smile rozvíjíme odkaz Hesy-Ra pomocí nejmodernější světové dentální technologie a tvoříme dnešní úsměvy s věčnou slávou velké civilizace. Dělí nás 4 600 let… spojuje jedna vášeň pro dokonalost."
+      ],
+      "ctaBtn": "Objevte naše dědictví"
     }
   },
   "common": {

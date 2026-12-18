@@ -1107,7 +1107,12 @@
       "hesyRaTitle": "WER-IBEH-SENJW",
       "hesyRaSub": "Chef des Dentistes & Médecins • Roi Djéser 2600 av. J.-C.",
       "hesyRaCaption": "Premier Dentiste Connu de l'Histoire Humaine • Saqqarah",
-      "viewPlaqueBtn": "Voir la Plaque"
+      "viewPlaqueBtn": "Voir la Plaque",
+      "pageTitle": "Notre Héritage",
+      "question": "Qui était Hésy-Rê ?",
+      "lead": "Pourquoi le nom d'un dentiste ayant vécu il y a 4 600 ans est-il gravé sur notre mur ?",
+      "hisStoryBtn": "SON HISTOIRE",
+      "ourCraftBtn": "NOTRE SAVOIR-FAIRE"
     },
     "plaque1": {
       "id": "hesy-ra",
@@ -1133,7 +1138,10 @@
           "title": "Continuité & Robotique 5-Axes",
           "desc": "Chez Magnificent Smile, nous allions 4 600 ans d'histoire à l'usinage robotique 5-axes et à l'excellence suisse."
         }
-      ]
+      ],
+      "eyebrow": "PLAQUE MURALE / I",
+      "titleLead": "Un Héritage",
+      "titleAccent": "Gravé dans le Temps"
     },
     "plaque2": {
       "id": "royal-masterpiece",
@@ -1159,7 +1167,10 @@
           "title": "Confiance Royale",
           "desc": "Vous repartez paré d'un sourire radieux qui dégage une aura de puissance et d'élégance inoubliable."
         }
-      ]
+      ],
+      "eyebrow": "PLAQUE MURALE / II",
+      "titleLead": "L’Art d’un",
+      "titleAccent": "Sourire Royal"
     },
     "qrBanner": {
       "scannedBadge": "AFFICHAGE DU PANNEAU MURAL EN CLINIQUE",
@@ -1174,7 +1185,10 @@
       "labBtn": "Découvrir Notre Laboratoire",
       "labCardTitle": "Laboratoire Dentaire Numérique Suisse",
       "labCardDesc": "La continuation moderne d'Hésy-Rê avec une précision robotique 5 axes de pointe.",
-      "vipWhatsappMsg": "Bonjour, je souhaite me renseigner sur l'Héritage d'Hésy-Rê et réserver une consultation chez Magnificent Smile."
+      "vipWhatsappMsg": "Bonjour, je souhaite me renseigner sur l'Héritage d'Hésy-Rê et réserver une consultation chez Magnificent Smile.",
+      "sloganPart1": "Inspiré par l’Égypte.",
+      "sloganPart2": "Façonné pour Vous.",
+      "backToTop": "HAUT DE PAGE"
     },
     "nextPlaqueBtn": "Découvrir la Plaque II (Chef-d'Œuvre Royal)",
     "prevPlaqueBtn": "Retour à la Plaque I (Hésy-Rê)",
@@ -1215,7 +1229,22 @@
       "qrModalTitle": "Code QR : {plaqueNumber}",
       "qrModalDesc": "Imprimez ou gravez ce code QR à côté de la plaque murale en clinique pour diriger les visiteurs vers cette section.",
       "qrCopied": "Lien Copié !",
-      "copyQrLink": "Copier le Lien QR"
+      "copyQrLink": "Copier le Lien QR",
+      "tapToEnlarge": "Touchez l’inscription pour agrandir",
+      "exploreInscription": "Explorer l’inscription",
+      "translationHeading": "TRADUCTION FRANÇAISE"
+    },
+    "hisStory": {
+      "eyebrow": "SON HISTOIRE",
+      "headingPart1": "Avant que la dentisterie n’ait un nom…",
+      "headingPart2": "il y avait Hésy-Rê.",
+      "paragraphs": [
+        "Il y a plus de 4 600 ans, à l’âge d’or de l’Égypte antique, un homme accéda à une distinction extraordinaire dont l’écho résonne à travers les millénaires. Son nom était Hésy-Rê.",
+        "Il occupait un rang éminent à la cour royale du pharaon Djéser et portait un titre unique… « Chef des Dentistes ». Les siècles passèrent, des royaumes s’élevèrent et tombèrent, mais son nom demeura immortel, finement sculpté sur des panneaux de bois dans son tombeau à Saqqarah. Aujourd’hui, l’histoire se souvient de lui comme du premier dentiste de l’humanité.",
+        "Mais… pourquoi son nom est-il gravé sur nos murs ? Parce que nous croyons que chaque sourire mérite la même attention aux détails qui a rendu l’art égyptien éternel.",
+        "Chez Magnificent Smile, nous gravons l’héritage d’Hésy-Rê grâce aux technologies dentaires les plus avancées au monde, façonnant les sourires d’aujourd’hui avec la gloire intemporelle d’une grande civilisation. 4 600 ans nous séparent… une même passion pour la perfection nous unit."
+      ],
+      "ctaBtn": "Découvrir notre héritage"
     }
   },
   "common": {

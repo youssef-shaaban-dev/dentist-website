@@ -1107,7 +1107,12 @@
       "hesyRaTitle": "WER-IBEH-SENJW",
       "hesyRaSub": "Vorsteher der Zahnärzte & Ärzte • König Djoser 2600 v. Chr.",
       "hesyRaCaption": "Erster überlieferter Zahnarzt der Menschheitsgeschichte • Sakkara",
-      "viewPlaqueBtn": "Tafel ansehen"
+      "viewPlaqueBtn": "Tafel ansehen",
+      "pageTitle": "Unser Erbe",
+      "question": "Wer war Hesy-Ra?",
+      "lead": "Warum ist der Name eines Zahnarztes, der vor 4.600 Jahren lebte, in unsere Wand gemeißelt?",
+      "hisStoryBtn": "SEINE GESCHICHTE",
+      "ourCraftBtn": "UNSERE KUNST"
     },
     "plaque1": {
       "id": "hesy-ra",
@@ -1133,7 +1138,10 @@
           "title": "Digitale Hightech-Kontinuität",
           "desc": "Bei Magnificent Smile verbinden wir 4.600 Jahre Zivilisationsgeschichte mit moderner 5-Axis Roboterpräzision und Schweizer Ästhetik."
         }
-      ]
+      ],
+      "eyebrow": "WANDTAFEL / I",
+      "titleLead": "Ein Erbe",
+      "titleAccent": "in die Zeit gemeißelt"
     },
     "plaque2": {
       "id": "royal-masterpiece",
@@ -1159,7 +1167,10 @@
           "title": "Unerschütterliches Selbstvertrauen",
           "desc": "Ihr Lächeln bei uns ist mehr als zahnmedizinische Versorgung — es verleiht Ihnen eine Ausstrahlung von Stärke und natürlicher Präsenz."
         }
-      ]
+      ],
+      "eyebrow": "WANDTAFEL / II",
+      "titleLead": "Die Kunst eines",
+      "titleAccent": "königlichen Lächelns"
     },
     "qrBanner": {
       "scannedBadge": "LIVE-ANZEIGE DER KLINIK-WANDTAFEL",
@@ -1174,7 +1185,10 @@
       "labBtn": "Unser Digitallabor entdecken",
       "labCardTitle": "Schweizer Digitales Dentallabor",
       "labCardDesc": "Die moderne Fortführung von Hesy-Ra mit weltweit führender 5-Axis Roboterpräzision.",
-      "vipWhatsappMsg": "Hallo, ich möchte mich über das Erbe von Hesy-Ra informieren und einen Beratungstermin bei Magnificent Smile vereinbaren."
+      "vipWhatsappMsg": "Hallo, ich möchte mich über das Erbe von Hesy-Ra informieren und einen Beratungstermin bei Magnificent Smile vereinbaren.",
+      "sloganPart1": "Inspiriert von Ägypten.",
+      "sloganPart2": "Für Sie gefertigt.",
+      "backToTop": "NACH OBEN"
     },
     "nextPlaqueBtn": "Tafel II entdecken (Königliches Meisterwerk)",
     "prevPlaqueBtn": "Zurück zu Tafel I (Hesy-Ra)",
@@ -1215,7 +1229,22 @@
       "qrModalTitle": "QR-Code: {plaqueNumber}",
       "qrModalDesc": "Drucken oder gravieren Sie diesen QR-Code neben der Wandtafel in der Klinik, um Besucher direkt zu diesem Abschnitt zu leiten.",
       "qrCopied": "Link kopiert!",
-      "copyQrLink": "QR-Link kopieren"
+      "copyQrLink": "QR-Link kopieren",
+      "tapToEnlarge": "Inschrift zum Vergrößern antippen",
+      "exploreInscription": "Inschrift entdecken",
+      "translationHeading": "DEUTSCHE ÜBERSETZUNG"
+    },
+    "hisStory": {
+      "eyebrow": "SEINE GESCHICHTE",
+      "headingPart1": "Bevor die Zahnmedizin einen Namen hatte…",
+      "headingPart2": "gab es Hesy-Ra.",
+      "paragraphs": [
+        "Vor mehr als 4.600 Jahren, im Goldenen Zeitalter des alten Ägypten, erreichte ein Mann eine außergewöhnliche Stellung, deren Echo über Jahrtausende nachhallt. Sein Name war Hesy-Ra.",
+        "Er bekleidete ein hohes Amt am Königshof von Pharao Djoser und trug einen einzigartigen Titel… „Oberster der Zahnärzte“. Jahrhunderte vergingen, Königreiche entstanden und fielen, doch sein Name blieb unsterblich – kunstvoll in Holztafeln in seinem Grab in Sakkara geschnitzt. Heute erinnert sich die Geschichte an ihn als den ersten Zahnarzt der Menschheit.",
+        "Doch… warum ist sein Name in unsere Wände gemeißelt? Weil wir glauben, dass jedes Lächeln dieselbe Liebe zum Detail verdient, die die altägyptische Kunst zeitlos gemacht hat.",
+        "Bei Magnificent Smile führen wir das Erbe von Hesy-Ra mit der weltweit modernsten Zahntechnologie fort und erschaffen Lächeln von heute mit dem zeitlosen Glanz einer großen Zivilisation. 4.600 Jahre getrennt… vereint durch eine Leidenschaft für Perfektion."
+      ],
+      "ctaBtn": "Entdecken Sie unser Erbe"
     }
   },
   "common": {

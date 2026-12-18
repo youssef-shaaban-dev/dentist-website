@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import {
   HeritageHeroSection,
+  HeritageStorySection,
   HeritagePlaqueSection,
   HeritageCtaSection,
 } from "@/components/heritage";
@@ -13,53 +14,38 @@ export default function OurHeritagePage() {
   const plaque1Data = {
     id: t("plaque1.id"),
     plaqueNumber: t("plaque1.plaqueNumber"),
-    badge: t("plaque1.badge"),
-    title: t("plaque1.title"),
-    subtitle: t("plaque1.subtitle"),
-    hieroglyphsTitle: t("plaque1.hieroglyphsTitle"),
+    eyebrow: t("plaque1.eyebrow"),
+    titleLead: t("plaque1.titleLead"),
+    titleAccent: t("plaque1.titleAccent"),
     hieroglyphsText: t("plaque1.hieroglyphsText"),
-    translationTitle: t("plaque1.translationTitle"),
     translation: t("plaque1.translation"),
-    historicalContext: t("plaque1.historicalContext"),
-    points: t.raw("plaque1.points") || [],
   };
 
   const plaque2Data = {
     id: t("plaque2.id"),
     plaqueNumber: t("plaque2.plaqueNumber"),
-    badge: t("plaque2.badge"),
-    title: t("plaque2.title"),
-    subtitle: t("plaque2.subtitle"),
-    hieroglyphsTitle: t("plaque2.hieroglyphsTitle"),
+    eyebrow: t("plaque2.eyebrow"),
+    titleLead: t("plaque2.titleLead"),
+    titleAccent: t("plaque2.titleAccent"),
     hieroglyphsText: t("plaque2.hieroglyphsText"),
-    translationTitle: t("plaque2.translationTitle"),
     translation: t("plaque2.translation"),
-    historicalContext: t("plaque2.historicalContext"),
-    points: t.raw("plaque2.points") || [],
   };
 
   return (
     <>
-      {/* 1. HERO WITH CLINIC EMBLEM & QUICK JUMP */}
+      {/* 1. HERO WITH HESY-RA COVER & HIS STORY / OUR CRAFT BUTTONS */}
       <HeritageHeroSection />
 
-      {/* 2. WALL PLAQUE I: HESY-RA LEGACY */}
-      <HeritagePlaqueSection
-        plaque={plaque1Data}
-        isFirst={true}
-        nextPlaqueId="royal-masterpiece"
-        nextPlaqueTitle={t("nextPlaqueBtn")}
-      />
+      {/* 2. HIS STORY: BEFORE DENTISTRY HAD A NAME */}
+      <HeritageStorySection />
 
-      {/* 3. WALL PLAQUE II: ROYAL MASTERPIECE PHILOSOPHY */}
-      <HeritagePlaqueSection
-        plaque={plaque2Data}
-        isFirst={false}
-        nextPlaqueId="hesy-ra"
-        nextPlaqueTitle={t("prevPlaqueBtn")}
-      />
+      {/* 3. WALL PLAQUE I: HESY-RA LEGACY */}
+      <HeritagePlaqueSection plaque={plaque1Data} isFirst={true} />
 
-      {/* 4. CLOSING HERITAGE CTA & VIP HOTLINE */}
+      {/* 4. WALL PLAQUE II: ROYAL MASTERPIECE PHILOSOPHY */}
+      <HeritagePlaqueSection plaque={plaque2Data} isFirst={false} />
+
+      {/* 5. CLOSING EMBLEM & SLOGAN */}
       <HeritageCtaSection />
     </>
   );

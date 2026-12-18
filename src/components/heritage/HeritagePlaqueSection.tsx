@@ -1,463 +1,482 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
-import Image from "next/image";
+import React, { useState, useEffect, useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
 import { useLanguage, type Locale } from "@/i18n/IntlProviderWrapper";
-import { SplitSectionLayout } from "@/components/ui/SplitSectionLayout";
-import {
-  Scroll,
-  Crown,
-  Share2,
-  Check,
-  Sparkles,
-  BookOpen,
-  Layers,
-  ArrowRight,
-  ArrowLeft,
-  QrCode,
-  Globe,
-  X,
-} from "lucide-react";
-
-interface PlaquePoint {
-  title: string;
-  desc: string;
-}
+import { QrCode, Check, Share2, X, Globe } from "lucide-react";
 
 interface PlaqueData {
   id: string;
   plaqueNumber: string;
-  badge: string;
-  title: string;
-  subtitle: string;
-  hieroglyphsTitle: string;
+  eyebrow: string;
+  titleLead: string;
+  titleAccent: string;
   hieroglyphsText: string;
-  translationTitle: string;
   translation: string;
-  historicalContext: string;
-  points: PlaquePoint[];
 }
 
 interface HeritagePlaqueSectionProps {
   plaque: PlaqueData;
   isFirst: boolean;
-  nextPlaqueId?: string;
-  nextPlaqueTitle?: string;
 }
 
-function PharaonicCardOrnaments({ prefix, showLotus = true }: { prefix: string; showLotus?: boolean }) {
+const LANG_TABS: { code: Locale; label: string }[] = [
+  { code: "en", label: "English" },
+  { code: "ar", label: "العربية" },
+  { code: "fr", label: "Français" },
+  { code: "ru", label: "Русский" },
+  { code: "de", label: "Deutsch" },
+  { code: "es", label: "Español" },
+  { code: "pl", label: "Polski" },
+  { code: "cs", label: "Čeština" },
+];
+
+function PlaqueInscriptionCard({
+  inscriptionLabel,
+  hieroglyphsText,
+  idPrefix,
+  enlarged = false,
+}: {
+  inscriptionLabel: string;
+  hieroglyphsText: string;
+  idPrefix: string;
+  enlarged?: boolean;
+}) {
+  const glyphLines = hieroglyphsText
+    .split("\n")
+    .map((l) => l.trim())
+    .filter(Boolean);
+
   return (
-    <>
-      <div className="absolute inset-2.5 rounded-xl border border-[#C8A232]/40 pointer-events-none" />
-      {[
-        "top-2.5 left-2.5",
-        "top-2.5 right-2.5 -scale-x-100",
-        "bottom-2.5 left-2.5 -scale-y-100",
-        "bottom-2.5 right-2.5 scale-[-1]",
-      ].map((pos, idx) => (
-        <svg
-          key={idx}
-          aria-hidden="true"
-          viewBox="0 0 48 48"
-          className={`absolute ${pos} w-9 h-9 sm:w-11 sm:h-11 pointer-events-none opacity-90`}
-        >
-          <defs>
-            <linearGradient id={`${prefix}-lotus-${idx}`} x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#F6E29F" />
-              <stop offset="50%" stopColor="#DFBF57" />
-              <stop offset="100%" stopColor="#955904" />
-            </linearGradient>
-          </defs>
-          <path d="M 2,2 C 18,2 28,8 30,18 C 20,16 12,12 2,2 Z" fill={`url(#${prefix}-lotus-${idx})`} />
-          <path d="M 2,2 C 2,18 8,28 18,30 C 16,20 12,12 2,2 Z" fill={`url(#${prefix}-lotus-${idx})`} />
-          <path d="M 2,2 C 12,10 18,16 20,20 C 14,18 8,12 2,2 Z" fill="#F6E29F" opacity="0.7" />
-        </svg>
-      ))}
-      {showLotus && (
-        <div className="flex flex-col items-center justify-center mb-3 relative z-10">
+    <div className="relative w-full p-[2px] bg-gradient-to-br from-[#F6E29F] via-[#C8A232] to-[#7A5410] shadow-[0_24px_60px_rgba(0,0,0,0.5)]">
+      <div
+        className={`relative w-full bg-[radial-gradient(circle_at_50%_32%,#19478E_0%,#0B2860_55%,#05153A_100%)] text-center overflow-hidden ${
+          enlarged ? "px-6 py-10 sm:px-12 sm:py-14" : "px-5 py-7 sm:px-8 sm:py-9"
+        }`}
+      >
+        {/* Inner Metallic Gold Frame */}
+        <div className="absolute inset-2 border border-[#DFBF57]/70 pointer-events-none" />
+
+        {/* Large Metallic Pharaonic Lotus Corner Fans */}
+        {[
+          "top-2 left-2",
+          "top-2 right-2 -scale-x-100",
+          "bottom-2 left-2 -scale-y-100",
+          "bottom-2 right-2 scale-[-1]",
+        ].map((pos, idx) => (
+          <svg
+            key={idx}
+            aria-hidden="true"
+            viewBox="0 0 64 64"
+            className={`absolute ${pos} w-11 h-11 sm:w-14 sm:h-14 pointer-events-none`}
+          >
+            <defs>
+              <linearGradient
+                id={`${idPrefix}-lotus-${idx}`}
+                x1="0"
+                y1="0"
+                x2="1"
+                y2="1"
+              >
+                <stop offset="0%" stopColor="#FFF2B2" />
+                <stop offset="45%" stopColor="#DFBF57" />
+                <stop offset="100%" stopColor="#8C5D11" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M 0,0 C 24,0 38,9 41,24 C 26,21 15,14 0,0 Z"
+              fill={`url(#${idPrefix}-lotus-${idx})`}
+            />
+            <path
+              d="M 0,0 C 0,24 9,38 24,41 C 21,26 14,15 0,0 Z"
+              fill={`url(#${idPrefix}-lotus-${idx})`}
+            />
+            <path
+              d="M 0,0 C 15,12 24,20 27,27 C 19,24 11,15 0,0 Z"
+              fill="#FFF5C8"
+              opacity="0.78"
+            />
+          </svg>
+        ))}
+
+        {/* Top Tilted Egyptian Lotus Crest (matching reference) */}
+        <div className="relative z-10 flex justify-center mb-3">
           <svg
             aria-hidden="true"
-            viewBox="0 0 40 28"
-            className="w-8 h-6 text-[#C8A232] drop-shadow-[0_2px_8px_rgba(200,162,50,0.35)]"
+            viewBox="0 0 64 44"
+            className="w-11 h-8 sm:w-12 sm:h-9 text-[#DFBF57] drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)]"
             fill="none"
             stroke="currentColor"
-            strokeWidth="1.6"
+            strokeWidth="2.1"
             strokeLinecap="round"
             strokeLinejoin="round"
           >
-            <path d="M20 4 C16 10 15 16 20 22 C25 16 24 10 20 4 Z" />
-            <path d="M20 22 C13 19 9 13 8 7 C13 9 17 14 20 22 Z" />
-            <path d="M20 22 C27 19 31 13 32 7 C27 9 23 14 20 22 Z" />
-            <path d="M12 24 L28 24" />
+            {/* Tilted lotus petals */}
+            <path d="M12 18 C20 15 28 16 34 21 C26 24 18 22 12 18 Z" fill="#DFBF57" fillOpacity="0.22" />
+            <path d="M15 10 C23 11 30 14 35 20" />
+            <path d="M14 26 C22 26 29 24 35 21" />
+            <path d="M18 14 L29 19 M18 22 L29 20" />
+            {/* Curved stem */}
+            <path d="M35 21 C43 21 48 25 47 32" strokeWidth="2.4" />
           </svg>
         </div>
-      )}
-    </>
+
+        {/* Inscription Label */}
+        <div className="relative z-10 text-[10px] sm:text-[11px] font-sans font-semibold tracking-[3.4px] uppercase text-[#FAF1DD]/95 mb-5 sm:mb-6">
+          {inscriptionLabel}
+        </div>
+
+        {/* Embossed Gold Hieroglyphic Lines */}
+        <div
+          dir="ltr"
+          className={`relative z-10 space-y-2 sm:space-y-2.5 select-all leading-[1.35] ${
+            enlarged
+              ? "text-[18px] sm:text-[26px] md:text-[32px]"
+              : "text-[13.5px] sm:text-[19px] lg:text-[17px] xl:text-[20px]"
+          }`}
+          style={{
+            filter: "drop-shadow(0 2px 3px rgba(0,0,0,0.65))",
+          }}
+        >
+          {glyphLines.map((line, i) => (
+            <div
+              key={i}
+              className="whitespace-nowrap tracking-[0.02em] bg-gradient-to-b from-[#FFF3BA] via-[#E2BD52] to-[#A6791E] bg-clip-text text-transparent font-semibold"
+              style={{
+                WebkitTextStroke: "0.35px rgba(246, 226, 159, 0.55)",
+              }}
+            >
+              {line}
+            </div>
+          ))}
+        </div>
+
+        {/* Bottom Gold Hairline */}
+        <div className="relative z-10 mt-6 sm:mt-7 mx-auto w-28 h-[1.5px] bg-gradient-to-r from-transparent via-[#E5C25C] to-transparent" />
+      </div>
+    </div>
   );
 }
 
 export function HeritagePlaqueSection({
   plaque,
   isFirst,
-  nextPlaqueId,
-  nextPlaqueTitle,
 }: HeritagePlaqueSectionProps) {
   const tUi = useTranslations("heritagePage.ui");
   const { isRtl, locale, setLocale } = useLanguage();
-  const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
 
-  const [activeTab, setActiveTab] = useState<"hieroglyphs" | "text">("hieroglyphs");
   const [copied, setCopied] = useState(false);
-  const [isHighlighted, setIsHighlighted] = useState(false);
+  const [zoomOpen, setZoomOpen] = useState(false);
   const [qrModalOpen, setQrModalOpen] = useState(false);
-  const [origin, setOrigin] = useState("");
+  const [isHighlighted, setIsHighlighted] = useState(false);
+  const origin = useSyncExternalStore(
+    () => () => {},
+    () => window.location.origin,
+    () => ""
+  );
 
   useEffect(() => {
-    if (typeof window !== "undefined") {
-      setOrigin(window.location.origin);
-      const hash = window.location.hash;
-      if (hash === `#${plaque.id}`) {
-        setIsHighlighted(true);
-        const timer = setTimeout(() => setIsHighlighted(false), 5000);
-        return () => clearTimeout(timer);
-      }
+    if (typeof window !== "undefined" && window.location.hash === `#${plaque.id}`) {
+      const startTimer = setTimeout(() => setIsHighlighted(true), 0);
+      const endTimer = setTimeout(() => setIsHighlighted(false), 3500);
+      return () => {
+        clearTimeout(startTimer);
+        clearTimeout(endTimer);
+      };
     }
   }, [plaque.id]);
 
-  const plaqueUrl = `${origin || "https://magnificentsmileclinics.com"}/${locale}/our-heritage#${plaque.id}`;
+  const directUrl = `${origin}/${locale}/our-heritage#${plaque.id}`;
+  const qrImageUrl = `https://api.qrserver.com/v1/create-qr-code/?size=280x280&data=${encodeURIComponent(
+    directUrl
+  )}&bgcolor=ffffff&color=0a234a&margin=12`;
 
-  const copyPlaqueLink = () => {
-    if (typeof window !== "undefined") {
-      navigator.clipboard.writeText(plaqueUrl).then(() => {
-        setCopied(true);
-        setTimeout(() => setCopied(false), 2500);
-      });
+  const handleCopyLink = () => {
+    if (typeof window !== "undefined" && navigator.clipboard) {
+      navigator.clipboard.writeText(directUrl);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
     }
   };
 
-  const scrollToPlaque = (id: string) => {
-    if (typeof window !== "undefined") {
-      const el = document.getElementById(id);
-      if (el) {
-        el.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
-    }
-  };
+  const inscriptionLabel = isFirst ? "INSCRIPTION I" : "INSCRIPTION II";
 
-  const languages: { code: Locale; label: string }[] = [
-    { code: "en", label: "EN" },
-    { code: "ar", label: "AR" },
-    { code: "de", label: "DE" },
-    { code: "ru", label: "RU" },
-    { code: "pl", label: "PL" },
-    { code: "fr", label: "FR" },
-    { code: "es", label: "ES" },
-    { code: "cs", label: "CS" },
-  ];
+  const paragraphs = plaque.translation
+    .split("\n")
+    .map((line) => line.trim())
+    .filter(Boolean);
 
   return (
-    <SplitSectionLayout
+    <section
       id={plaque.id}
-      waveVariant={isFirst ? "B" : "A"}
-      mobileOrder="parchment-first"
-      parchmentContent={
-        <div
-          className={`relative w-full max-w-xl mx-auto flex flex-col p-6 sm:p-8 rounded-2xl bg-[#FCFAF5]/95 border-2 transition-all duration-700 shadow-xl backdrop-blur-md overflow-hidden ${
-            isHighlighted
-              ? "border-[#955904] ring-4 ring-[#C8A232]/40 shadow-[0_0_40px_rgba(200,162,50,0.35)]"
-              : "border-[#C8A232]/70 hover:border-[#955904]"
-          }`}
-        >
-          <PharaonicCardOrnaments prefix={`${plaque.id}-light`} />
-          {/* Badge & Title */}
-          <div className="flex flex-col items-start mb-4 text-start relative z-10">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#C8A232]/60 bg-white shadow-xs mb-2">
-              {isFirst ? <Scroll className="w-3.5 h-3.5 text-[#955904]" /> : <Crown className="w-3.5 h-3.5 text-[#955904]" />}
-              <span className="text-[10px] sm:text-[11px] font-bold tracking-widest uppercase text-[#955904] font-mono">
-                {plaque.badge}
-              </span>
-            </div>
-
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold font-display text-[#0F266A] tracking-tight mb-1">
-              {plaque.title}
-            </h2>
-            <p className="text-xs font-mono text-[#955904]">
-              {plaque.subtitle}
-            </p>
+      className={`relative w-full border-t border-[#d4ba8e]/70 scroll-mt-20 transition-all duration-500 ${
+        isHighlighted ? "ring-2 ring-[#C8A232] ring-inset" : ""
+      }`}
+    >
+      {/* ===================== MOBILE VIEW (< lg) — matches Our-Heritage-Mobile.html ===================== */}
+      <div className="lg:hidden bg-[#FDF9EE] px-[5.6%] py-12 text-center">
+        <div className="max-w-[520px] mx-auto">
+          {/* Eyebrow */}
+          <div className="inline-flex items-center justify-center gap-3 mb-3">
+            <span className="w-8 h-px bg-[#be975e]" />
+            <span className="text-[10px] font-sans font-bold tracking-[2.2px] uppercase text-[#885713]">
+              {plaque.eyebrow}
+            </span>
+            <span className="w-8 h-px bg-[#be975e]" />
           </div>
 
-          {/* Modern Literary Translation Card */}
-          <div className="p-4 sm:p-5 rounded-2xl bg-white border border-[#C8A232]/40 shadow-xs mb-4 text-start">
-            <div className="flex items-center justify-between mb-2.5 pb-2 border-b border-[#C8A232]/20">
-              <span className="text-[11px] font-mono font-bold text-[#955904] uppercase flex items-center gap-1.5">
-                <BookOpen className="w-3.5 h-3.5 text-[#955904]" />
-                <span>{plaque.translationTitle}</span>
-              </span>
-              <span className="px-2 py-0.5 rounded-full bg-[#FAF1DD] text-[10px] font-mono text-[#955904] font-bold uppercase">
-                {locale}
-              </span>
-            </div>
-            <p className="text-xs sm:text-sm text-[#0F266A] font-display font-medium leading-loose whitespace-pre-line">
-              {plaque.translation}
-            </p>
-          </div>
+          {/* Heading */}
+          <h2 className="font-serif text-[clamp(24px,6.95vw,36px)] leading-[1.15] tracking-[-0.015em] text-[#0a234a] mb-6">
+            <span>{plaque.titleLead} </span>
+            <span className="italic text-[#92601a]">{plaque.titleAccent}</span>
+          </h2>
 
-          {/* Historical Context Note */}
-          <div className="p-3.5 rounded-xl bg-[#FAF1DD]/80 border border-[#C8A232]/30 mb-4 text-start">
-            <p className="text-[11px] sm:text-xs text-[#2A3B56] font-body leading-relaxed">
-              <strong className="text-[#955904] font-mono block mb-1">
-                {tUi("historicalContextLabel")}
-              </strong>
-              {plaque.historicalContext}
-            </p>
-          </div>
+          {/* Clickable Royal Blue Hieroglyphic Card */}
+          <button
+            type="button"
+            onClick={() => setZoomOpen(true)}
+            aria-label={tUi("exploreInscription")}
+            className="w-full block cursor-zoom-in text-start"
+          >
+            <PlaqueInscriptionCard
+              inscriptionLabel={inscriptionLabel}
+              hieroglyphsText={plaque.hieroglyphsText}
+              idPrefix={`mob-${plaque.id}`}
+            />
+          </button>
 
-          {/* 3 Pillars Grid */}
-          {/* <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-5 text-start">
-            {plaque.points.map((pt, idx) => (
-              <div
-                key={idx}
-                className="p-3 rounded-xl bg-white/80 border border-[#C8A232]/30 hover:border-[#955904] transition-all flex flex-col justify-between"
+          {/* Tap to Enlarge Caption */}
+          <button
+            type="button"
+            onClick={() => setZoomOpen(true)}
+            className="mt-3 mb-7 text-[12px] font-sans tracking-[0.5px] text-[#885713] cursor-pointer hover:underline"
+          >
+            {tUi("tapToEnlarge")} &nbsp; ⤢
+          </button>
+
+          {/* Inline Language Selector */}
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 border-b border-[#d4ba8e] pb-3 mb-4">
+            {LANG_TABS.map((lang) => (
+              <button
+                key={lang.code}
+                type="button"
+                onClick={() => setLocale(lang.code)}
+                className={`text-xs font-sans pb-1 transition-colors cursor-pointer border-b-2 ${
+                  locale === lang.code
+                    ? "text-[#885713] font-bold border-[#885713]"
+                    : "text-[#0a234a]/70 border-transparent hover:text-[#0a234a]"
+                }`}
               >
-                <div className="flex items-center gap-1.5 mb-1">
-                  <div className="w-5 h-5 rounded-md bg-[#FAF1DD] text-[#955904] flex items-center justify-center font-mono text-[10px] font-bold">
-                    {idx + 1}
-                  </div>
-                  <h4 className="text-[11px] font-bold font-display text-[#0F266A] line-clamp-1">
-                    {pt.title}
-                  </h4>
-                </div>
-                <p className="text-[10px] text-[#2A3B56]/80 font-body leading-relaxed line-clamp-3">
-                  {pt.desc}
-                </p>
-              </div>
+                {lang.label}
+              </button>
             ))}
-          </div> */}
+          </div>
 
-          {/* In-Plaque Language Switcher & QR Tools Bar */}
-          <div className="pt-4 border-t border-[#C8A232]/25 flex flex-wrap items-center justify-between gap-2.5">
-            {/* Quick Language Switcher */}
-            <div className="flex flex-wrap items-center gap-1 p-1 rounded-2xl bg-white border border-[#C8A232]/35 shadow-xs">
-              <span className="text-[10px] font-mono font-bold text-[#955904] px-1.5 flex items-center gap-1">
-                <Globe className="w-3 h-3" />
-                <span className="hidden sm:inline">{tUi("langLabel")}</span>
+          {/* Translation Article */}
+          <article className="text-start">
+            <div className="flex items-center justify-between border-b border-[#d4ba8e] pb-2.5 mb-3.5">
+              <span className="text-[10px] font-sans font-bold tracking-[2.2px] uppercase text-[#885713]">
+                {tUi("translationHeading")}
               </span>
-              {languages.map((item) => (
-                <button
-                  key={item.code}
-                  type="button"
-                  onClick={() => {
-                    setLocale(item.code);
-                    if (typeof window !== "undefined") {
-                      window.location.hash = `#${plaque.id}`;
-                    }
-                  }}
-                  className={`px-2 py-0.5 rounded-full text-[11px] font-bold font-mono transition-all cursor-pointer ${
-                    locale === item.code
-                      ? "bg-[#955904] text-white shadow-xs font-black"
-                      : "text-[#0F266A] hover:bg-[#FAF1DD]"
-                  }`}
-                >
-                  {item.label}
-                </button>
-              ))}
-            </div>
-
-            {/* QR & Share Actions */}
-            <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => setQrModalOpen(true)}
-                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#FAF1DD] hover:bg-[#F3E5AB] border border-[#C8A232]/50 text-[#955904] text-[11px] font-mono font-bold transition-all cursor-pointer"
-                title={tUi("viewQrTitle")}
+                className="inline-flex items-center gap-1 text-[10px] font-sans font-bold uppercase tracking-wider text-[#0a234a]/75 hover:text-[#885713] cursor-pointer"
               >
                 <QrCode className="w-3.5 h-3.5" />
                 <span>{tUi("qrCodeBtn")}</span>
               </button>
+            </div>
+
+            <div className="space-y-3.5 font-serif text-[17px] leading-[1.6] text-[#0a234a]">
+              {paragraphs.map((p, idx) => (
+                <p key={idx}>{p}</p>
+              ))}
+            </div>
+          </article>
+        </div>
+      </div>
+
+      {/* ===================== DESKTOP VIEW (>= lg) — 50/50 Split ===================== */}
+      <div className="hidden lg:grid grid-cols-2 items-stretch min-h-[470px]">
+        {/* Plaque Card Half (Royal Blue) */}
+        <div
+          className={`relative flex items-center justify-center p-7 xl:p-10 bg-gradient-to-br from-[#082661] via-[#061D4A] to-[#031230] ${
+            isFirst ? "order-1" : "order-2"
+          }`}
+        >
+          <button
+            type="button"
+            onClick={() => setZoomOpen(true)}
+            aria-label={tUi("exploreInscription")}
+            className="w-full max-w-[500px] cursor-zoom-in transition-transform duration-300 hover:scale-[1.015] text-start"
+          >
+            <PlaqueInscriptionCard
+              inscriptionLabel={inscriptionLabel}
+              hieroglyphsText={plaque.hieroglyphsText}
+              idPrefix={`desk-${plaque.id}`}
+            />
+          </button>
+        </div>
+
+        {/* Editorial Translation Half (Parchment) */}
+        <div
+          className={`flex flex-col justify-center bg-[#FDF9EE] px-10 xl:px-16 py-10 ${
+            isFirst ? "order-2" : "order-1"
+          }`}
+        >
+          <div className="max-w-lg w-full mx-auto">
+            {/* Eyebrow */}
+            <div className="text-[11px] font-sans font-bold tracking-[2.4px] uppercase text-[#885713] mb-3">
+              {plaque.eyebrow}
+            </div>
+
+            {/* Two-Line Editorial Serif Heading */}
+            <h2 className="font-serif text-4xl xl:text-[46px] leading-[1.12] tracking-[-0.015em] text-[#0a234a] mb-6">
+              <span className="block">{plaque.titleLead}</span>
+              <span className="block italic text-[#92601a]">
+                {plaque.titleAccent}
+              </span>
+            </h2>
+
+            {/* Inline Language Tabs */}
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-[#d4ba8e] pb-2.5 mb-6">
+              {LANG_TABS.map((lang) => (
+                <button
+                  key={lang.code}
+                  type="button"
+                  onClick={() => setLocale(lang.code)}
+                  className={`text-sm font-sans pb-1.5 -mb-[11px] transition-colors cursor-pointer border-b-2 ${
+                    locale === lang.code
+                      ? "text-[#885713] font-bold border-[#885713]"
+                      : "text-[#0a234a]/70 border-transparent hover:text-[#0a234a]"
+                  }`}
+                >
+                  {lang.label}
+                </button>
+              ))}
+            </div>
+
+            {/* Translation Paragraphs */}
+            <div className="space-y-4 font-serif text-[17px] leading-[1.68] text-[#0a234a]/90 mb-8">
+              {paragraphs.map((p, idx) => (
+                <p key={idx}>{p}</p>
+              ))}
+            </div>
+
+            {/* Footer Action Links */}
+            <div className="flex items-center justify-between gap-4 pt-2">
+              <button
+                type="button"
+                onClick={() => setZoomOpen(true)}
+                className="inline-flex items-center gap-1.5 text-xs font-sans font-bold tracking-[0.8px] text-[#885713] hover:text-[#0a234a] transition-colors cursor-pointer"
+              >
+                <span>{tUi("exploreInscription")}</span>
+                <span>{isRtl ? "↖" : "↗"}</span>
+              </button>
 
               <button
                 type="button"
-                onClick={copyPlaqueLink}
-                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white hover:bg-[#FAF1DD] border border-[#C8A232]/40 text-[#0F266A] text-[11px] font-mono font-bold transition-all cursor-pointer"
-                title={tUi("copyLinkTitle")}
+                onClick={() => setQrModalOpen(true)}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#d4ba8e] text-xs font-sans font-semibold text-[#0a234a] hover:bg-[#FAF1DC] transition-colors cursor-pointer"
               >
-                {copied ? (
-                  <>
-                    <Check className="w-3.5 h-3.5 text-[#25D366]" />
-                    <span className="text-[#25D366]">{tUi("copied")}</span>
-                  </>
-                ) : (
-                  <>
-                    <Share2 className="w-3.5 h-3.5" />
-                    <span>{tUi("copyLink")}</span>
-                  </>
-                )}
+                <QrCode className="w-3.5 h-3.5 text-[#885713]" />
+                <span>{tUi("qrCodeBtn")}</span>
               </button>
             </div>
           </div>
         </div>
-      }
-      royalBlueContent={
-        <div className="w-full max-w-lg mx-auto flex flex-col items-center">
-          {/* Sacred CNC Wall Plaque (Pharaonic Museum Frame & Egyptian Gold) */}
-          <div className="relative w-full rounded-2xl overflow-hidden bg-gradient-to-b from-[#0A2563] via-[#05163F] to-[#030F2D] border-2 border-[#DFBF57] shadow-[0_20px_55px_rgba(1,22,68,0.7)] p-6 sm:p-8 flex flex-col justify-between group">
-            <PharaonicCardOrnaments prefix={`${plaque.id}-dark`} />
+      </div>
 
-            {/* Ambient Radial Glow */}
-            <div className="absolute inset-0 bg-[#DFBF57]/10 rounded-full blur-3xl pointer-events-none" />
-
-            {/* Plaque Header inside CNC Card */}
-            <div className="flex items-center justify-between mb-4 pb-2.5 border-b border-[#DFBF57]/25 relative z-10">
-              <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
-                <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#DFBF57] tracking-wider uppercase">
-                  {tUi("precisionCncHeader")}
-                </span>
-              </div>
-              <div className="inline-flex items-center p-0.5 rounded-full bg-[#011638] border border-[#DFBF57]/40 text-[10px] font-mono">
-                <button
-                  type="button"
-                  onClick={() => setActiveTab("hieroglyphs")}
-                  className={`px-2 py-0.5 rounded-full font-bold transition-all cursor-pointer ${
-                    activeTab === "hieroglyphs"
-                      ? "bg-[#DFBF57] text-[#020B1D]"
-                      : "text-[#FAF1DD]/80 hover:text-white"
-                  }`}
-                >
-                  {tUi("glyphsToggle")}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setActiveTab("text")}
-                  className={`px-2 py-0.5 rounded-full font-bold transition-all cursor-pointer ${
-                    activeTab === "text"
-                      ? "bg-[#DFBF57] text-[#020B1D]"
-                      : "text-[#FAF1DD]/80 hover:text-white"
-                  }`}
-                >
-                  {tUi("textToggle")}
-                </button>
-              </div>
+      {/* ===================== INSCRIPTION ZOOM MODAL ===================== */}
+      {zoomOpen && (
+        <div
+          className="fixed inset-0 z-[100] bg-[#030e24]/95 backdrop-blur-md flex items-center justify-center p-4"
+          onClick={() => setZoomOpen(false)}
+        >
+          <div
+            className="relative w-full max-w-4xl bg-[#071d3c] border border-[#C8A232]/60 rounded-2xl overflow-hidden shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between px-5 py-3 border-b border-[#C8A232]/30 text-white">
+              <span className="text-xs font-sans font-bold tracking-[2px] uppercase text-[#ffe0a0]">
+                {plaque.eyebrow}
+              </span>
+              <button
+                type="button"
+                onClick={() => setZoomOpen(false)}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-sans font-semibold cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
             </div>
-
-            {/* Content Display: Hieroglyphs or Text */}
-            {activeTab === "hieroglyphs" ? (
-              <div className="py-6 px-3 sm:px-5 rounded-xl bg-[#020B1D]/45 border border-[#DFBF57]/25 text-center relative z-10 shadow-inner my-2">
-                <div
-                  className="hieroglyphs-display text-[#DFBF57] font-serif text-lg sm:text-2xl leading-[2.3] tracking-[0.25em] select-all drop-shadow-[0_2px_12px_rgba(223,191,87,0.5)] whitespace-pre-line"
-                  style={{
-                    fontFamily: "'Noto Sans Egyptian Hieroglyphs', 'Segoe UI Historic', 'Gardiner', serif",
-                  }}
-                >
-                  {plaque.hieroglyphsText}
-                </div>
-              </div>
-            ) : (
-              <div className="py-5 px-4 rounded-xl bg-white/[0.05] border border-[#DFBF57]/30 text-start relative z-10 shadow-inner my-2">
-                <p className="text-white font-display text-xs sm:text-sm leading-loose whitespace-pre-line">
-                  {plaque.translation}
-                </p>
-              </div>
-            )}
-
-            {/* Center Gold Line Accent */}
-            <div className="w-24 h-[1px] bg-gradient-to-r from-transparent via-[#DFBF57]/70 to-transparent mx-auto my-2 relative z-10" />
-
-            {/* Bottom Inscription Caption */}
-            <div className="mt-2 pt-3 border-t border-[#DFBF57]/20 flex items-center justify-between text-[10px] sm:text-[11px] font-mono text-[#FAF1DD]/75 relative z-10">
-              <span>{tUi("sacredGlyphsCaption")}</span>
-              <span className="text-[#DFBF57] font-bold">Magnificent Smile Clinics</span>
+            <div className="p-4 sm:p-8 overflow-auto max-h-[85vh]">
+              <PlaqueInscriptionCard
+                inscriptionLabel={inscriptionLabel}
+                hieroglyphsText={plaque.hieroglyphsText}
+                idPrefix={`zoom-${plaque.id}`}
+                enlarged
+              />
             </div>
-
-            {/* Next Plaque Navigator inside Royal Card */}
-            {nextPlaqueId && nextPlaqueTitle && (
-              <div className="mt-4 pt-3 border-t border-[#DFBF57]/20 flex justify-end relative z-10">
-                <button
-                  type="button"
-                  onClick={() => scrollToPlaque(nextPlaqueId)}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-[#DFBF57] via-[#F6E29F] to-[#DFBF57] text-[#020B1D] font-bold text-[11px] uppercase tracking-wider shadow-md hover:scale-[1.02] transition-all cursor-pointer"
-                >
-                  <span>{nextPlaqueTitle}</span>
-                  <ArrowIcon className="w-3.5 h-3.5" />
-                </button>
-              </div>
-            )}
           </div>
         </div>
-      }
-    >
-      {/* QR Code Modal Dialog */}
+      )}
+
+      {/* ===================== QR CODE MODAL ===================== */}
       {qrModalOpen && (
         <div
-          role="dialog"
-          aria-modal="true"
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-fadeIn"
+          className="fixed inset-0 z-[100] bg-[#010C1F]/80 backdrop-blur-md flex items-center justify-center p-4"
           onClick={() => setQrModalOpen(false)}
         >
           <div
-            className="relative w-full max-w-sm rounded-3xl p-6 bg-[#03112E] border-2 border-[#DFBF57] shadow-2xl text-center text-white"
+            className="relative w-full max-w-sm rounded-3xl bg-[#FDFBF7] border-2 border-[#C8A232] p-6 sm:p-8 shadow-2xl text-center"
             onClick={(e) => e.stopPropagation()}
           >
             <button
+              type="button"
               onClick={() => setQrModalOpen(false)}
-              className="absolute top-4 right-4 p-2 rounded-full text-[#DFBF57] hover:bg-white/10 transition-colors cursor-pointer"
-              aria-label="Close"
+              className="absolute top-4 right-4 w-8 h-8 rounded-full bg-[#012052]/10 text-[#012052] hover:bg-[#012052] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
             >
-              <X className="w-5 h-5" />
+              <X className="w-4 h-4" />
             </button>
 
-            <div className="w-12 h-12 rounded-2xl bg-[#DFBF57]/20 border border-[#DFBF57] text-[#DFBF57] flex items-center justify-center mx-auto mb-3 shadow-md">
-              <QrCode className="w-6 h-6" />
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF1DD] border border-[#C8A232]/50 text-[#955904] text-[10px] font-mono font-bold uppercase tracking-widest mb-3">
+              <Globe className="w-3.5 h-3.5" />
+              <span>{locale.toUpperCase()}</span>
             </div>
 
-            <h3 className="text-lg font-bold font-display text-white mb-1">
+            <h3 className="text-lg font-bold font-serif text-[#0a234a] mb-1">
               {tUi("qrModalTitle", { plaqueNumber: plaque.plaqueNumber })}
             </h3>
-            <p className="text-xs text-[#DFBF57] font-mono mb-4">
-              {plaque.title}
-            </p>
-
-            <div className="p-4 rounded-2xl bg-[#FAF1DD] inline-block shadow-inner mb-4">
-              <Image
-                src={`https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(
-                  plaqueUrl
-                )}&color=020B1D&bgcolor=FAF1DD`}
-                alt="Clinic Plaque QR Code"
-                width={200}
-                height={200}
-                className="w-44 h-44 object-contain rounded-lg"
-                unoptimized
-              />
-            </div>
-
-            <p className="text-[11px] text-[#FAF1DD]/80 font-body mb-4 leading-relaxed">
+            <p className="text-xs text-[#2A3B56]/80 font-body mb-5">
               {tUi("qrModalDesc")}
             </p>
 
-            <div className="p-2.5 rounded-xl bg-black/40 border border-[#DFBF57]/30 text-[10px] font-mono text-[#DFBF57] break-all mb-4 select-all">
-              {plaqueUrl}
+            <div className="mx-auto w-56 h-56 p-3 rounded-2xl bg-white border-2 border-[#C8A232]/40 shadow-inner flex items-center justify-center mb-5">
+              {origin && (
+                <img
+                  src={qrImageUrl}
+                  alt={`QR Code for ${plaque.plaqueNumber}`}
+                  className="w-full h-full object-contain"
+                />
+              )}
             </div>
 
             <button
-              onClick={copyPlaqueLink}
-              className="w-full py-2.5 rounded-xl bg-gradient-to-r from-[#DFBF57] via-[#F6E29F] to-[#DFBF57] text-[#020B1D] font-bold text-xs uppercase tracking-wider shadow-md hover:scale-[1.02] transition-all cursor-pointer flex items-center justify-center gap-2"
+              type="button"
+              onClick={handleCopyLink}
+              className="w-full py-3 px-4 rounded-xl bg-[#0a234a] text-[#ffe0a0] font-bold text-xs uppercase tracking-wider shadow-md hover:opacity-95 transition-opacity flex items-center justify-center gap-2 cursor-pointer"
             >
               {copied ? (
-                <>
-                  <Check className="w-4 h-4 text-[#020B1D]" />
-                  <span>{tUi("qrCopied")}</span>
-                </>
+                <Check className="w-4 h-4" />
               ) : (
-                <>
-                  <Share2 className="w-4 h-4" />
-                  <span>{tUi("copyQrLink")}</span>
-                </>
+                <Share2 className="w-4 h-4" />
               )}
+              <span>{copied ? tUi("qrCopied") : tUi("copyQrLink")}</span>
             </button>
           </div>
         </div>
       )}
-    </SplitSectionLayout>
+    </section>
   );
 }
