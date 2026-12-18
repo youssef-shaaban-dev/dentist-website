@@ -108,6 +108,16 @@ export function SmileTransformations() {
       afterLabel: t("sliderCases.1.afterLabel"),
       specs: (t.raw("sliderCases.1.specs") as string[]) ?? [],
     },
+      {
+      id: "hollywood",
+      tag: t("sliderCases.3.tag"),
+      title: t("sliderCases.3.title"),
+      beforeImage: "/images/cases/case-8-before.webp",
+      afterImage: "/images/cases/case-8-after.webp",
+      beforeLabel: t("sliderCases.3.beforeLabel"),
+      afterLabel: t("sliderCases.3.afterLabel"),
+      specs: (t.raw("sliderCases.3.specs") as string[]) ?? [],
+    },
     {
       id: "gingival",
       tag: t("sliderCases.2.tag"),
@@ -117,16 +127,6 @@ export function SmileTransformations() {
       beforeLabel: t("sliderCases.2.beforeLabel"),
       afterLabel: t("sliderCases.2.afterLabel"),
       specs: (t.raw("sliderCases.2.specs") as string[]) ?? [],
-    },
-    {
-      id: "hollywood",
-      tag: t("sliderCases.3.tag"),
-      title: t("sliderCases.3.title"),
-      beforeImage: "/images/cases/case-8-before.webp",
-      afterImage: "/images/cases/case-8-after.webp",
-      beforeLabel: t("sliderCases.3.beforeLabel"),
-      afterLabel: t("sliderCases.3.afterLabel"),
-      specs: (t.raw("sliderCases.3.specs") as string[]) ?? [],
     },
   ];
 

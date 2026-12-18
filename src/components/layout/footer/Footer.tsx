@@ -99,7 +99,7 @@ export default function Footer() {
           aria-hidden="true"
           viewBox="0 0 1440 320"
           preserveAspectRatio="none"
-          className="absolute inset-0 w-full h-full opacity-25"
+          className="hidden md:block absolute inset-0 w-full h-full opacity-25"
         >
           <path
             d="M 0,30 C 95,110 95,210 0,290"
